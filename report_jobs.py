@@ -22,7 +22,12 @@ from push import feishu_cover, feishu_cat_card
 
 
 def sh(*args):
-    return subprocess.check_output(args, cwd=BASE, text=True).strip()
+    try:
+        return subprocess.check_output(args, cwd=BASE, text=True, stderr=subprocess.PIPE).strip()
+    except subprocess.CalledProcessError as error:
+        if error.stderr:
+            print(error.stderr.rstrip(), file=sys.stderr)
+        raise
 
 
 def checkpoint(message):
@@ -35,13 +40,15 @@ def checkpoint(message):
         return
     sh("git", "commit", "-m", message)
     for attempt in range(3):
-        sh("git", "pull", "--rebase", "origin", "main")
         try:
+            sh("git", "pull", "--rebase", "origin", "main")
             sh("git", "push", "origin", "HEAD:main")
             return
         except subprocess.CalledProcessError:
             if attempt == 2:
                 raise
+            # GitHub may reject several writes during a brief service interruption.
+            time.sleep(5 * 2 ** attempt)
 
 
 def daily_items(catalog, pushed, today, deliveries=None):
@@ -150,14 +157,24 @@ def deploy_pages():
     dispatched = sh("gh", "workflow", "run", "pages.yml", "--ref", "main")
     match = re.search(r"/actions/runs/(\d+)", dispatched)
     for _ in range(80):
-        if match:
-            matches = [json.loads(sh("gh", "run", "view", match[1], "--json", "status,conclusion"))]
-        else:
-            # Older gh versions return no run URL. A concurrent collection commit
-            # can change main between dispatch and checkout, so do not filter by SHA.
-            runs = json.loads(sh("gh", "run", "list", "--workflow", "pages.yml", "--event", "workflow_dispatch",
-                                 "--limit", "5", "--json", "status,conclusion,createdAt"))
-            matches = [r for r in runs if datetime.datetime.fromisoformat(r["createdAt"].replace("Z", "+00:00")) >= requested_at]
+        try:
+            if match:
+                matches = [json.loads(sh("gh", "run", "view", match[1], "--json", "status,conclusion"))]
+            else:
+                # Older gh versions return no run URL. A concurrent collection commit
+                # can change main between dispatch and checkout, so do not filter by SHA.
+                runs = json.loads(sh("gh", "run", "list", "--workflow", "pages.yml", "--event", "workflow_dispatch",
+                                     "--limit", "5", "--json", "status,conclusion,createdAt"))
+                matches = [r for r in runs if datetime.datetime.fromisoformat(r["createdAt"].replace("Z", "+00:00")) >= requested_at]
+        except subprocess.CalledProcessError as error:
+            # Dispatch can return a run ID before the run becomes readable.
+            transient = r"HTTP (?:408|429|500|502|503|504)\b"
+            if match:
+                transient = r"HTTP (?:404|408|429|500|502|503|504)\b"
+            if not re.search(transient, error.stderr or ""):
+                raise
+            time.sleep(10)
+            continue
         if matches and matches[0]["status"] == "completed":
             if matches[0]["conclusion"] != "success":
                 raise RuntimeError("Pages deployment failed; no message sent")
@@ -306,9 +323,15 @@ def run(kind):
     today = current.date()
     delivery_hour = 8 if today >= datetime.date(2026, 10, 16) else 9
     if kind == "scheduled":
-        # A single schedule prevents daily/weekly/monthly jobs from replacing each
-        # other in GitHub's one-pending-run concurrency queue at the same hour.
+        # GitHub and the fallback trigger share the writer lock. Once one has
+        # collected this slot, the other can proceed straight to due reports.
+        slot_start = current.replace(hour=current.hour // 3 * 3, minute=0, second=0, microsecond=0)
+        last_collected = load(BASE / "collected.json", {}).get("last_collected")
+        collected_at = datetime.datetime.fromisoformat(last_collected) if last_collected else None
         kinds = ["collect"]
+        if collected_at and slot_start <= collected_at <= current:
+            print("[skip] Trending already collected in this three-hour slot")
+            kinds = []
         if current.hour >= delivery_hour:
             kinds.append("daily")
             if today.weekday() == 0:

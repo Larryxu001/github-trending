@@ -110,6 +110,15 @@ class ReportsTest(unittest.TestCase):
                 original("scheduled")
             self.assertEqual(calls, expected)
 
+    def test_duplicate_schedule_skips_collection_but_checks_delivery(self):
+        current = datetime.datetime.fromisoformat("2026-11-29T08:05:00+08:00")
+        scheduled = jobs.run
+        with patch.object(jobs, "now", return_value=current), patch.object(
+            jobs, "load", return_value={"last_collected": "2026-11-29T08:00:30+08:00"}
+        ), patch.object(jobs, "run") as run:
+            scheduled("scheduled")
+        run.assert_called_once_with("daily")
+
     def test_scheduler_report_failure_does_not_skip_other_due_reports(self):
         original = jobs.run
         calls = []
@@ -238,6 +247,18 @@ class ReportsTest(unittest.TestCase):
                     with self.assertRaises(RuntimeError):
                         jobs.deploy_pages()
             self.assertEqual(commands[-1][:4], ("gh", "run", "view", "123"))
+
+    def test_pages_retries_read_after_dispatch_without_dispatching_twice(self):
+        not_visible = jobs.subprocess.CalledProcessError(
+            1, "gh run view", stderr="failed to get run: HTTP 404: Not Found")
+        with patch.object(jobs, "sh", side_effect=[
+            "https://github.com/example/repo/actions/runs/123", not_visible,
+            '{"status":"completed","conclusion":"success"}',
+        ]) as command, patch.object(jobs.time, "sleep") as wait:
+            jobs.deploy_pages()
+        self.assertEqual(command.call_count, 3)
+        self.assertEqual(command.call_args_list[1], command.call_args_list[2])
+        wait.assert_called_once_with(10)
 
     def test_archive_monthly_and_weekly_links_notes_and_counts(self):
         with tempfile.TemporaryDirectory() as td:

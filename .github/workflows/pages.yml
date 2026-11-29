@@ -20,10 +20,12 @@ permissions:
   pages: write
   id-token: write
 
-# 允许同一时间只有一个部署；新部署进来时直接取消旧的在途部署（而非排队累积一堆 cancelled）
+# Reports wait for their specific deployment. Queue newer builds instead of
+# cancelling a deployment that a report is waiting on.
 concurrency:
   group: pages
-  cancel-in-progress: true
+  queue: max
+  cancel-in-progress: false
 
 jobs:
   build:

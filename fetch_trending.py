@@ -21,22 +21,22 @@ def load_token():
 
 TOKEN = load_token()
 
-def get(url, api=False):
+def get(url, api=False, retry_delays=(1, 2, 4)):
     headers = dict(UA)
     if api and TOKEN:
         headers["Authorization"] = f"Bearer {TOKEN}"
     req = urllib.request.Request(url, headers=headers)
-    for attempt in range(4):
+    for attempt in range(len(retry_delays) + 1):
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
                 return r.read().decode("utf-8", "replace")
         except urllib.error.HTTPError as error:
-            if error.code not in (429, 500, 502, 503, 504) or attempt == 3:
+            if error.code not in (429, 500, 502, 503, 504) or attempt == len(retry_delays):
                 raise
         except (urllib.error.URLError, TimeoutError):
-            if attempt == 3:
+            if attempt == len(retry_delays):
                 raise
-        time.sleep(2 ** attempt)
+        time.sleep(retry_delays[attempt])
 
 def last_update_via_atom(path):
     """Fallback: read latest commit date from the repo's atom feed (no API quota)."""
@@ -48,7 +48,7 @@ def last_update_via_atom(path):
         return ""
 
 def parse_trending(since):
-    html = get(f"https://github.com/trending?since={since}")
+    html = get(f"https://github.com/trending?since={since}", retry_delays=(5, 15, 30))
     # repo links appear as <h2 ...><a href="/owner/repo" ...>
     repos = re.findall(r'<h2[^>]*>\s*<a[^>]*href="/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)"', html)
     seen, ordered = set(), []

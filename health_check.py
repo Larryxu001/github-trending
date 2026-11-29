@@ -36,7 +36,7 @@ def problems():
 
 
 def run():
-    from report_jobs import checkpoint, send_once
+    from report_jobs import DeliveryRejected, checkpoint, send_once
     try:
         errors = problems()
     except Exception:
@@ -46,7 +46,7 @@ def run():
     except Exception:
         previous = {}
         errors = sorted(set(errors + ["健康通知状态文件损坏"]))
-    if errors == previous.get("errors"):
+    if errors == previous.get("errors") and previous.get("notification") != "rejected":
         print("[health] unchanged; no repeated alert")
         return
     write(BASE / "health_state.json", {"errors":errors, "checked_at":now().isoformat(), "notification":"sending"})
@@ -55,7 +55,12 @@ def run():
     if errors or previous.get("errors"):
         text = "GitHub Trending 故障提醒\n" + "\n".join(errors) if errors else "GitHub Trending 已恢复正常。"
         text += "\n查看：https://github.com/Larryxu001/github-trending/actions"
-        send_once({"msg_type":"text", "content":{"text":text}})
+        try:
+            send_once({"msg_type":"text", "content":{"text":text}})
+        except DeliveryRejected:
+            write(BASE / "health_state.json", {"errors":errors, "checked_at":now().isoformat(), "notification":"rejected"})
+            checkpoint("健康状态变化 · 通知被拒绝")
+            raise
     write(BASE / "health_state.json", {"errors":errors, "checked_at":now().isoformat(), "notification":"sent"})
     checkpoint("健康状态变化 · 通知完成")
     print("[health]", "failed" if errors else "healthy")
