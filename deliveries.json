@@ -24043,7 +24043,7 @@
   ]
  },
  "daily:2026-11-29": {
-  "status": "sending",
+  "status": "prepared",
   "report": {
    "date": "2026-11-29",
    "new_count": 3,
@@ -24245,7 +24245,11 @@
       ]
      }
     },
-    "status": "sending"
+    "status": "sent",
+    "receipt": {
+     "code": 0,
+     "confirmed_at": "2026-11-29T11:01:30.732151+08:00"
+    }
    }
   ]
  }
