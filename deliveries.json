@@ -24043,7 +24043,7 @@
   ]
  },
  "daily:2026-11-29": {
-  "status": "prepared",
+  "status": "sending",
   "report": {
    "date": "2026-11-29",
    "new_count": 3,
@@ -24245,7 +24245,7 @@
       ]
      }
     },
-    "status": "pending"
+    "status": "sending"
    }
   ]
  }
