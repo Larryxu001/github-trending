@@ -22,12 +22,11 @@ from push import feishu_cover, feishu_cat_card
 
 
 def sh(*args):
-    try:
-        return subprocess.check_output(args, cwd=BASE, text=True, stderr=subprocess.PIPE).strip()
-    except subprocess.CalledProcessError as error:
-        if error.stderr:
-            print(error.stderr.rstrip(), file=sys.stderr)
-        raise
+    result = subprocess.run(args, cwd=BASE, text=True, capture_output=True)
+    if result.stderr:
+        print(result.stderr.rstrip(), file=sys.stderr)
+    result.check_returncode()
+    return result.stdout.strip()
 
 
 def checkpoint(message):
@@ -349,7 +348,7 @@ def run(kind):
             raise RuntimeError("Scheduled jobs failed: " + ", ".join(failed))
         return
     if kind == "collect":
-        sh(sys.executable, "fetch_trending.py", "--collect")
+        print(sh(sys.executable, "fetch_trending.py", "--collect"))
         checkpoint("采集 GitHub Trending · " + current.isoformat())
         return
     if current.hour < delivery_hour:
