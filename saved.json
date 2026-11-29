@@ -1611,6 +1611,20 @@
    "tags": [],
    "saved_at": "2026-11-27",
    "source": "pages"
+  },
+  {
+   "repo": "vlongx/komari-theme-Glassmorphism-three-network",
+   "url": "https://github.com/vlongx/komari-theme-Glassmorphism-three-network",
+   "owner": "vlongx",
+   "stars": 102,
+   "category": "开发工具与框架",
+   "emoji": "🛠",
+   "desc": "这是一个基于 Vue 的 Komari 监控面板主题，采用毛玻璃视觉效果。它在原版 Glassmorphism 主题基础上，额外增加了中国联通、电信、移动三家运营商的网络延迟和丢包数据展示，方便用户一眼看清服务器到三大运营商线路的质量。比如运维人员想对比某台机器对移动和电信的连通性差异，直接看面板即可，无需分别测试。",
+   "site": "无",
+   "note": "",
+   "tags": [],
+   "saved_at": "2026-11-29",
+   "source": "feishu"
   }
  ]
 }
