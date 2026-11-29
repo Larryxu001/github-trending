@@ -111,7 +111,7 @@ class ReportsTest(unittest.TestCase):
             self.assertEqual(calls, expected)
 
     def test_duplicate_schedule_skips_collection_but_checks_delivery(self):
-        current = datetime.datetime.fromisoformat("2026-11-29T08:05:00+08:00")
+        current = datetime.datetime.fromisoformat("2026-11-29T09:05:00+08:00")
         scheduled = jobs.run
         with patch.object(jobs, "now", return_value=current), patch.object(
             jobs, "load", return_value={"last_collected": "2026-11-29T08:00:30+08:00"}

@@ -324,7 +324,8 @@ def run(kind):
     if kind == "scheduled":
         # GitHub and the fallback trigger share the writer lock. Once one has
         # collected this slot, the other can proceed straight to due reports.
-        slot_start = current.replace(hour=current.hour // 3 * 3, minute=0, second=0, microsecond=0)
+        utc = current.astimezone(datetime.timezone.utc)
+        slot_start = utc.replace(hour=utc.hour // 3 * 3, minute=0, second=0, microsecond=0)
         last_collected = load(BASE / "collected.json", {}).get("last_collected")
         collected_at = datetime.datetime.fromisoformat(last_collected) if last_collected else None
         kinds = ["collect"]
