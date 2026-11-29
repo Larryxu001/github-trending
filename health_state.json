@@ -1,5 +1,8 @@
 {
- "errors": [],
- "checked_at": "2026-11-23T11:20:41.873330+08:00",
- "notification": "sent"
+ "errors": [
+  "存在未完成的报告，需要查看日志或核对飞书后恢复",
+  "工作流失败：Collect Trending"
+ ],
+ "checked_at": "2026-11-29T08:01:07.167416+08:00",
+ "notification": "sending"
 }
