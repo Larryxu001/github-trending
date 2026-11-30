@@ -1,0 +1,100 @@
+{
+ "date": "2026-11-30",
+ "new_count": 6,
+ "skipped": 0,
+ "categories": [
+  {
+   "name": "开发工具与框架",
+   "emoji": "🛠",
+   "items": [
+    {
+     "repo": "Open-Dev-Society/OpenStock",
+     "url": "https://github.com/Open-Dev-Society/OpenStock",
+     "owner": "Open-Dev-Society",
+     "stars": 22263,
+     "updated": "2026-11-27",
+     "lists": [],
+     "desc": "OpenStock 是一个开源免费的股票行情平台，用来替代收费昂贵的市场数据工具。它可以实时追踪股价、设置个性化价格提醒、查看公司财报和技术指标，还支持自选股列表和多市场行情（美股、印度、加密货币等）。比如你想盯住某只股票突破均线时收到邮件通知，或者用 K 线图分析走势，它都能做到，而且代码开放、可自行部署。",
+     "site": "https://openstock-ods.vercel.app",
+     "note": "",
+     "tags": []
+    },
+    {
+     "repo": "vlongx/komari-theme-Glassmorphism-three-network",
+     "url": "https://github.com/vlongx/komari-theme-Glassmorphism-three-network",
+     "owner": "vlongx",
+     "stars": 102,
+     "updated": "2026-11-29",
+     "lists": [],
+     "desc": "这是一个基于 Vue 的 Komari 监控面板主题，采用毛玻璃视觉效果。它在原版 Glassmorphism 主题基础上，额外增加了中国联通、电信、移动三家运营商的网络延迟和丢包数据展示，方便用户一眼看清服务器到三大运营商线路的质量。比如运维人员想对比某台机器对移动和电信的连通性差异，直接看面板即可，无需分别测试。",
+     "site": "无",
+     "note": "",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "name": "Agent 基础设施与框架",
+   "emoji": "🤖",
+   "items": [
+    {
+     "repo": "CopilotKit/OpenBot",
+     "url": "https://github.com/CopilotKit/OpenBot",
+     "owner": "CopilotKit",
+     "stars": 13476,
+     "updated": "2026-11-25",
+     "lists": [],
+     "desc": "OpenBot 是一个可自托管的开源 AI 同事工作台，用来替代封闭的 AI 机器人。它让你自由选择模型（OpenAI、Claude、Gemini 或本地模型），通过 AG-UI 接入自己已有的 Agent，用 MCP 连接工具，并支持浏览器操作、交互式结果和人工审批。企业还能统一管理登录、权限和审计。比如团队可以把基于 LangChain 的 Agent 接入同一工作区，让它在受控权限下自动处理任务。",
+     "site": "https://open.bot",
+     "note": "",
+     "tags": []
+    },
+    {
+     "repo": "CopilotKit/openfuse",
+     "url": "https://github.com/CopilotKit/openfuse",
+     "owner": "CopilotKit",
+     "stars": 6586,
+     "updated": "2026-11-25",
+     "lists": [],
+     "desc": "OpenFuse 是一个可自托管的个人 AI 助手应用，给智能体配上浏览器、终端和文件系统，让它能真正动手干活。你只需说出目标，比如「查收学校旅行邮件并研究水族馆展品」，它就会制定计划、浏览网页、读写文件、处理 PDF，并实时展示每一步，你还能随时接管它的浏览器或终端。它解决了普通聊天机器人只能动嘴、无法持续执行多步任务的问题，适合想搭建或定制私人智能体的开发者。",
+     "site": "无",
+     "note": "",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "name": "移动 / 桌面应用",
+   "emoji": "📱",
+   "items": [
+    {
+     "repo": "joeseesun/subcast",
+     "url": "https://github.com/joeseesun/subcast",
+     "owner": "joeseesun",
+     "stars": 333,
+     "updated": "2026-11-26",
+     "lists": [],
+     "desc": "SubCast（声渡）是一款跨平台桌面应用，专为听不懂海外播客和 YouTube 的用户设计。它能订阅频道或 RSS，自动获取或在本机识别音频并翻译成双语字幕，逐句对照播放；还提供 AI 导读、带时间戳的问答和精读长文。比如听一期两小时的英文播客，你可以直接问 AI「这期讲了什么」，点回答里的时间戳就能跳回原话，省去反复拖进度条的麻烦。",
+     "site": "https://subcast.qiaomu.ai",
+     "note": "",
+     "tags": []
+    },
+    {
+     "repo": "ultrazg/horizon",
+     "url": "https://github.com/ultrazg/horizon",
+     "owner": "ultrazg",
+     "stars": 70,
+     "updated": "2026-11-27",
+     "lists": [],
+     "desc": "horizon 是一个第三方小宇宙播客桌面客户端，用 wails（Go）加 React 构建，支持 Windows 和 macOS。它把手机上的小宇宙搬到了电脑桌面，方便在办公或学习时直接收听、浏览播客内容，无需频繁切换手机。项目还内置本地 API 服务，启动后可通过 localhost 访问接口文档。适合喜欢在电脑上听播客的用户，但需注意第三方登录可能触发账号风控。",
+     "site": "无",
+     "note": "",
+     "tags": []
+    }
+   ]
+  }
+ ],
+ "kind": "weekly",
+ "period_start": "2026-11-23",
+ "period_end": "2026-11-30"
+}
