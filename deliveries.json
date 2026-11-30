@@ -24759,7 +24759,7 @@
   ]
  },
  "monthly:2026-11": {
-  "status": "prepared",
+  "status": "sending",
   "report": {
    "new_count": 63,
    "skipped": 0,
@@ -25869,7 +25869,7 @@
       ]
      }
     },
-    "status": "pending"
+    "status": "sending"
    },
    {
     "message": {
