@@ -86,16 +86,16 @@
     "daily",
     "weekly"
    ],
-   "stars": 323655,
+   "stars": 338937,
    "owner": "mattpocock",
    "homepage": "https://aihero.dev/skills",
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
    "language": "Shell",
    "topics": [],
-   "updated": "2026-11-13",
-   "metadata_date": "2026-11-14",
+   "updated": "2026-12-04",
+   "metadata_date": "2026-12-04",
    "first_seen": "2026-10-07T10:00:10.890893+08:00",
-   "last_seen": "2026-11-14T20:00:40.284788+08:00"
+   "last_seen": "2026-12-04T20:00:43.036792+08:00"
   },
   "heygen-com/hyperframes": {
    "repo": "heygen-com/hyperframes",
@@ -209,7 +209,7 @@
    "updated": "2026-12-03",
    "metadata_date": "2026-12-04",
    "first_seen": "2026-10-07T10:00:13.945480+08:00",
-   "last_seen": "2026-12-04T17:00:45.258880+08:00"
+   "last_seen": "2026-12-04T20:00:50.577071+08:00"
   },
   "affaan-m/ECC": {
    "repo": "affaan-m/ECC",
@@ -786,7 +786,7 @@
    "updated": "2026-12-01",
    "metadata_date": "2026-12-04",
    "first_seen": "2026-10-07T10:00:29.400998+08:00",
-   "last_seen": "2026-12-04T17:00:45.258908+08:00"
+   "last_seen": "2026-12-04T20:00:50.577031+08:00"
   },
   "byoungd/up": {
    "repo": "byoungd/up",
@@ -1331,7 +1331,7 @@
    "updated": "2026-12-03",
    "metadata_date": "2026-12-04",
    "first_seen": "2026-10-09T19:07:07.458382+08:00",
-   "last_seen": "2026-12-04T17:00:45.258878+08:00"
+   "last_seen": "2026-12-04T20:00:50.577075+08:00"
   },
   "Robbyant/lingbot-map": {
    "repo": "Robbyant/lingbot-map",
@@ -1925,7 +1925,7 @@
    "updated": "2026-11-20",
    "metadata_date": "2026-12-04",
    "first_seen": "2026-10-14T20:38:20.599871+08:00",
-   "last_seen": "2026-12-04T17:00:45.258865+08:00"
+   "last_seen": "2026-12-04T20:00:50.577066+08:00"
   },
   "ifixai-ai/iFixAi": {
    "repo": "ifixai-ai/iFixAi",
@@ -2125,6 +2125,7 @@
    "repo": "obra/superpowers",
    "lists": [
     "daily",
+    "monthly",
     "weekly"
    ],
    "stars": 332106,
@@ -2145,7 +2146,7 @@
    "updated": "2026-11-28",
    "metadata_date": "2026-12-04",
    "first_seen": "2026-10-15T20:00:43.272751+08:00",
-   "last_seen": "2026-12-04T17:00:45.258857+08:00"
+   "last_seen": "2026-12-04T20:00:50.577083+08:00"
   },
   "ruvnet/ruflo": {
    "repo": "ruvnet/ruflo",
@@ -2394,13 +2395,12 @@
     "daily",
     "weekly"
    ],
-   "stars": 107874,
+   "stars": 155578,
    "owner": "stablyai",
    "homepage": "https://orca.dev",
-   "description": "Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code). Run any coding agent with your own subscription. Available on desktop, mobile and remote runtime.",
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "language": "TypeScript",
    "topics": [
-    "ade",
     "agent-ide",
     "ai-agents",
     "automation",
@@ -2417,14 +2417,15 @@
     "orchestration",
     "pi",
     "runtime",
+    "swarm",
     "terminal",
     "worktrees",
     "yc-backed"
    ],
-   "updated": "2026-10-27",
-   "metadata_date": "2026-10-28",
+   "updated": "2026-12-04",
+   "metadata_date": "2026-12-04",
    "first_seen": "2026-10-17T20:00:41.381272+08:00",
-   "last_seen": "2026-10-28T17:00:38.870857+08:00"
+   "last_seen": "2026-12-04T20:00:51.621941+08:00"
   },
   "anomalyco/opencode": {
    "repo": "anomalyco/opencode",
@@ -3215,11 +3216,11 @@
     "daily",
     "weekly"
    ],
-   "stars": 120249,
+   "stars": 124729,
    "owner": "TauricResearch",
-   "homepage": "https://arxiv.org/pdf/2412.20138",
-   "description": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
-   "language": "Python",
+   "homepage": "https://tauric.ai",
+   "description": "TradingAgents: Towards Agentic Finance Research",
+   "language": "TypeScript",
    "topics": [
     "agent",
     "finance",
@@ -3227,10 +3228,10 @@
     "multiagent",
     "trading"
    ],
-   "updated": "2026-10-27",
-   "metadata_date": "2026-11-04",
+   "updated": "2026-12-01",
+   "metadata_date": "2026-12-04",
    "first_seen": "2026-10-25T18:59:14.321042+08:00",
-   "last_seen": "2026-11-04T17:00:39.748272+08:00"
+   "last_seen": "2026-12-04T20:00:50.843815+08:00"
   },
   "JetBrains/thinkrail": {
    "repo": "JetBrains/thinkrail",
@@ -3672,7 +3673,7 @@
    "updated": "2026-12-03",
    "metadata_date": "2026-12-04",
    "first_seen": "2026-10-29T20:00:45.775167+08:00",
-   "last_seen": "2026-12-04T17:00:45.258870+08:00"
+   "last_seen": "2026-12-04T20:00:48.256286+08:00"
   },
   "CopilotKit/OpenBot": {
    "repo": "CopilotKit/OpenBot",
@@ -3746,7 +3747,7 @@
    "updated": "2026-12-03",
    "metadata_date": "2026-12-04",
    "first_seen": "2026-10-30T20:00:43.316395+08:00",
-   "last_seen": "2026-12-04T17:00:45.258885+08:00"
+   "last_seen": "2026-12-04T20:00:47.452728+08:00"
   },
   "lightpanda-io/browser": {
    "repo": "lightpanda-io/browser",
@@ -4244,9 +4245,11 @@
   "p-e-w/heretic": {
    "repo": "p-e-w/heretic",
    "lists": [
-    "daily"
+    "daily",
+    "monthly",
+    "weekly"
    ],
-   "stars": 38612,
+   "stars": 45385,
    "owner": "p-e-w",
    "homepage": "https://heretic-project.org",
    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
@@ -4260,10 +4263,10 @@
     "llm",
     "transformer"
    ],
-   "updated": "2026-11-03",
-   "metadata_date": "2026-11-04",
+   "updated": "2026-11-28",
+   "metadata_date": "2026-12-04",
    "first_seen": "2026-11-02T20:00:54.939094+08:00",
-   "last_seen": "2026-11-04T17:00:39.748214+08:00"
+   "last_seen": "2026-12-04T20:00:45.386346+08:00"
   },
   "floci-io/floci": {
    "repo": "floci-io/floci",
@@ -4326,18 +4329,19 @@
    "repo": "NVIDIA/auto-ontology",
    "lists": [
     "daily",
+    "monthly",
     "weekly"
    ],
-   "stars": 12501,
+   "stars": 19116,
    "owner": "NVIDIA",
    "homepage": "",
    "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
    "language": "Python",
    "topics": [],
-   "updated": "2026-11-13",
-   "metadata_date": "2026-11-14",
+   "updated": "2026-12-04",
+   "metadata_date": "2026-12-04",
    "first_seen": "2026-11-04T20:00:44.703514+08:00",
-   "last_seen": "2026-11-14T20:00:40.284771+08:00"
+   "last_seen": "2026-12-04T20:00:52.440277+08:00"
   },
   "github/spec-kit": {
    "repo": "github/spec-kit",
@@ -4671,7 +4675,7 @@
    "updated": "2026-12-03",
    "metadata_date": "2026-12-04",
    "first_seen": "2026-11-05T20:00:47.463938+08:00",
-   "last_seen": "2026-12-04T17:00:45.258957+08:00"
+   "last_seen": "2026-12-04T20:00:53.745111+08:00"
   },
   "ConardLi/garden-skills": {
    "repo": "ConardLi/garden-skills",
@@ -5047,7 +5051,7 @@
    "updated": "2026-12-03",
    "metadata_date": "2026-12-04",
    "first_seen": "2026-11-07T20:00:45.236343+08:00",
-   "last_seen": "2026-12-04T17:00:45.258941+08:00"
+   "last_seen": "2026-12-04T20:00:50.577088+08:00"
   },
   "tailwindlabs/tailwindcss": {
    "repo": "tailwindlabs/tailwindcss",
@@ -5210,9 +5214,10 @@
    "repo": "ZhuLinsen/daily_stock_analysis",
    "lists": [
     "daily",
+    "monthly",
     "weekly"
    ],
-   "stars": 73309,
+   "stars": 75917,
    "owner": "ZhuLinsen",
    "homepage": "https://dsa.zhulinsen.tech",
    "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
@@ -5226,10 +5231,10 @@
     "quantitative-finance",
     "quantitative-trading"
    ],
-   "updated": "2026-11-18",
-   "metadata_date": "2026-11-19",
+   "updated": "2026-12-03",
+   "metadata_date": "2026-12-04",
    "first_seen": "2026-11-09T20:00:48.299793+08:00",
-   "last_seen": "2026-11-19T19:18:36.292901+08:00"
+   "last_seen": "2026-12-04T20:00:54.835586+08:00"
   },
   "homeassistant-ai/ha-mcp": {
    "repo": "homeassistant-ai/ha-mcp",
@@ -5530,7 +5535,7 @@
    "updated": "2026-12-03",
    "metadata_date": "2026-12-04",
    "first_seen": "2026-11-13T20:00:45.770901+08:00",
-   "last_seen": "2026-12-04T17:00:45.258850+08:00"
+   "last_seen": "2026-12-04T20:00:45.886504+08:00"
   },
   "louislam/uptime-kuma": {
    "repo": "louislam/uptime-kuma",
@@ -5581,6 +5586,7 @@
    "repo": "tradermonty/claude-trading-skills",
    "lists": [
     "daily",
+    "monthly",
     "weekly"
    ],
    "stars": 9616,
@@ -5592,7 +5598,7 @@
    "updated": "2026-12-03",
    "metadata_date": "2026-12-04",
    "first_seen": "2026-11-13T20:00:48.678708+08:00",
-   "last_seen": "2026-12-04T17:00:45.258905+08:00"
+   "last_seen": "2026-12-04T20:00:53.745076+08:00"
   },
   "tailscale/tailcat": {
    "repo": "tailscale/tailcat",
@@ -5650,7 +5656,7 @@
    "updated": "2026-12-03",
    "metadata_date": "2026-12-04",
    "first_seen": "2026-11-13T20:00:51.468208+08:00",
-   "last_seen": "2026-12-04T17:00:45.258899+08:00"
+   "last_seen": "2026-12-04T20:00:50.577079+08:00"
   },
   "lobehub/lobehub": {
    "repo": "lobehub/lobehub",
@@ -5682,9 +5688,10 @@
   "google/elephant-goldfish-model": {
    "repo": "google/elephant-goldfish-model",
    "lists": [
+    "monthly",
     "weekly"
    ],
-   "stars": 20258,
+   "stars": 24810,
    "owner": "google",
    "homepage": "https://egm.dev",
    "description": "Open-source plugin for designing and reviewing software with agents",
@@ -5707,10 +5714,10 @@
     "prompt-engineering",
     "spec-driven-development"
    ],
-   "updated": "2026-11-16",
-   "metadata_date": "2026-11-17",
+   "updated": "2026-12-04",
+   "metadata_date": "2026-12-04",
    "first_seen": "2026-11-14T02:00:55.118606+08:00",
-   "last_seen": "2026-11-17T17:00:41.653005+08:00"
+   "last_seen": "2026-12-04T20:00:54.068686+08:00"
   },
   "Vincentwei1021/video-shotcraft": {
    "repo": "Vincentwei1021/video-shotcraft",
@@ -5882,7 +5889,7 @@
    "updated": "2026-12-03",
    "metadata_date": "2026-12-04",
    "first_seen": "2026-11-15T23:00:45.013188+08:00",
-   "last_seen": "2026-12-04T17:00:45.258860+08:00"
+   "last_seen": "2026-12-04T20:00:46.664369+08:00"
   },
   "ggml-org/ggml": {
    "repo": "ggml-org/ggml",
@@ -5935,7 +5942,7 @@
    "updated": "2026-12-03",
    "metadata_date": "2026-12-04",
    "first_seen": "2026-11-15T23:00:46.542393+08:00",
-   "last_seen": "2026-12-04T17:00:45.258833+08:00"
+   "last_seen": "2026-12-04T20:00:44.358085+08:00"
   },
   "NVIDIA/SkillEvaluator": {
    "repo": "NVIDIA/SkillEvaluator",
@@ -6031,6 +6038,7 @@
    "repo": "mvanhorn/last30days-skill",
    "lists": [
     "daily",
+    "monthly",
     "weekly"
    ],
    "stars": 80107,
@@ -6063,7 +6071,7 @@
    "updated": "2026-12-03",
    "metadata_date": "2026-12-04",
    "first_seen": "2026-11-16T23:00:45.388370+08:00",
-   "last_seen": "2026-12-04T17:00:45.258891+08:00"
+   "last_seen": "2026-12-04T20:00:48.256251+08:00"
   },
   "google-research/paper-orchestra": {
    "repo": "google-research/paper-orchestra",
@@ -6141,7 +6149,7 @@
    "updated": "2026-12-03",
    "metadata_date": "2026-12-04",
    "first_seen": "2026-11-16T23:00:49.023924+08:00",
-   "last_seen": "2026-12-04T17:00:45.258946+08:00"
+   "last_seen": "2026-12-04T20:00:52.940470+08:00"
   },
   "jingyaogong/minimind": {
    "repo": "jingyaogong/minimind",
@@ -6511,7 +6519,8 @@
   "toeverything/AFFiNE": {
    "repo": "toeverything/AFFiNE",
    "lists": [
-    "daily"
+    "daily",
+    "weekly"
    ],
    "stars": 82046,
    "owner": "toeverything",
@@ -6541,7 +6550,7 @@
    "updated": "2026-12-03",
    "metadata_date": "2026-12-04",
    "first_seen": "2026-11-19T20:00:48.175024+08:00",
-   "last_seen": "2026-12-04T17:00:45.258937+08:00"
+   "last_seen": "2026-12-04T20:00:52.940434+08:00"
   },
   "XiaoYouChR/Ghost-Downloader-3": {
    "repo": "XiaoYouChR/Ghost-Downloader-3",
@@ -6582,7 +6591,8 @@
   "zhouxiaoka/autoclip": {
    "repo": "zhouxiaoka/autoclip",
    "lists": [
-    "daily"
+    "daily",
+    "weekly"
    ],
    "stars": 21492,
    "owner": "zhouxiaoka",
@@ -6614,7 +6624,7 @@
    "updated": "2026-12-03",
    "metadata_date": "2026-12-04",
    "first_seen": "2026-11-19T20:00:50.601463+08:00",
-   "last_seen": "2026-12-04T17:00:45.258950+08:00"
+   "last_seen": "2026-12-04T20:00:47.452692+08:00"
   },
   "yetone/magpie": {
    "repo": "yetone/magpie",
@@ -6805,12 +6815,245 @@
    "metadata_date": "2026-12-04",
    "first_seen": "2026-12-03T23:00:49.433093+08:00",
    "last_seen": "2026-12-04T17:00:45.258952+08:00"
+  },
+  "anthropics/formal-math": {
+   "repo": "anthropics/formal-math",
+   "lists": [
+    "weekly"
+   ],
+   "stars": 1844,
+   "owner": "anthropics",
+   "homepage": "",
+   "description": "",
+   "language": "Lean",
+   "topics": [],
+   "updated": "2026-12-02",
+   "metadata_date": "2026-12-04",
+   "first_seen": "2026-12-04T20:00:43.857929+08:00",
+   "last_seen": "2026-12-04T20:00:43.857941+08:00"
+  },
+  "bitcoin/bitcoin": {
+   "repo": "bitcoin/bitcoin",
+   "lists": [
+    "daily"
+   ],
+   "stars": 90867,
+   "owner": "bitcoin",
+   "homepage": "https://bitcoincore.org/en/download",
+   "description": "Bitcoin Core integration/staging tree",
+   "language": "C++",
+   "topics": [
+    "bitcoin",
+    "c-plus-plus",
+    "cryptocurrency",
+    "cryptography",
+    "p2p"
+   ],
+   "updated": "2026-12-03",
+   "metadata_date": "2026-12-04",
+   "first_seen": "2026-12-04T20:00:44.640516+08:00",
+   "last_seen": "2026-12-04T20:00:44.640527+08:00"
+  },
+  "thesysdev/openui": {
+   "repo": "thesysdev/openui",
+   "lists": [
+    "daily"
+   ],
+   "stars": 16717,
+   "owner": "thesysdev",
+   "homepage": "https://www.openui.com",
+   "description": "The Open Standard for Generative UI",
+   "language": "TypeScript",
+   "topics": [
+    "ag-ui",
+    "agent",
+    "agents",
+    "ai",
+    "generative-ui",
+    "javascript",
+    "langchain",
+    "llm",
+    "mastra",
+    "react"
+   ],
+   "updated": "2026-12-04",
+   "metadata_date": "2026-12-04",
+   "first_seen": "2026-12-04T20:00:46.164137+08:00",
+   "last_seen": "2026-12-04T20:00:46.164149+08:00"
+  },
+  "andrewyng/openworker": {
+   "repo": "andrewyng/openworker",
+   "lists": [
+    "daily"
+   ],
+   "stars": 20179,
+   "owner": "andrewyng",
+   "homepage": "http://openworker.com",
+   "description": "",
+   "language": "Python",
+   "topics": [],
+   "updated": "2026-12-04",
+   "metadata_date": "2026-12-04",
+   "first_seen": "2026-12-04T20:00:46.952529+08:00",
+   "last_seen": "2026-12-04T20:00:46.952542+08:00"
+  },
+  "Universidade-Livre/ciencia-da-computacao": {
+   "repo": "Universidade-Livre/ciencia-da-computacao",
+   "lists": [
+    "daily"
+   ],
+   "stars": 21196,
+   "owner": "Universidade-Livre",
+   "homepage": "",
+   "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+   "language": "",
+   "topics": [
+    "awesome-list",
+    "brasil",
+    "ciencia-da-computacao",
+    "computer-science",
+    "curriculo",
+    "cursos",
+    "hacktoberfest"
+   ],
+   "updated": "2026-05-20",
+   "metadata_date": "2026-12-04",
+   "first_seen": "2026-12-04T20:00:47.756094+08:00",
+   "last_seen": "2026-12-04T20:00:47.756106+08:00"
+  },
+  "ravindu644/Droidspaces-OSS": {
+   "repo": "ravindu644/Droidspaces-OSS",
+   "lists": [
+    "daily"
+   ],
+   "stars": 2877,
+   "owner": "ravindu644",
+   "homepage": "https://www.droidspaces.org",
+   "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "containerization",
+    "docker",
+    "droidspaces",
+    "kernelsu",
+    "lxc",
+    "namespaces",
+    "rooting"
+   ],
+   "updated": "2026-12-04",
+   "metadata_date": "2026-12-04",
+   "first_seen": "2026-12-04T20:00:48.511191+08:00",
+   "last_seen": "2026-12-04T20:00:48.511204+08:00"
+  },
+  "VoltAgent/awesome-design-md": {
+   "repo": "VoltAgent/awesome-design-md",
+   "lists": [
+    "weekly"
+   ],
+   "stars": 132411,
+   "owner": "VoltAgent",
+   "homepage": "https://getdesign.md/design-md-pro",
+   "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "language": "",
+   "topics": [
+    "awesome-list",
+    "design-md",
+    "design-system",
+    "design-tokens",
+    "figma",
+    "landing-page",
+    "vibe-coding",
+    "vibe-design",
+    "vibecoding"
+   ],
+   "updated": "2026-12-02",
+   "metadata_date": "2026-12-04",
+   "first_seen": "2026-12-04T20:00:49.259122+08:00",
+   "last_seen": "2026-12-04T20:00:49.259135+08:00"
+  },
+  "Infisical/infisical": {
+   "repo": "Infisical/infisical",
+   "lists": [
+    "daily"
+   ],
+   "stars": 31088,
+   "owner": "Infisical",
+   "homepage": "https://infisical.com",
+   "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "language": "TypeScript",
+   "topics": [
+    "acme",
+    "agents",
+    "ai-agents",
+    "certificate-management",
+    "devsecops",
+    "environment-variables",
+    "kubernetes",
+    "open-source",
+    "pam",
+    "pki",
+    "postgres",
+    "private-ca",
+    "privileged-access-management",
+    "secret-management",
+    "secret-manager",
+    "secrets",
+    "secrets-management",
+    "security",
+    "security-tools",
+    "vault"
+   ],
+   "updated": "2026-12-04",
+   "metadata_date": "2026-12-04",
+   "first_seen": "2026-12-04T20:00:50.076874+08:00",
+   "last_seen": "2026-12-04T20:00:50.076887+08:00"
+  },
+  "yc-software/qm": {
+   "repo": "yc-software/qm",
+   "lists": [
+    "weekly"
+   ],
+   "stars": 16219,
+   "owner": "yc-software",
+   "homepage": "https://labs.ycombinator.com/qm",
+   "description": "Multiplayer agent harness for teams",
+   "language": "TypeScript",
+   "topics": [
+    "ai",
+    "assistant",
+    "harness",
+    "qm"
+   ],
+   "updated": "2026-12-04",
+   "metadata_date": "2026-12-04",
+   "first_seen": "2026-12-04T20:00:53.244925+08:00",
+   "last_seen": "2026-12-04T20:00:53.244937+08:00"
+  },
+  "LadybirdBrowser/ladybird": {
+   "repo": "LadybirdBrowser/ladybird",
+   "lists": [
+    "monthly"
+   ],
+   "stars": 70348,
+   "owner": "LadybirdBrowser",
+   "homepage": "https://ladybird.org",
+   "description": "Truly independent web browser",
+   "language": "Rust",
+   "topics": [
+    "browser",
+    "browser-engine"
+   ],
+   "updated": "2026-12-04",
+   "metadata_date": "2026-12-04",
+   "first_seen": "2026-12-04T20:00:55.615820+08:00",
+   "last_seen": "2026-12-04T20:00:55.615834+08:00"
   }
  },
- "last_collected": "2026-12-04T17:00:45.258960+08:00",
+ "last_collected": "2026-12-04T20:00:56.115988+08:00",
  "list_counts": {
-  "daily": 16,
-  "weekly": 16,
-  "monthly": 20
+  "daily": 10,
+  "weekly": 14,
+  "monthly": 18
  }
 }
