@@ -186,8 +186,8 @@
  "karpathy/nanochat": "2026-11-03",
  "p-e-w/heretic": "2026-12-03",
  "D4Vinci/Scrapling": "2026-12-03",
- "Usagi-org/ai-goofish-monitor": "2026-11-04",
- "floci-io/floci": "2026-11-04",
+ "Usagi-org/ai-goofish-monitor": "2026-12-04",
+ "floci-io/floci": "2026-12-04",
  "scenario-labs/skills": "2026-11-05",
  "NVIDIA/auto-ontology": "2026-11-05",
  "Thysrael/Horizon": "2026-11-05",
@@ -277,5 +277,7 @@
  "yetone/magpie": "2026-11-24",
  "Ebony-Vinyl/dsh-our-free-model": "2026-11-25",
  "n8n-io/nod": "2026-11-26",
- "obsidianmd/obsidian-skills": "2026-11-27"
+ "obsidianmd/obsidian-skills": "2026-11-27",
+ "Jakeschincariol/replica-skill": "2026-12-04",
+ "jiwoochris/artex-global": "2026-12-04"
 }
