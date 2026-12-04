@@ -28306,7 +28306,7 @@
   ]
  },
  "daily:2026-12-04": {
-  "status": "sending",
+  "status": "prepared",
   "report": {
    "date": "2026-12-04",
    "new_count": 4,
@@ -28588,7 +28588,11 @@
       ]
      }
     },
-    "status": "sending"
+    "status": "sent",
+    "receipt": {
+     "code": 0,
+     "confirmed_at": "2026-12-04T08:01:44.074992+08:00"
+    }
    }
   ]
  }
