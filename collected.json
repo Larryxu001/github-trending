@@ -95,7 +95,7 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-10-07T10:00:10.890893+08:00",
-   "last_seen": "2026-12-05T17:00:44.385608+08:00"
+   "last_seen": "2026-12-05T20:00:43.589929+08:00"
   },
   "heygen-com/hyperframes": {
    "repo": "heygen-com/hyperframes",
@@ -209,7 +209,7 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-10-07T10:00:13.945480+08:00",
-   "last_seen": "2026-12-05T17:00:44.385691+08:00"
+   "last_seen": "2026-12-05T20:00:45.311669+08:00"
   },
   "affaan-m/ECC": {
    "repo": "affaan-m/ECC",
@@ -786,7 +786,7 @@
    "updated": "2026-12-01",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-10-07T10:00:29.400998+08:00",
-   "last_seen": "2026-12-05T17:00:44.385678+08:00"
+   "last_seen": "2026-12-05T20:00:44.437306+08:00"
   },
   "byoungd/up": {
    "repo": "byoungd/up",
@@ -1331,7 +1331,7 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-10-09T19:07:07.458382+08:00",
-   "last_seen": "2026-12-05T17:00:44.385684+08:00"
+   "last_seen": "2026-12-05T20:00:45.311663+08:00"
   },
   "Robbyant/lingbot-map": {
    "repo": "Robbyant/lingbot-map",
@@ -1696,16 +1696,16 @@
    "lists": [
     "daily"
    ],
-   "stars": 69054,
+   "stars": 76857,
    "owner": "Alishahryar1",
    "homepage": "",
    "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
    "language": "Python",
    "topics": [],
-   "updated": "2026-11-12",
-   "metadata_date": "2026-11-13",
+   "updated": "2026-12-03",
+   "metadata_date": "2026-12-05",
    "first_seen": "2026-10-12T21:01:44.096961+08:00",
-   "last_seen": "2026-11-13T17:00:43.175560+08:00"
+   "last_seen": "2026-12-05T20:00:45.680115+08:00"
   },
   "rohitg00/ai-engineering-from-scratch": {
    "repo": "rohitg00/ai-engineering-from-scratch",
@@ -1925,7 +1925,7 @@
    "updated": "2026-11-20",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-10-14T20:38:20.599871+08:00",
-   "last_seen": "2026-12-05T17:00:44.385680+08:00"
+   "last_seen": "2026-12-05T20:00:43.589947+08:00"
   },
   "ifixai-ai/iFixAi": {
    "repo": "ifixai-ai/iFixAi",
@@ -2146,7 +2146,7 @@
    "updated": "2026-11-28",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-10-15T20:00:43.272751+08:00",
-   "last_seen": "2026-12-05T17:00:44.385687+08:00"
+   "last_seen": "2026-12-05T20:00:45.311674+08:00"
   },
   "ruvnet/ruflo": {
    "repo": "ruvnet/ruflo",
@@ -2425,7 +2425,7 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-10-17T20:00:41.381272+08:00",
-   "last_seen": "2026-12-05T17:00:44.385694+08:00"
+   "last_seen": "2026-12-05T20:00:45.311633+08:00"
   },
   "anomalyco/opencode": {
    "repo": "anomalyco/opencode",
@@ -3673,7 +3673,7 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-10-29T20:00:45.775167+08:00",
-   "last_seen": "2026-12-05T17:00:44.385671+08:00"
+   "last_seen": "2026-12-05T20:00:45.311687+08:00"
   },
   "CopilotKit/OpenBot": {
    "repo": "CopilotKit/OpenBot",
@@ -3747,7 +3747,7 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-10-30T20:00:43.316395+08:00",
-   "last_seen": "2026-12-05T17:00:44.385665+08:00"
+   "last_seen": "2026-12-05T20:00:43.589923+08:00"
   },
   "lightpanda-io/browser": {
    "repo": "lightpanda-io/browser",
@@ -4266,7 +4266,7 @@
    "updated": "2026-11-28",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-11-02T20:00:54.939094+08:00",
-   "last_seen": "2026-12-05T17:00:44.385658+08:00"
+   "last_seen": "2026-12-05T20:00:42.696880+08:00"
   },
   "floci-io/floci": {
    "repo": "floci-io/floci",
@@ -4341,7 +4341,7 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-11-04T20:00:44.703514+08:00",
-   "last_seen": "2026-12-05T17:00:44.385696+08:00"
+   "last_seen": "2026-12-05T20:00:48.849976+08:00"
   },
   "github/spec-kit": {
    "repo": "github/spec-kit",
@@ -4675,7 +4675,7 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-11-05T20:00:47.463938+08:00",
-   "last_seen": "2026-12-05T17:00:44.385707+08:00"
+   "last_seen": "2026-12-05T20:00:47.090959+08:00"
   },
   "ConardLi/garden-skills": {
    "repo": "ConardLi/garden-skills",
@@ -5051,7 +5051,7 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-11-07T20:00:45.236343+08:00",
-   "last_seen": "2026-12-05T17:00:44.385689+08:00"
+   "last_seen": "2026-12-05T20:00:46.180271+08:00"
   },
   "tailwindlabs/tailwindcss": {
    "repo": "tailwindlabs/tailwindcss",
@@ -5234,7 +5234,7 @@
    "updated": "2026-12-03",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-11-09T20:00:48.299793+08:00",
-   "last_seen": "2026-12-05T17:00:44.385710+08:00"
+   "last_seen": "2026-12-05T20:00:48.849971+08:00"
   },
   "homeassistant-ai/ha-mcp": {
    "repo": "homeassistant-ai/ha-mcp",
@@ -5496,7 +5496,7 @@
    "lists": [
     "daily"
    ],
-   "stars": 134398,
+   "stars": 137398,
    "owner": "ggml-org",
    "homepage": "https://llama.app",
    "description": "LLM inference in C/C++",
@@ -5504,10 +5504,10 @@
    "topics": [
     "ggml"
    ],
-   "updated": "2026-11-12",
-   "metadata_date": "2026-11-13",
+   "updated": "2026-12-05",
+   "metadata_date": "2026-12-05",
    "first_seen": "2026-11-12T20:00:50.837626+08:00",
-   "last_seen": "2026-11-13T17:00:43.175565+08:00"
+   "last_seen": "2026-12-05T20:00:44.811506+08:00"
   },
   "backnotprop/plannotator": {
    "repo": "backnotprop/plannotator",
@@ -5535,7 +5535,7 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-11-13T20:00:45.770901+08:00",
-   "last_seen": "2026-12-05T17:00:44.385652+08:00"
+   "last_seen": "2026-12-05T20:00:41.828819+08:00"
   },
   "louislam/uptime-kuma": {
    "repo": "louislam/uptime-kuma",
@@ -5598,7 +5598,7 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-11-13T20:00:48.678708+08:00",
-   "last_seen": "2026-12-05T17:00:44.385705+08:00"
+   "last_seen": "2026-12-05T20:00:47.090924+08:00"
   },
   "tailscale/tailcat": {
    "repo": "tailscale/tailcat",
@@ -5656,7 +5656,7 @@
    "updated": "2026-12-03",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-11-13T20:00:51.468208+08:00",
-   "last_seen": "2026-12-05T17:00:44.385692+08:00"
+   "last_seen": "2026-12-05T20:00:47.090953+08:00"
   },
   "lobehub/lobehub": {
    "repo": "lobehub/lobehub",
@@ -5717,7 +5717,7 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-11-14T02:00:55.118606+08:00",
-   "last_seen": "2026-12-05T17:00:44.385708+08:00"
+   "last_seen": "2026-12-05T20:00:48.849941+08:00"
   },
   "Vincentwei1021/video-shotcraft": {
    "repo": "Vincentwei1021/video-shotcraft",
@@ -5889,7 +5889,7 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-11-15T23:00:45.013188+08:00",
-   "last_seen": "2026-12-05T17:00:44.385660+08:00"
+   "last_seen": "2026-12-05T20:00:42.696909+08:00"
   },
   "ggml-org/ggml": {
    "repo": "ggml-org/ggml",
@@ -6071,7 +6071,7 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-11-16T23:00:45.388370+08:00",
-   "last_seen": "2026-12-05T17:00:44.385669+08:00"
+   "last_seen": "2026-12-05T20:00:43.589933+08:00"
   },
   "google-research/paper-orchestra": {
    "repo": "google-research/paper-orchestra",
@@ -6149,7 +6149,7 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-11-16T23:00:49.023924+08:00",
-   "last_seen": "2026-12-05T17:00:44.385701+08:00"
+   "last_seen": "2026-12-05T20:00:45.311679+08:00"
   },
   "jingyaogong/minimind": {
    "repo": "jingyaogong/minimind",
@@ -6450,9 +6450,10 @@
   "mjmirza/app-store-compliance": {
    "repo": "mjmirza/app-store-compliance",
    "lists": [
-    "daily"
+    "daily",
+    "weekly"
    ],
-   "stars": 10891,
+   "stars": 11171,
    "owner": "mjmirza",
    "homepage": "https://mjmirza.github.io/app-store-compliance/",
    "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
@@ -6479,10 +6480,10 @@
     "pre-submission-checklist",
     "privacy-manifest"
    ],
-   "updated": "2026-12-03",
-   "metadata_date": "2026-12-04",
+   "updated": "2026-12-05",
+   "metadata_date": "2026-12-05",
    "first_seen": "2026-11-19T20:00:46.552899+08:00",
-   "last_seen": "2026-12-04T17:00:45.258924+08:00"
+   "last_seen": "2026-12-05T20:00:47.473432+08:00"
   },
   "Tracer-Cloud/opensre": {
    "repo": "Tracer-Cloud/opensre",
@@ -6624,7 +6625,7 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-11-19T20:00:50.601463+08:00",
-   "last_seen": "2026-12-05T17:00:44.385663+08:00"
+   "last_seen": "2026-12-05T20:00:43.589942+08:00"
   },
   "yetone/magpie": {
    "repo": "yetone/magpie",
@@ -6725,9 +6726,10 @@
   "obsidianmd/obsidian-skills": {
    "repo": "obsidianmd/obsidian-skills",
    "lists": [
+    "monthly",
     "weekly"
    ],
-   "stars": 56041,
+   "stars": 56312,
    "owner": "obsidianmd",
    "homepage": "",
    "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
@@ -6755,9 +6757,9 @@
     "skills"
    ],
    "updated": "2026-11-26",
-   "metadata_date": "2026-12-04",
+   "metadata_date": "2026-12-05",
    "first_seen": "2026-11-27T00:37:42.911233+08:00",
-   "last_seen": "2026-12-04T17:00:45.258933+08:00"
+   "last_seen": "2026-12-05T20:00:49.191452+08:00"
   },
   "Jakeschincariol/replica-skill": {
    "repo": "Jakeschincariol/replica-skill",
@@ -6830,7 +6832,7 @@
    "updated": "2026-12-02",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-12-04T20:00:43.857929+08:00",
-   "last_seen": "2026-12-05T17:00:44.385628+08:00"
+   "last_seen": "2026-12-05T20:00:41.828814+08:00"
   },
   "bitcoin/bitcoin": {
    "repo": "bitcoin/bitcoin",
@@ -6852,12 +6854,13 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-12-04T20:00:44.640516+08:00",
-   "last_seen": "2026-12-05T17:00:44.385656+08:00"
+   "last_seen": "2026-12-05T20:00:43.589938+08:00"
   },
   "thesysdev/openui": {
    "repo": "thesysdev/openui",
    "lists": [
-    "daily"
+    "daily",
+    "weekly"
    ],
    "stars": 16974,
    "owner": "thesysdev",
@@ -6879,7 +6882,7 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-12-04T20:00:46.164137+08:00",
-   "last_seen": "2026-12-05T17:00:44.385662+08:00"
+   "last_seen": "2026-12-05T20:00:45.311683+08:00"
   },
   "andrewyng/openworker": {
    "repo": "andrewyng/openworker",
@@ -6949,6 +6952,7 @@
   "VoltAgent/awesome-design-md": {
    "repo": "VoltAgent/awesome-design-md",
    "lists": [
+    "daily",
     "weekly"
    ],
    "stars": 132849,
@@ -6970,7 +6974,7 @@
    "updated": "2026-12-02",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-12-04T20:00:49.259122+08:00",
-   "last_seen": "2026-12-05T17:00:44.385674+08:00"
+   "last_seen": "2026-12-05T20:00:43.589894+08:00"
   },
   "Infisical/infisical": {
    "repo": "Infisical/infisical",
@@ -7007,7 +7011,7 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-12-04T20:00:50.076874+08:00",
-   "last_seen": "2026-12-05T17:00:44.385685+08:00"
+   "last_seen": "2026-12-05T20:00:41.828798+08:00"
   },
   "yc-software/qm": {
    "repo": "yc-software/qm",
@@ -7028,7 +7032,7 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-05",
    "first_seen": "2026-12-04T20:00:53.244925+08:00",
-   "last_seen": "2026-12-05T17:00:44.385703+08:00"
+   "last_seen": "2026-12-05T20:00:46.180242+08:00"
   },
   "LadybirdBrowser/ladybird": {
    "repo": "LadybirdBrowser/ladybird",
@@ -7077,11 +7081,136 @@
    "metadata_date": "2026-12-05",
    "first_seen": "2026-12-05T11:00:39.859317+08:00",
    "last_seen": "2026-12-05T17:00:44.385682+08:00"
+  },
+  "jundot/omlx": {
+   "repo": "jundot/omlx",
+   "lists": [
+    "daily"
+   ],
+   "stars": 24311,
+   "owner": "jundot",
+   "homepage": "https://omlx.ai",
+   "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "language": "Python",
+   "topics": [
+    "apple-silicon",
+    "inference-server",
+    "llm",
+    "macos",
+    "mlx",
+    "openai-api"
+   ],
+   "updated": "2026-12-05",
+   "metadata_date": "2026-12-05",
+   "first_seen": "2026-12-05T20:00:42.196733+08:00",
+   "last_seen": "2026-12-05T20:00:42.196744+08:00"
+  },
+  "unslothai/unsloth": {
+   "repo": "unslothai/unsloth",
+   "lists": [
+    "daily"
+   ],
+   "stars": 80963,
+   "owner": "unslothai",
+   "homepage": "https://unsloth.ai/docs",
+   "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "language": "Python",
+   "topics": [
+    "agent",
+    "ai",
+    "chatgpt",
+    "deepseek",
+    "fine-tuning",
+    "gemma",
+    "image-generation",
+    "llama",
+    "llm",
+    "llms",
+    "openai",
+    "python",
+    "qwen",
+    "reinforcement-learning",
+    "self-hosted",
+    "stable-diffusion",
+    "text-to-speech",
+    "tts",
+    "ui",
+    "unsloth"
+   ],
+   "updated": "2026-12-05",
+   "metadata_date": "2026-12-05",
+   "first_seen": "2026-12-05T20:00:43.089738+08:00",
+   "last_seen": "2026-12-05T20:00:43.089749+08:00"
+  },
+  "Niko1221/Strata": {
+   "repo": "Niko1221/Strata",
+   "lists": [
+    "daily"
+   ],
+   "stars": 51437,
+   "owner": "Niko1221",
+   "homepage": "",
+   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "language": "C++",
+   "topics": [],
+   "updated": "2026-12-05",
+   "metadata_date": "2026-12-05",
+   "first_seen": "2026-12-05T20:00:43.937134+08:00",
+   "last_seen": "2026-12-05T20:00:43.937144+08:00"
+  },
+  "figma/mcp-server-guide": {
+   "repo": "figma/mcp-server-guide",
+   "lists": [
+    "daily"
+   ],
+   "stars": 2289,
+   "owner": "figma",
+   "homepage": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server",
+   "description": "A guide on how to use the Figma MCP server",
+   "language": "Python",
+   "topics": [],
+   "updated": "2026-12-03",
+   "metadata_date": "2026-12-05",
+   "first_seen": "2026-12-05T20:00:46.590777+08:00",
+   "last_seen": "2026-12-05T20:00:46.590788+08:00"
+  },
+  "ArnasDon/wacrm": {
+   "repo": "ArnasDon/wacrm",
+   "lists": [
+    "daily"
+   ],
+   "stars": 3067,
+   "owner": "ArnasDon",
+   "homepage": "https://wacrm.tech",
+   "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+   "language": "TypeScript",
+   "topics": [
+    "crm",
+    "crm-template",
+    "mcp-server",
+    "nextjs",
+    "no-code",
+    "open-source-crm",
+    "sales-pipeline",
+    "self-hosted",
+    "shared-inbox",
+    "supabase",
+    "team-inbox",
+    "typescript",
+    "whatsapp",
+    "whatsapp-business-api",
+    "whatsapp-cloud-api",
+    "whatsapp-crm"
+   ],
+   "updated": "2026-12-04",
+   "metadata_date": "2026-12-05",
+   "first_seen": "2026-12-05T20:00:48.349785+08:00",
+   "last_seen": "2026-12-05T20:00:48.349795+08:00"
   }
  },
- "last_collected": "2026-12-05T17:00:44.385714+08:00",
+ "last_collected": "2026-12-05T20:00:49.691555+08:00",
  "list_counts": {
-  "daily": 11,
+  "daily": 14,
   "weekly": 13,
   "monthly": 17
  }
