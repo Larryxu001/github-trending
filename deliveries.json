@@ -28597,7 +28597,7 @@
   ]
  },
  "daily:2026-12-05": {
-  "status": "prepared",
+  "status": "sending",
   "report": {
    "date": "2026-12-05",
    "new_count": 17,
@@ -28971,7 +28971,7 @@
       ]
      }
     },
-    "status": "pending"
+    "status": "sending"
    },
    {
     "message": {
