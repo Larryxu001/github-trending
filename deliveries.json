@@ -28595,5 +28595,260 @@
     }
    }
   ]
+ },
+ "daily:2026-12-05": {
+  "status": "prepared",
+  "report": {
+   "date": "2026-12-05",
+   "new_count": 17,
+   "skipped": 254,
+   "categories": [
+    {
+     "name": "Agent 技能与插件",
+     "emoji": "🧩",
+     "items": [
+      {
+       "repo": "garrytan/gstack",
+       "url": "https://github.com/garrytan/gstack",
+       "owner": "garrytan",
+       "stars": 139806,
+       "updated": "2026-11-05",
+       "lists": [
+        "daily"
+       ],
+       "desc": "这是 Garry Tan 公开的一套 Claude Code 配置，包含 23 个预设工具，分别扮演 CEO、设计师、工程经理、发布经理、文档工程师和 QA 等角色。它解决的问题是：普通用户不知道如何把 Claude Code 调教成高效的多角色协作助手。装上后，你可以让 AI 自动完成需求评审、代码审查、发布检查和文档生成等任务，比如让「QA」工具自动跑测试并生成报告。",
+       "site": "无"
+      },
+      {
+       "repo": "calesthio/OpenMontage",
+       "url": "https://github.com/calesthio/OpenMontage",
+       "owner": "calesthio",
+       "stars": 78126,
+       "updated": "2026-11-03",
+       "lists": [
+        "weekly"
+       ],
+       "desc": "OpenMontage 是一个开源的智能体视频制作系统，它把 AI 编程助手变成完整的视频工作室。项目内置 12 条制作流水线和 100 多个工具，并附带 700 多份智能体技能与制作知识文件，覆盖脚本、配音、图像生成、剪辑合成等环节。你只需在 Claude、Cursor 等助手里下达指令，它就能调用 ElevenLabs、FLUX、FFmpeg 等工具自动完成一条视频，适合想低成本做视频又不想学复杂剪辑软件的人。",
+       "site": "https://www.openmontage.video/"
+      },
+      {
+       "repo": "scenario-labs/skills",
+       "url": "https://github.com/scenario-labs/skills",
+       "owner": "scenario-labs",
+       "stars": 2911,
+       "updated": "2026-11-05",
+       "lists": [
+        "daily"
+       ],
+       "desc": "这是一个给 AI Agent 用的技能包，让 Claude Code、Codex 等智能体能够直接生成生产级的图片、视频、音频和 3D 模型。它会自动挑选合适的模型、先报价再花钱，并通过 Scenario MCP 保持角色和品牌风格一致。比如做游戏时，可以让 Agent 调用它驱动 Blender、Maya、Unreal 或 Unity 批量产出风格统一的角色和场景资产，省去手动切换工具和反复调参的麻烦。",
+       "site": "https://www.skills.sh/scenario-labs/skills"
+      }
+     ]
+    },
+    {
+     "name": "Agent 基础设施与框架",
+     "emoji": "🤖",
+     "items": [
+      {
+       "repo": "andrewyng/openworker",
+       "url": "https://github.com/andrewyng/openworker",
+       "owner": "andrewyng",
+       "stars": 20305,
+       "updated": "2026-12-04",
+       "lists": [
+        "daily"
+       ],
+       "desc": "OpenWorker 是吴恩达团队推出的开源项目，帮助开发者快速搭建能自主完成任务的 AI 智能体（Agent）。它把调用大模型、拆解任务、使用工具等复杂流程封装好，你只需描述目标，它就能自动规划步骤并执行。例如让它调研某个行业并生成报告，它会自己搜索资料、整理内容。适合想用 AI 自动化工作流但不想从零造轮子的开发者。",
+       "site": "http://openworker.com"
+      },
+      {
+       "repo": "NVIDIA/auto-ontology",
+       "url": "https://github.com/NVIDIA/auto-ontology",
+       "owner": "NVIDIA",
+       "stars": 19157,
+       "updated": "2026-12-04",
+       "lists": [
+        "daily",
+        "monthly",
+        "weekly"
+       ],
+       "desc": "Auto Ontology 是一个 Python 框架，用于在数据之上构建语义化、基于图的推理层。它解决的是大模型和智能体在查询数据时容易产生不确定结果、上下文检索不准、推理过程难以解释的问题。通过把数据组织成带语义关系的图，它能生成确定性的查询、提升检索质量，并让 AI 的决策更可解释。例如在智能体需要从企业数据库回答问题时，可先用它把数据关系理清，再稳定地生成查询语句。",
+       "site": "无"
+      },
+      {
+       "repo": "thesysdev/openui",
+       "url": "https://github.com/thesysdev/openui",
+       "owner": "thesysdev",
+       "stars": 16974,
+       "updated": "2026-12-04",
+       "lists": [
+        "daily"
+       ],
+       "desc": "OpenUI 是一个面向生成式 UI 的开放标准，用 TypeScript 实现，专为 AI Agent 设计。它让大模型不再只输出文字，而是能直接生成可交互的界面组件，比如让 Agent 根据用户需求动态渲染表单、图表或按钮。项目兼容 LangChain、Mastra 等主流 Agent 框架，解决了 AI 应用界面固定、难以随对话内容灵活变化的问题，适合构建智能助手、对话式应用等场景。",
+       "site": "https://www.openui.com"
+      },
+      {
+       "repo": "yc-software/qm",
+       "url": "https://github.com/yc-software/qm",
+       "owner": "yc-software",
+       "stars": 16243,
+       "updated": "2026-12-04",
+       "lists": [
+        "weekly"
+       ],
+       "desc": "qm 是面向团队的多人协作智能体框架，用 TypeScript 编写。它让多个成员能共享同一套 AI 助手环境，统一管理上下文、工具调用和权限，避免各自搭一套重复配置。比如团队里有人让助手查代码库、有人让它跑测试，qm 负责协调这些任务并保持状态一致，适合需要多人共用 AI 助手的研发团队。",
+       "site": "https://labs.ycombinator.com/qm"
+      }
+     ]
+    },
+    {
+     "name": "开发工具与框架",
+     "emoji": "🛠",
+     "items": [
+      {
+       "repo": "github/spec-kit",
+       "url": "https://github.com/github/spec-kit",
+       "owner": "github",
+       "stars": 148642,
+       "updated": "2026-11-07",
+       "lists": [
+        "daily",
+        "weekly"
+       ],
+       "desc": "这是 GitHub 官方推出的规范驱动开发（SDD）工具包，帮你在写代码前先把需求文档、技术方案和任务清单理清楚。它提供一套模板和流程，让 AI 编程助手（如 Copilot）按规范生成代码，避免「想到哪写到哪」。比如开发新功能时，先用它写出 PRD 和任务拆解，再让 AI 照着执行，减少返工。",
+       "site": "https://github.github.com/spec-kit/"
+      },
+      {
+       "repo": "LadybirdBrowser/ladybird",
+       "url": "https://github.com/LadybirdBrowser/ladybird",
+       "owner": "LadybirdBrowser",
+       "stars": 70407,
+       "updated": "2026-12-04",
+       "lists": [
+        "monthly"
+       ],
+       "desc": "Ladybird 是一个从零开始独立开发的网页浏览器，不基于 Chrome 或 Firefox 的内核，而是自己实现渲染引擎。它用 Rust 编写，目标是打造一个真正自主、不受大厂控制的浏览器，解决现有浏览器内核被少数公司垄断的问题。对开发者来说，它也是研究浏览器工作原理的开放平台。",
+       "site": "https://ladybird.org"
+      },
+      {
+       "repo": "The-PR-Agent/pr-agent",
+       "url": "https://github.com/The-PR-Agent/pr-agent",
+       "owner": "The-PR-Agent",
+       "stars": 15829,
+       "updated": "2026-11-10",
+       "lists": [
+        "daily",
+        "weekly"
+       ],
+       "desc": "PR Agent 是一个开源的 AI 代码审查工具，能自动分析 GitHub 拉取请求并给出改进建议。它解决了人工审查耗时、容易遗漏的问题：开发者提交 PR 后，它会自动生成描述、指出潜在 bug、建议优化写法，甚至直接给出修改代码。支持 OpenAI、Anthropic、Ollama 等多种模型，可集成到现有开发流程中，帮助团队提升代码质量和评审效率。",
+       "site": "https://www.pr-agent.ai"
+      },
+      {
+       "repo": "JiaFeiMiao-K-Cat/DiscImageStudio",
+       "url": "https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio",
+       "owner": "JiaFeiMiao-K-Cat",
+       "stars": 7138,
+       "updated": "2026-11-05",
+       "lists": [
+        "daily"
+       ],
+       "desc": "DiscImageStudio 是一个用 C# 编写的磁盘镜像处理工具，主要用于创建、编辑、转换和浏览光盘或软盘镜像文件（如 ISO、IMG 等）。它解决了普通用户难以直接查看或修改镜像内容的问题，比如你可以用它打开一个 ISO 文件，提取里面的文件，或者把一堆文件打包成新的镜像。适合需要制作启动盘、备份光盘或研究镜像格式的开发者和爱好者使用。",
+       "site": "无"
+      },
+      {
+       "repo": "ravindu644/Droidspaces-OSS",
+       "url": "https://github.com/ravindu644/Droidspaces-OSS",
+       "owner": "ravindu644",
+       "stars": 2992,
+       "updated": "2026-12-04",
+       "lists": [
+        "daily"
+       ],
+       "desc": "Droidspaces 是一个面向 Android 和 Linux 的轻量级容器运行时，类似 LXC，能原生运行完整的 Linux 发行版且几乎没有性能损耗。它解决了在手机上跑 Linux 环境时笨重、卡顿的问题，适合开发者、极客在 Android 设备上搭建开发或测试环境。比如你可以在已 root 的安卓手机上直接启动一个 Ubuntu 容器，像在电脑上一样安装软件、跑服务，而不用忍受虚拟机的开销。",
+       "site": "https://www.droidspaces.org"
+      }
+     ]
+    },
+    {
+     "name": "安全",
+     "emoji": "🔐",
+     "items": [
+      {
+       "repo": "Infisical/infisical",
+       "url": "https://github.com/Infisical/infisical",
+       "owner": "Infisical",
+       "stars": 31228,
+       "updated": "2026-12-04",
+       "lists": [
+        "daily"
+       ],
+       "desc": "Infisical 是一个开源的安全平台，集中管理密钥、证书、访问权限和 AI Agent 的身份凭证。它解决开发中密码、API 密钥散落各处、容易泄露的问题，让团队能安全地存储和分发敏感信息，并自动轮换证书。比如，你可以用它给 Kubernetes 集群统一注入环境变量，或为 AI Agent 颁发短期访问令牌，避免硬编码密钥带来的风险。",
+       "site": "https://infisical.com"
+      }
+     ]
+    },
+    {
+     "name": "学习资源",
+     "emoji": "📚",
+     "items": [
+      {
+       "repo": "VoltAgent/awesome-design-md",
+       "url": "https://github.com/VoltAgent/awesome-design-md",
+       "owner": "VoltAgent",
+       "stars": 132849,
+       "updated": "2026-12-02",
+       "lists": [
+        "weekly"
+       ],
+       "desc": "这个项目收集了各大知名品牌设计系统的 DESIGN.md 文件，把配色、字体、间距等设计规范整理成 AI 能直接读懂的说明文档。你只需把对应文件放进项目，编码智能体就能照着生成风格一致的界面，省去反复描述设计要求的麻烦。比如做落地页时放入某品牌的 DESIGN.md，AI 生成的页面就会自动贴合该品牌的视觉风格。",
+       "site": "https://getdesign.md/design-md-pro"
+      },
+      {
+       "repo": "Universidade-Livre/ciencia-da-computacao",
+       "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+       "owner": "Universidade-Livre",
+       "stars": 21260,
+       "updated": "2026-05-20",
+       "lists": [
+        "daily"
+       ],
+       "desc": "这是一个面向巴西葡萄牙语学习者的计算机科学自学路线图，汇总了从入门到进阶的课程、书籍和资料，帮助没有科班背景的人系统规划学习路径。它解决的是自学时不知道学什么、按什么顺序学的问题，比如你可以照着清单先学编程基础，再逐步深入算法、操作系统等核心课程。项目也欢迎社区贡献，适合想低成本自学的初学者参考。",
+       "site": "无"
+      },
+      {
+       "repo": "anthropics/formal-math",
+       "url": "https://github.com/anthropics/formal-math",
+       "owner": "anthropics",
+       "stars": 1887,
+       "updated": "2026-12-02",
+       "lists": [
+        "weekly"
+       ],
+       "desc": "这是 Anthropic 官方整理的 Lean 形式化数学资源库，收集用 Lean 语言编写数学证明的示例、教程和工具。它帮助想用计算机验证数学证明的人快速上手，解决形式化数学入门材料分散的问题。例如，你可以用它学习如何用 Lean 一步步证明「1+1=2」，并让机器自动检查每一步是否严谨。",
+       "site": "无"
+      }
+     ]
+    },
+    {
+     "name": "区块链",
+     "emoji": "⛓",
+     "items": [
+      {
+       "repo": "bitcoin/bitcoin",
+       "url": "https://github.com/bitcoin/bitcoin",
+       "owner": "bitcoin",
+       "stars": 90955,
+       "updated": "2026-12-04",
+       "lists": [
+        "daily"
+       ],
+       "desc": "这是比特币的官方核心实现，用 C++ 编写，负责运行比特币网络的全节点。它让任何人都能独立验证交易和区块、参与点对点网络同步，而不必信任第三方。比如你下载它并启动后，就能自己校验整条链上的每笔转账是否合法，同时为网络转发交易、维护去中心化安全。",
+       "site": "https://bitcoincore.org/en/download"
+      }
+     ]
+    }
+   ],
+   "kind": "daily"
+  }
  }
 }
