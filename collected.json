@@ -209,7 +209,7 @@
    "updated": "2026-12-05",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-10-07T10:00:13.945480+08:00",
-   "last_seen": "2026-12-06T17:00:43.102458+08:00"
+   "last_seen": "2026-12-06T20:00:44.585698+08:00"
   },
   "affaan-m/ECC": {
    "repo": "affaan-m/ECC",
@@ -786,7 +786,7 @@
    "updated": "2026-12-01",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-10-07T10:00:29.400998+08:00",
-   "last_seen": "2026-12-06T17:00:43.102453+08:00"
+   "last_seen": "2026-12-06T20:00:44.585646+08:00"
   },
   "byoungd/up": {
    "repo": "byoungd/up",
@@ -1202,7 +1202,7 @@
     "monthly",
     "weekly"
    ],
-   "stars": 110520,
+   "stars": 123804,
    "owner": "debpalash",
    "homepage": "https://voicestudio.sh",
    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
@@ -1228,10 +1228,10 @@
     "voicestudio",
     "workflow"
    ],
-   "updated": "2026-11-14",
-   "metadata_date": "2026-11-15",
+   "updated": "2026-12-06",
+   "metadata_date": "2026-12-06",
    "first_seen": "2026-10-08T19:08:02.537479+08:00",
-   "last_seen": "2026-11-15T20:00:41.136230+08:00"
+   "last_seen": "2026-12-06T20:00:42.495701+08:00"
   },
   "storytold/artcraft": {
    "repo": "storytold/artcraft",
@@ -1331,7 +1331,7 @@
    "updated": "2026-12-05",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-10-09T19:07:07.458382+08:00",
-   "last_seen": "2026-12-06T17:00:43.102467+08:00"
+   "last_seen": "2026-12-06T20:00:43.759244+08:00"
   },
   "Robbyant/lingbot-map": {
    "repo": "Robbyant/lingbot-map",
@@ -1925,7 +1925,7 @@
    "updated": "2026-11-20",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-10-14T20:38:20.599871+08:00",
-   "last_seen": "2026-12-06T17:00:43.102444+08:00"
+   "last_seen": "2026-12-06T20:00:42.171007+08:00"
   },
   "ifixai-ai/iFixAi": {
    "repo": "ifixai-ai/iFixAi",
@@ -2146,7 +2146,7 @@
    "updated": "2026-11-28",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-10-15T20:00:43.272751+08:00",
-   "last_seen": "2026-12-06T17:00:43.102475+08:00"
+   "last_seen": "2026-12-06T20:00:44.585677+08:00"
   },
   "ruvnet/ruflo": {
    "repo": "ruvnet/ruflo",
@@ -2425,7 +2425,7 @@
    "updated": "2026-12-05",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-10-17T20:00:41.381272+08:00",
-   "last_seen": "2026-12-06T17:00:43.102462+08:00"
+   "last_seen": "2026-12-06T20:00:42.171001+08:00"
   },
   "anomalyco/opencode": {
    "repo": "anomalyco/opencode",
@@ -3113,16 +3113,16 @@
     "monthly",
     "weekly"
    ],
-   "stars": 66067,
+   "stars": 67557,
    "owner": "Nutlope",
    "homepage": "https://www.usehallmark.com/",
    "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
    "language": "CSS",
    "topics": [],
    "updated": "2026-11-11",
-   "metadata_date": "2026-12-04",
+   "metadata_date": "2026-12-06",
    "first_seen": "2026-10-24T20:00:43.329883+08:00",
-   "last_seen": "2026-12-04T17:00:45.258854+08:00"
+   "last_seen": "2026-12-06T20:00:45.666269+08:00"
   },
   "pollen-robotics/microduck": {
    "repo": "pollen-robotics/microduck",
@@ -3673,7 +3673,7 @@
    "updated": "2026-12-05",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-10-29T20:00:45.775167+08:00",
-   "last_seen": "2026-12-06T17:00:43.102487+08:00"
+   "last_seen": "2026-12-06T20:00:44.585684+08:00"
   },
   "CopilotKit/OpenBot": {
    "repo": "CopilotKit/OpenBot",
@@ -3747,7 +3747,7 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-10-30T20:00:43.316395+08:00",
-   "last_seen": "2026-12-06T17:00:43.102426+08:00"
+   "last_seen": "2026-12-06T20:00:42.170980+08:00"
   },
   "lightpanda-io/browser": {
    "repo": "lightpanda-io/browser",
@@ -4266,7 +4266,7 @@
    "updated": "2026-11-28",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-11-02T20:00:54.939094+08:00",
-   "last_seen": "2026-12-06T17:00:43.102388+08:00"
+   "last_seen": "2026-12-06T20:00:42.170931+08:00"
   },
   "floci-io/floci": {
    "repo": "floci-io/floci",
@@ -5051,7 +5051,7 @@
    "updated": "2026-12-05",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-11-07T20:00:45.236343+08:00",
-   "last_seen": "2026-12-06T17:00:43.102500+08:00"
+   "last_seen": "2026-12-06T20:00:44.585702+08:00"
   },
   "tailwindlabs/tailwindcss": {
    "repo": "tailwindlabs/tailwindcss",
@@ -5234,7 +5234,7 @@
    "updated": "2026-12-05",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-11-09T20:00:48.299793+08:00",
-   "last_seen": "2026-12-06T17:00:43.102545+08:00"
+   "last_seen": "2026-12-06T20:00:44.585694+08:00"
   },
   "homeassistant-ai/ha-mcp": {
    "repo": "homeassistant-ai/ha-mcp",
@@ -5535,7 +5535,7 @@
    "updated": "2026-12-05",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-11-13T20:00:45.770901+08:00",
-   "last_seen": "2026-12-06T17:00:43.102395+08:00"
+   "last_seen": "2026-12-06T20:00:41.377976+08:00"
   },
   "louislam/uptime-kuma": {
    "repo": "louislam/uptime-kuma",
@@ -5598,7 +5598,7 @@
    "updated": "2026-12-05",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-11-13T20:00:48.678708+08:00",
-   "last_seen": "2026-12-06T17:00:43.102524+08:00"
+   "last_seen": "2026-12-06T20:00:44.585658+08:00"
   },
   "tailscale/tailcat": {
    "repo": "tailscale/tailcat",
@@ -5656,7 +5656,7 @@
    "updated": "2026-12-03",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-11-13T20:00:51.468208+08:00",
-   "last_seen": "2026-12-06T17:00:43.102504+08:00"
+   "last_seen": "2026-12-06T20:00:42.170996+08:00"
   },
   "lobehub/lobehub": {
    "repo": "lobehub/lobehub",
@@ -5889,7 +5889,7 @@
    "updated": "2026-12-05",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-11-15T23:00:45.013188+08:00",
-   "last_seen": "2026-12-06T17:00:43.102411+08:00"
+   "last_seen": "2026-12-06T20:00:42.170959+08:00"
   },
   "ggml-org/ggml": {
    "repo": "ggml-org/ggml",
@@ -5942,7 +5942,7 @@
    "updated": "2026-12-06",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-11-15T23:00:46.542393+08:00",
-   "last_seen": "2026-12-06T17:00:42.602252+08:00"
+   "last_seen": "2026-12-06T20:00:41.377965+08:00"
   },
   "NVIDIA/SkillEvaluator": {
    "repo": "NVIDIA/SkillEvaluator",
@@ -6071,7 +6071,7 @@
    "updated": "2026-12-05",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-11-16T23:00:45.388370+08:00",
-   "last_seen": "2026-12-06T17:00:43.102421+08:00"
+   "last_seen": "2026-12-06T20:00:42.170973+08:00"
   },
   "google-research/paper-orchestra": {
    "repo": "google-research/paper-orchestra",
@@ -6149,7 +6149,7 @@
    "updated": "2026-12-05",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-11-16T23:00:49.023924+08:00",
-   "last_seen": "2026-12-06T17:00:43.102479+08:00"
+   "last_seen": "2026-12-06T20:00:44.585620+08:00"
   },
   "jingyaogong/minimind": {
    "repo": "jingyaogong/minimind",
@@ -6625,7 +6625,7 @@
    "updated": "2026-12-05",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-11-19T20:00:50.601463+08:00",
-   "last_seen": "2026-12-06T17:00:43.102440+08:00"
+   "last_seen": "2026-12-06T20:00:42.170991+08:00"
   },
   "yetone/magpie": {
    "repo": "yetone/magpie",
@@ -6759,7 +6759,7 @@
    "updated": "2026-11-26",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-11-27T00:37:42.911233+08:00",
-   "last_seen": "2026-12-06T17:00:43.102561+08:00"
+   "last_seen": "2026-12-06T20:00:44.585708+08:00"
   },
   "Jakeschincariol/replica-skill": {
    "repo": "Jakeschincariol/replica-skill",
@@ -6832,12 +6832,13 @@
    "updated": "2026-12-02",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-12-04T20:00:43.857929+08:00",
-   "last_seen": "2026-12-06T17:00:42.280387+08:00"
+   "last_seen": "2026-12-06T20:00:41.377958+08:00"
   },
   "bitcoin/bitcoin": {
    "repo": "bitcoin/bitcoin",
    "lists": [
-    "daily"
+    "daily",
+    "weekly"
    ],
    "stars": 91238,
    "owner": "bitcoin",
@@ -6854,7 +6855,7 @@
    "updated": "2026-12-05",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-12-04T20:00:44.640516+08:00",
-   "last_seen": "2026-12-06T17:00:43.102431+08:00"
+   "last_seen": "2026-12-06T20:00:41.377969+08:00"
   },
   "thesysdev/openui": {
    "repo": "thesysdev/openui",
@@ -6882,23 +6883,23 @@
    "updated": "2026-12-05",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-12-04T20:00:46.164137+08:00",
-   "last_seen": "2026-12-06T17:00:43.102471+08:00"
+   "last_seen": "2026-12-06T20:00:42.995822+08:00"
   },
   "andrewyng/openworker": {
    "repo": "andrewyng/openworker",
    "lists": [
     "daily"
    ],
-   "stars": 20305,
+   "stars": 21053,
    "owner": "andrewyng",
    "homepage": "http://openworker.com",
    "description": "",
    "language": "Python",
    "topics": [],
    "updated": "2026-12-04",
-   "metadata_date": "2026-12-05",
+   "metadata_date": "2026-12-06",
    "first_seen": "2026-12-04T20:00:46.952529+08:00",
-   "last_seen": "2026-12-05T17:00:44.385667+08:00"
+   "last_seen": "2026-12-06T20:00:41.670793+08:00"
   },
   "Universidade-Livre/ciencia-da-computacao": {
    "repo": "Universidade-Livre/ciencia-da-computacao",
@@ -6974,7 +6975,7 @@
    "updated": "2026-12-02",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-12-04T20:00:49.259122+08:00",
-   "last_seen": "2026-12-06T17:00:43.102405+08:00"
+   "last_seen": "2026-12-06T20:00:41.377973+08:00"
   },
   "Infisical/infisical": {
    "repo": "Infisical/infisical",
@@ -7011,7 +7012,7 @@
    "updated": "2026-12-05",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-12-04T20:00:50.076874+08:00",
-   "last_seen": "2026-12-06T17:00:42.280372+08:00"
+   "last_seen": "2026-12-06T20:00:42.170985+08:00"
   },
   "yc-software/qm": {
    "repo": "yc-software/qm",
@@ -7032,14 +7033,14 @@
    "updated": "2026-12-05",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-12-04T20:00:53.244925+08:00",
-   "last_seen": "2026-12-06T17:00:43.102495+08:00"
+   "last_seen": "2026-12-06T20:00:44.585690+08:00"
   },
   "LadybirdBrowser/ladybird": {
    "repo": "LadybirdBrowser/ladybird",
    "lists": [
     "monthly"
    ],
-   "stars": 70407,
+   "stars": 70677,
    "owner": "LadybirdBrowser",
    "homepage": "https://ladybird.org",
    "description": "Truly independent web browser",
@@ -7048,10 +7049,10 @@
     "browser",
     "browser-engine"
    ],
-   "updated": "2026-12-04",
-   "metadata_date": "2026-12-05",
+   "updated": "2026-12-06",
+   "metadata_date": "2026-12-06",
    "first_seen": "2026-12-04T20:00:55.615820+08:00",
-   "last_seen": "2026-12-05T17:00:44.385712+08:00"
+   "last_seen": "2026-12-06T20:00:44.849238+08:00"
   },
   "BitterSecurity/Decepticon": {
    "repo": "BitterSecurity/Decepticon",
@@ -7103,7 +7104,7 @@
    "updated": "2026-12-05",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-12-05T20:00:42.196733+08:00",
-   "last_seen": "2026-12-06T17:00:43.102360+08:00"
+   "last_seen": "2026-12-06T20:00:42.170966+08:00"
   },
   "unslothai/unsloth": {
    "repo": "unslothai/unsloth",
@@ -7140,7 +7141,7 @@
    "updated": "2026-12-05",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-12-05T20:00:43.089738+08:00",
-   "last_seen": "2026-12-06T17:00:43.102400+08:00"
+   "last_seen": "2026-12-06T20:00:43.759260+08:00"
   },
   "Niko1221/Strata": {
    "repo": "Niko1221/Strata",
@@ -7156,7 +7157,7 @@
    "updated": "2026-12-05",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-12-05T20:00:43.937134+08:00",
-   "last_seen": "2026-12-06T17:00:43.102435+08:00"
+   "last_seen": "2026-12-06T20:00:41.377943+08:00"
   },
   "figma/mcp-server-guide": {
    "repo": "figma/mcp-server-guide",
@@ -7205,13 +7206,60 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-06",
    "first_seen": "2026-12-05T20:00:48.349785+08:00",
-   "last_seen": "2026-12-06T17:00:43.102532+08:00"
+   "last_seen": "2026-12-06T20:00:44.585668+08:00"
+  },
+  "RinDig/icm-architect": {
+   "repo": "RinDig/icm-architect",
+   "lists": [
+    "daily"
+   ],
+   "stars": 6617,
+   "owner": "RinDig",
+   "homepage": "",
+   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "language": "Python",
+   "topics": [],
+   "updated": "2026-10-24",
+   "metadata_date": "2026-12-06",
+   "first_seen": "2026-12-06T20:00:43.259124+08:00",
+   "last_seen": "2026-12-06T20:00:43.259130+08:00"
+  },
+  "kunkundi/crossdesk": {
+   "repo": "kunkundi/crossdesk",
+   "lists": [
+    "weekly"
+   ],
+   "stars": 11950,
+   "owner": "kunkundi",
+   "homepage": "https://www.crossdesk.cn",
+   "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+   "language": "C++",
+   "topics": [
+    "cli",
+    "cplusplus",
+    "dsh-plugin",
+    "libdatachannel",
+    "mcp",
+    "remote-control",
+    "remote-desktop",
+    "rtc",
+    "rtp",
+    "slint",
+    "video-streaming",
+    "web-client",
+    "webrtc",
+    "xmake"
+   ],
+   "updated": "2026-12-06",
+   "metadata_date": "2026-12-06",
+   "first_seen": "2026-12-06T20:00:44.085494+08:00",
+   "last_seen": "2026-12-06T20:00:44.085500+08:00"
   }
  },
- "last_collected": "2026-12-06T17:00:43.102566+08:00",
+ "last_collected": "2026-12-06T20:00:46.166385+08:00",
  "list_counts": {
-  "daily": 14,
-  "weekly": 14,
-  "monthly": 18
+  "daily": 11,
+  "weekly": 15,
+  "monthly": 17
  }
 }
