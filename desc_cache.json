@@ -1744,5 +1744,41 @@
   "emoji": "🛠",
   "desc": "Ladybird 是一个从零开始独立开发的网页浏览器，不基于 Chrome 或 Firefox 的内核，而是自己实现渲染引擎。它用 Rust 编写，目标是打造一个真正自主、不受大厂控制的浏览器，解决现有浏览器内核被少数公司垄断的问题。对开发者来说，它也是研究浏览器工作原理的开放平台。",
   "site": "https://ladybird.org"
+ },
+ "BitterSecurity/Decepticon": {
+  "cat": "安全",
+  "emoji": "🔐",
+  "desc": "Decepticon 是一个面向红队场景的自主黑客智能体，基于 LangGraph 和 LLM 驱动，能自动完成渗透测试中的侦察、漏洞发现与利用尝试。它解决的是传统渗透测试高度依赖人工、重复劳动多的问题，让安全团队用 AI 自动跑通攻击链。例如在授权测试中，它可以自主扫描目标、分析服务指纹并尝试常见漏洞利用，把结果反馈给安全人员，从而提升红队演练效率。",
+  "site": "https://decepticon.red"
+ },
+ "jundot/omlx": {
+  "cat": "AI / 大模型",
+  "emoji": "🧠",
+  "desc": "这是一个专为 Apple Silicon 芯片 Mac 打造的本地大模型推理服务器，支持连续批处理和 SSD 缓存，能从 macOS 菜单栏直接管理。它解决了在 Mac 上跑大模型时效率低、管理麻烦的问题，还提供兼容 OpenAI 的 API，方便开发者把本地模型接入现有工具。比如你可以用它一键启动本地模型，再用熟悉的 OpenAI 接口调用，无需联网也能开发 AI 应用。",
+  "site": "https://omlx.ai"
+ },
+ "unslothai/unsloth": {
+  "cat": "AI / 大模型",
+  "emoji": "🧠",
+  "desc": "Unsloth 是一个本地运行和训练大模型与扩散模型的工具，主打让普通电脑也能高效微调模型。它通过优化训练过程大幅降低显存占用、提升速度，支持 Llama、Gemma、DeepSeek、Qwen 等主流模型以及 GGUF、MLX 等格式。比如你想用自己的数据微调一个 Llama 模型，原本需要昂贵显卡，用 Unsloth 就能在消费级显卡上完成，还提供本地界面方便上手。",
+  "site": "https://unsloth.ai/docs"
+ },
+ "Niko1221/Strata": {
+  "cat": "AI / 大模型",
+  "emoji": "🧠",
+  "desc": "Strata 是一个 C++ 编写的本地大模型推理引擎，目标是让普通消费级电脑也能跑大模型。它支持 Intel、AMD、Nvidia 显卡和苹果芯片，在 Windows、Linux、Mac 上一键安装，省去复杂配置。比如你只有一台普通笔记本，也能用它本地运行开源模型，无需联网或昂贵服务器，兼顾隐私和成本。",
+  "site": "无"
+ },
+ "figma/mcp-server-guide": {
+  "cat": "学习资源",
+  "emoji": "📚",
+  "desc": "这是 Figma 官方提供的指南，教你如何配置和使用 Figma 的 MCP 服务器。MCP 是一种让 AI 编程助手直接读取设计稿的协议，通过它，AI 可以获取 Figma 文件中的组件、样式和布局信息，从而生成更贴合设计的代码。例如开发者可以让 AI 助手读取某个按钮的设计稿，自动写出对应的前端代码，省去手动对照设计稿的麻烦。",
+  "site": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server"
+ },
+ "ArnasDon/wacrm": {
+  "cat": "开发工具与框架",
+  "emoji": "🛠",
+  "desc": "这是一个可自托管的 WhatsApp CRM 模板，帮你把客户聊天、联系人、销售漏斗、群发消息和自动化流程集中到一个后台管理。它解决的是团队用 WhatsApp 谈客户时消息分散、跟进混乱的问题，比如多个销售共用一个号码时，大家能在共享收件箱里分工回复、标记客户阶段，还能用无代码方式设置自动回复。你可以直接 Fork 后换上自己的品牌和 Supabase 配置，部署成自己的系统。",
+  "site": "https://wacrm.tech"
  }
 }

@@ -1,0 +1,182 @@
+{
+ "date": "2026-12-06",
+ "new_count": 11,
+ "skipped": 266,
+ "categories": [
+  {
+   "name": "Agent 技能与插件",
+   "emoji": "🧩",
+   "items": [
+    {
+     "repo": "cathrynlavery/diagram-design",
+     "url": "https://github.com/cathrynlavery/diagram-design",
+     "owner": "cathrynlavery",
+     "stars": 79481,
+     "updated": "2026-12-01",
+     "lists": [
+      "daily",
+      "weekly"
+     ],
+     "desc": "这是一个为 Claude Code、Codex、GitHub Copilot 等 AI 编程助手准备的图表设计技能包，内置 42 种图表类型，用自包含的 HTML + SVG 生成干净、无阴影的编辑级图表，避免 Mermaid 默认样式的粗糙感。比如你让 AI 画一张系统架构图，它会直接输出可嵌入网页的 SVG，而不是千篇一律的流程图。适合需要高质量可视化、又不想手动调格式的开发者。",
+     "site": "https://cathrynlavery.github.io/diagram-design/"
+    },
+    {
+     "repo": "google/skills",
+     "url": "https://github.com/google/skills",
+     "owner": "google",
+     "stars": 24035,
+     "updated": "2026-11-12",
+     "lists": [
+      "daily",
+      "weekly"
+     ],
+     "desc": "Google 官方技能集，教 AI 助手熟练使用 Google 家的产品和技术（Google Cloud 等）。技术栈在 Google 生态里的团队直接用，省去自己写集成说明的功夫。",
+     "site": "无"
+    }
+   ]
+  },
+  {
+   "name": "Agent 基础设施与框架",
+   "emoji": "🤖",
+   "items": [
+    {
+     "repo": "vercel-labs/agent-browser",
+     "url": "https://github.com/vercel-labs/agent-browser",
+     "owner": "vercel-labs",
+     "stars": 55620,
+     "updated": "2026-12-05",
+     "lists": [
+      "daily",
+      "monthly",
+      "weekly"
+     ],
+     "desc": "这是一个用 Rust 编写的浏览器自动化命令行工具，专门让 AI 智能体像人一样操作网页。它解决了 AI 无法直接点击、填表、抓取动态页面内容的问题，把打开网页、点击按钮、输入文字等动作封装成简单命令。例如，你可以让 AI 助手自动登录后台、提交表单或抓取需要滚动加载的数据，而无需编写复杂的爬虫脚本。",
+     "site": "https://agent-browser.dev"
+    }
+   ]
+  },
+  {
+   "name": "AI / 大模型",
+   "emoji": "🧠",
+   "items": [
+    {
+     "repo": "unslothai/unsloth",
+     "url": "https://github.com/unslothai/unsloth",
+     "owner": "unslothai",
+     "stars": 81085,
+     "updated": "2026-12-05",
+     "lists": [
+      "daily"
+     ],
+     "desc": "Unsloth 是一个本地运行和训练大模型与扩散模型的工具，主打让普通电脑也能高效微调模型。它通过优化训练过程大幅降低显存占用、提升速度，支持 Llama、Gemma、DeepSeek、Qwen 等主流模型以及 GGUF、MLX 等格式。比如你想用自己的数据微调一个 Llama 模型，原本需要昂贵显卡，用 Unsloth 就能在消费级显卡上完成，还提供本地界面方便上手。",
+     "site": "https://unsloth.ai/docs"
+    },
+    {
+     "repo": "Niko1221/Strata",
+     "url": "https://github.com/Niko1221/Strata",
+     "owner": "Niko1221",
+     "stars": 51772,
+     "updated": "2026-12-05",
+     "lists": [
+      "daily"
+     ],
+     "desc": "Strata 是一个 C++ 编写的本地大模型推理引擎，目标是让普通消费级电脑也能跑大模型。它支持 Intel、AMD、Nvidia 显卡和苹果芯片，在 Windows、Linux、Mac 上一键安装，省去复杂配置。比如你只有一台普通笔记本，也能用它本地运行开源模型，无需联网或昂贵服务器，兼顾隐私和成本。",
+     "site": "无"
+    },
+    {
+     "repo": "jundot/omlx",
+     "url": "https://github.com/jundot/omlx",
+     "owner": "jundot",
+     "stars": 24395,
+     "updated": "2026-12-05",
+     "lists": [
+      "daily"
+     ],
+     "desc": "这是一个专为 Apple Silicon 芯片 Mac 打造的本地大模型推理服务器，支持连续批处理和 SSD 缓存，能从 macOS 菜单栏直接管理。它解决了在 Mac 上跑大模型时效率低、管理麻烦的问题，还提供兼容 OpenAI 的 API，方便开发者把本地模型接入现有工具。比如你可以用它一键启动本地模型，再用熟悉的 OpenAI 接口调用，无需联网也能开发 AI 应用。",
+     "site": "https://omlx.ai"
+    }
+   ]
+  },
+  {
+   "name": "开发工具与框架",
+   "emoji": "🛠",
+   "items": [
+    {
+     "repo": "lz4/lz4",
+     "url": "https://github.com/lz4/lz4",
+     "owner": "lz4",
+     "stars": 12602,
+     "updated": "2026-11-06",
+     "lists": [
+      "daily"
+     ],
+     "desc": "LZ4 是一个用 C 语言编写的极速压缩算法库，主打压缩和解压速度极快，尤其解压几乎不耗时间。它解决的是大数据量场景下压缩太慢、拖累性能的问题，比如游戏资源加载、日志存储、内存缓存或网络传输时，用 LZ4 能在几乎不影响速度的前提下显著减小数据体积。它提供流式和块式接口，被大量数据库、文件系统和应用集成。",
+     "site": "http://www.lz4.org"
+    },
+    {
+     "repo": "ArnasDon/wacrm",
+     "url": "https://github.com/ArnasDon/wacrm",
+     "owner": "ArnasDon",
+     "stars": 3178,
+     "updated": "2026-12-04",
+     "lists": [
+      "daily"
+     ],
+     "desc": "这是一个可自托管的 WhatsApp CRM 模板，帮你把客户聊天、联系人、销售漏斗、群发消息和自动化流程集中到一个后台管理。它解决的是团队用 WhatsApp 谈客户时消息分散、跟进混乱的问题，比如多个销售共用一个号码时，大家能在共享收件箱里分工回复、标记客户阶段，还能用无代码方式设置自动回复。你可以直接 Fork 后换上自己的品牌和 Supabase 配置，部署成自己的系统。",
+     "site": "https://wacrm.tech"
+    }
+   ]
+  },
+  {
+   "name": "安全",
+   "emoji": "🔐",
+   "items": [
+    {
+     "repo": "morluto/rea",
+     "url": "https://github.com/morluto/rea",
+     "owner": "morluto",
+     "stars": 459361,
+     "updated": "2026-11-14",
+     "lists": [
+      "daily",
+      "monthly",
+      "weekly"
+     ],
+     "desc": "rea 是一个用 TypeScript 编写的命令行工具，让 AI 智能体帮你做逆向工程，从观察应用行为一直深入到分析原生二进制文件。它内置反编译、反汇编等能力，并可作为插件接入编码智能体，解决逆向分析门槛高、手工操作繁琐的问题。例如在 CTF 比赛中，你可以让智能体自动分析一个可疑二进制文件，快速定位关键逻辑和漏洞点。",
+     "site": "无"
+    },
+    {
+     "repo": "BitterSecurity/Decepticon",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "owner": "BitterSecurity",
+     "stars": 7229,
+     "updated": "2026-12-05",
+     "lists": [
+      "daily"
+     ],
+     "desc": "Decepticon 是一个面向红队场景的自主黑客智能体，基于 LangGraph 和 LLM 驱动，能自动完成渗透测试中的侦察、漏洞发现与利用尝试。它解决的是传统渗透测试高度依赖人工、重复劳动多的问题，让安全团队用 AI 自动跑通攻击链。例如在授权测试中，它可以自主扫描目标、分析服务指纹并尝试常见漏洞利用，把结果反馈给安全人员，从而提升红队演练效率。",
+     "site": "https://decepticon.red"
+    }
+   ]
+  },
+  {
+   "name": "学习资源",
+   "emoji": "📚",
+   "items": [
+    {
+     "repo": "figma/mcp-server-guide",
+     "url": "https://github.com/figma/mcp-server-guide",
+     "owner": "figma",
+     "stars": 2340,
+     "updated": "2026-12-03",
+     "lists": [
+      "daily"
+     ],
+     "desc": "这是 Figma 官方提供的指南，教你如何配置和使用 Figma 的 MCP 服务器。MCP 是一种让 AI 编程助手直接读取设计稿的协议，通过它，AI 可以获取 Figma 文件中的组件、样式和布局信息，从而生成更贴合设计的代码。例如开发者可以让 AI 助手读取某个按钮的设计稿，自动写出对应的前端代码，省去手动对照设计稿的麻烦。",
+     "site": "https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server"
+    }
+   ]
+  }
+ ],
+ "kind": "daily"
+}
