@@ -29323,7 +29323,7 @@
   ]
  },
  "daily:2026-12-06": {
-  "status": "sending",
+  "status": "prepared",
   "report": {
    "date": "2026-12-06",
    "new_count": 11,
@@ -29610,7 +29610,11 @@
       ]
      }
     },
-    "status": "sending"
+    "status": "sent",
+    "receipt": {
+     "code": 0,
+     "confirmed_at": "2026-12-06T08:01:35.615640+08:00"
+    }
    },
    {
     "message": {
