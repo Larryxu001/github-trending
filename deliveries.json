@@ -30285,7 +30285,7 @@
   ]
  },
  "weekly:2026-12-07": {
-  "status": "prepared",
+  "status": "sending",
   "report": {
    "date": "2026-12-07",
    "new_count": 1,
@@ -30313,6 +30313,92 @@
    "kind": "weekly",
    "period_start": "2026-11-30",
    "period_end": "2026-12-07"
-  }
+  },
+  "cards": [
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "indigo",
+       "title": {
+        "tag": "plain_text",
+        "content": "📊 GitHub Trending 精选周报"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "2026-12-07 ｜ 精选 1 个项目 ｜ 收藏范围 2026-11-30 至 2026-12-07（不含结束日）"
+        }
+       },
+       {
+        "tag": "action",
+        "actions": [
+         {
+          "tag": "button",
+          "text": {
+           "tag": "plain_text",
+           "content": "🎨 查看完整精美网页版报告"
+          },
+          "type": "primary",
+          "url": "https://larryxu001.github.io/github-trending/2026/2026-12-07-weekly/index.html"
+         }
+        ]
+       },
+       {
+        "tag": "note",
+        "elements": [
+         {
+          "tag": "plain_text",
+          "content": "共 2 张卡片，按分类浏览"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "status": "sending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "indigo",
+       "title": {
+        "tag": "plain_text",
+        "content": "🛠 开发工具与框架 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [jgraph/drawio](https://github.com/jgraph/drawio)**　⭐ 9,671\ndraw.io 是一款开源的在线图表和白板工具，用 JavaScript 编写，直接在浏览器里运行，无需安装。它能帮用户快速画流程图、架构图、思维导图、UML 图等，支持拖拽操作和导出图片，适合团队梳理业务逻辑或技术人员设计系统架构。例如产品经理可以用它画出用户下单流程，再导出 PNG 放进需求文档。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 jgraph ｜ 📅 更新 2026-12-01 ｜ 🏷 榜 ｜ 🔗 [https://www.drawio.com](https://www.drawio.com)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   }
+  ]
  }
 }
