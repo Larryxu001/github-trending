@@ -30285,7 +30285,7 @@
   ]
  },
  "weekly:2026-12-07": {
-  "status": "sending",
+  "status": "prepared",
   "report": {
    "date": "2026-12-07",
    "new_count": 1,
@@ -30363,7 +30363,11 @@
       ]
      }
     },
-    "status": "sending"
+    "status": "sent",
+    "receipt": {
+     "code": 0,
+     "confirmed_at": "2026-12-07T08:02:39.140803+08:00"
+    }
    },
    {
     "message": {
