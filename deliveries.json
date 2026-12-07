@@ -29875,5 +29875,133 @@
     }
    }
   ]
+ },
+ "daily:2026-12-07": {
+  "status": "prepared",
+  "report": {
+   "date": "2026-12-07",
+   "new_count": 7,
+   "skipped": 273,
+   "categories": [
+    {
+     "name": "Agent 技能与插件",
+     "emoji": "🧩",
+     "items": [
+      {
+       "repo": "cloudflare/security-audit-skill",
+       "url": "https://github.com/cloudflare/security-audit-skill",
+       "owner": "cloudflare",
+       "stars": 81942,
+       "updated": "2026-09-14",
+       "lists": [
+        "daily",
+        "monthly",
+        "weekly"
+       ],
+       "desc": "这是 Cloudflare 推出的一个编码代理技能，专门用来做多阶段安全审计。它把审计拆成多个阶段，让 AI 代理逐步排查代码中的安全问题，并且每个发现都要经过独立验证，最终输出机器可读的结果，方便集成到自动化流程里。比如你让 AI 审查一个 Web 项目，它能按阶段检查注入、权限、依赖漏洞等，并给出可验证的结论，避免误报。",
+       "site": "无"
+      },
+      {
+       "repo": "RinDig/icm-architect",
+       "url": "https://github.com/RinDig/icm-architect",
+       "owner": "RinDig",
+       "stars": 6984,
+       "updated": "2026-10-24",
+       "lists": [
+        "daily"
+       ],
+       "desc": "这是一个给 AI Agent 用的技能插件，能把任何流程、想法或问题设计成一套 ICM 工作区——用文件夹结构来充当 Agent 的架构，也能把已有的杂乱文件夹重新整理成这种结构。比如你想让 Agent 处理客户投诉流程，它会帮你生成对应的目录和文件骨架，让 Agent 有章可循，避免每次都要从头解释。适合需要把复杂任务结构化、让 Agent 稳定执行的场景。",
+       "site": "无"
+      }
+     ]
+    },
+    {
+     "name": "AI / 大模型",
+     "emoji": "🧠",
+     "items": [
+      {
+       "repo": "jesdga95/basalt",
+       "url": "https://github.com/jesdga95/basalt",
+       "owner": "jesdga95",
+       "stars": 3392,
+       "updated": "2026-12-06",
+       "lists": [
+        "daily"
+       ],
+       "desc": "Basalt 是一个用 C++ 编写的本地推理引擎，专门针对 NVIDIA Blackwell 架构的显卡做优化，让你能在自己电脑上直接跑大模型，不用把数据传到云端。它解决的是本地推理效率低、对 Blackwell 新硬件支持不足的问题，适合注重隐私或想省 API 费用的开发者。比如你可以用它加载一个开源模型，在本地完成文本生成，全程离线、响应更快。",
+       "site": "https://basalt.jgulfo.com"
+      }
+     ]
+    },
+    {
+     "name": "开发工具与框架",
+     "emoji": "🛠",
+     "items": [
+      {
+       "repo": "zed-industries/zed",
+       "url": "https://github.com/zed-industries/zed",
+       "owner": "zed-industries",
+       "stars": 94935,
+       "updated": "2026-11-13",
+       "lists": [
+        "daily",
+        "weekly"
+       ],
+       "desc": "Zed 是一款用 Rust 编写的高性能多人协作代码编辑器，由 Atom 和 Tree-sitter 的创造者打造。它主打极快的启动和响应速度，并内置实时协作功能，让多个开发者可以像在同一个文档里一样同时编辑代码、共享终端和调试。比如远程结对编程时，队友能直接看到你的光标和修改，无需额外插件。它解决了传统编辑器卡顿和协作工具割裂的问题，适合追求流畅体验和团队协同的开发者。",
+       "site": "https://zed.dev"
+      },
+      {
+       "repo": "astral-sh/ruff",
+       "url": "https://github.com/astral-sh/ruff",
+       "owner": "astral-sh",
+       "stars": 50893,
+       "updated": "2026-11-07",
+       "lists": [
+        "daily"
+       ],
+       "desc": "Ruff 是用 Rust 编写的 Python 代码检查与格式化工具，速度比传统工具快几十倍。它能自动发现代码中的风格问题、潜在 bug 和不规范写法，比如未使用的导入、变量命名错误等，并支持一键格式化。对开发者来说，它替代了 flake8、isort、black 等多个工具，配置简单、运行极快，适合在编辑器、CI 流水线中日常使用。",
+       "site": "https://docs.astral.sh/ruff"
+      }
+     ]
+    },
+    {
+     "name": "数据 / 数据库",
+     "emoji": "💾",
+     "items": [
+      {
+       "repo": "prometheus/prometheus",
+       "url": "https://github.com/prometheus/prometheus",
+       "owner": "prometheus",
+       "stars": 67363,
+       "updated": "2026-11-07",
+       "lists": [
+        "daily"
+       ],
+       "desc": "Prometheus 是一套开源的监控系统和时序数据库，专门收集和存储带时间戳的指标数据，比如服务器的 CPU 使用率、内存占用、请求延迟等。它通过定时抓取目标暴露的指标接口来采集数据，并提供强大的查询语言 PromQL 做分析和告警。例如运维人员可以用它监控几百台机器的健康状态，一旦某项指标异常就自动触发告警，是云原生时代最主流的监控方案之一。",
+       "site": "https://prometheus.io/"
+      }
+     ]
+    },
+    {
+     "name": "移动 / 桌面应用",
+     "emoji": "📱",
+     "items": [
+      {
+       "repo": "kunkundi/crossdesk",
+       "url": "https://github.com/kunkundi/crossdesk",
+       "owner": "kunkundi",
+       "stars": 12031,
+       "updated": "2026-12-06",
+       "lists": [
+        "weekly"
+       ],
+       "desc": "CrossDesk 是一款轻量级跨平台远程桌面软件，用 C++ 编写，基于 libdatachannel 实现点对点连接和视频流传输。它解决的是远程控制电脑时软件臃肿、配置复杂的问题，支持通过浏览器直接访问被控端，无需安装客户端。例如你在外地想操作家里电脑，打开网页就能看到桌面并控制鼠标键盘，适合远程办公、帮家人修电脑等场景。",
+       "site": "https://www.crossdesk.cn"
+      }
+     ]
+    }
+   ],
+   "kind": "daily"
+  }
  }
 }
