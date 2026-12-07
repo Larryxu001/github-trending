@@ -30283,5 +30283,36 @@
     }
    }
   ]
+ },
+ "weekly:2026-12-07": {
+  "status": "prepared",
+  "report": {
+   "date": "2026-12-07",
+   "new_count": 1,
+   "skipped": 0,
+   "categories": [
+    {
+     "name": "开发工具与框架",
+     "emoji": "🛠",
+     "items": [
+      {
+       "repo": "jgraph/drawio",
+       "url": "https://github.com/jgraph/drawio",
+       "owner": "jgraph",
+       "stars": 9671,
+       "updated": "2026-12-01",
+       "lists": [],
+       "desc": "draw.io 是一款开源的在线图表和白板工具，用 JavaScript 编写，直接在浏览器里运行，无需安装。它能帮用户快速画流程图、架构图、思维导图、UML 图等，支持拖拽操作和导出图片，适合团队梳理业务逻辑或技术人员设计系统架构。例如产品经理可以用它画出用户下单流程，再导出 PNG 放进需求文档。",
+       "site": "https://www.drawio.com",
+       "note": "",
+       "tags": []
+      }
+     ]
+    }
+   ],
+   "kind": "weekly",
+   "period_start": "2026-11-30",
+   "period_end": "2026-12-07"
+  }
  }
 }
