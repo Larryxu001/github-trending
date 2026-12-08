@@ -30410,7 +30410,7 @@
   ]
  },
  "daily:2026-12-08": {
-  "status": "prepared",
+  "status": "sending",
   "report": {
    "date": "2026-12-08",
    "new_count": 11,
@@ -30598,6 +30598,364 @@
     }
    ],
    "kind": "daily"
-  }
+  },
+  "cards": [
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "indigo",
+       "title": {
+        "tag": "plain_text",
+        "content": "📊 GitHub Trending 日报"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "2026-12-08 ｜ 今日新项目 11 个 ｜ 7 个分类 ｜ 30 天去重跳过 275 个"
+        }
+       },
+       {
+        "tag": "action",
+        "actions": [
+         {
+          "tag": "button",
+          "text": {
+           "tag": "plain_text",
+           "content": "🎨 查看完整精美网页版报告"
+          },
+          "type": "primary",
+          "url": "https://larryxu001.github.io/github-trending/2026/2026-12-08/index.html"
+         }
+        ]
+       },
+       {
+        "tag": "note",
+        "elements": [
+         {
+          "tag": "plain_text",
+          "content": "共 8 张卡片，按分类浏览"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "status": "sending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "violet",
+       "title": {
+        "tag": "plain_text",
+        "content": "🧩 Agent 技能与插件 · 2 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**　⭐ 160,391\n这是一个给 AI 编程助手（如 Claude Code、Cursor、Copilot 等）用的技能包，专门帮开发者做出专业水准的界面设计。它把 UI/UX 设计经验打包成 AI 能调用的能力，解决 AI 写代码时界面粗糙、缺乏设计感的问题。比如你让 AI 生成一个落地页或移动端界面，它会自动套用合适的布局、配色和交互规范，产出接近设计师水准的页面，省去反复调样式的时间。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 nextlevelbuilder ｜ 📅 更新 2026-12-07 ｜ 🏷 月榜 ｜ 🔗 [https://www.uupm.cc/](https://www.uupm.cc/)"
+        }
+       },
+       {
+        "tag": "hr"
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**2. [tt-a1i/archify](https://github.com/tt-a1i/archify)**　⭐ 105,174\n让 AI 助手帮你画专业图表的技能。你说一句「画一个用户下单的系统架构图」，它就生成带动画、可导出高清图片的精美网页图表，比 Mermaid 那种朴素线条好看一个档次——写技术文档、做汇报直接就能用。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 tt-a1i ｜ 📅 更新 2026-12-07 ｜ 🏷 日/月榜 ｜ 🔗 [https://tt-a1i.github.io/archify/](https://tt-a1i.github.io/archify/)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "blue",
+       "title": {
+        "tag": "plain_text",
+        "content": "🤖 Agent 基础设施与框架 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)**　⭐ 32,082\nOpenCLI 是一个把任意网站变成命令行工具的开源项目，让 AI 智能体可以直接复用你浏览器里已登录的状态去操作网页。它解决了自动化脚本需要反复登录、处理验证码的麻烦，基于 Playwright 驱动真实浏览器。比如你可以让 AI 助手直接读取你已登录的邮箱或后台系统，像调用命令一样完成查询、填表等操作，省去手动配置账号的步骤。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 jackwener ｜ 📅 更新 2026-12-07 ｜ 🏷 日榜 ｜ 🔗 [https://opencli.info/](https://opencli.info/)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "carmine",
+       "title": {
+        "tag": "plain_text",
+        "content": "🧠 AI / 大模型 · 2 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [storytold/artcraft](https://github.com/storytold/artcraft)**　⭐ 40,191\nArtCraft 是一款面向艺术家、设计师和电影制作人的创意引擎，用 Rust 编写。它把 AI 图像生成与 3D 图形、视频制作流程结合起来，帮助创作者在同一个工具里完成从概念设计到动态画面的创作。比如电影分镜师可以先用文字描述生成场景图，再直接调整三维构图和镜头运动，省去在多个软件间来回切换的麻烦，让 AI 真正服务于有意图的艺术表达。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 storytold ｜ 📅 更新 2026-11-09 ｜ 🏷 日/月/周榜 ｜ 🔗 [https://getartcraft.com](https://getartcraft.com)"
+        }
+       },
+       {
+        "tag": "hr"
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**2. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)**　⭐ 11,481\n这是一个开源的模型推理引擎，能把大模型拆分到显卡、内存和固态硬盘上协同运行，让普通 Mac 和 PC 也能跑得动原本需要高端硬件的大模型。它支持苹果芯片、NVIDIA、AMD、Intel 甚至纯 CPU，解决了小设备显存不够、装不下大模型的问题。比如你只有一台 16GB 内存的 MacBook，也能借助它加载几十 GB 的模型并正常对话。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 magnitudedev ｜ 📅 更新 2026-12-07 ｜ 🏷 日榜 ｜ 🔗 [https://magnitude.dev](https://magnitude.dev)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "indigo",
+       "title": {
+        "tag": "plain_text",
+        "content": "🛠 开发工具与框架 · 2 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [meta/astryx](https://github.com/meta/astryx)**　⭐ 34,676\nAstryx 是 Meta 开源的设计系统，用 TypeScript 编写，提供一套可完全定制的 UI 组件和设计规范，帮助开发者快速搭建风格统一的前端界面。它特别强调「Agent ready」，即组件和文档结构对 AI 编程助手友好，方便智能体理解并生成符合规范的代码。比如团队要做后台管理页面，可直接复用其组件并调整主题，省去从零设计样式的时间。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 meta ｜ 📅 更新 2026-12-03 ｜ 🏷 日/周榜 ｜ 🔗 [http://astryx.atmeta.com](http://astryx.atmeta.com)"
+        }
+       },
+       {
+        "tag": "hr"
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**2. [dsx-ai-factory/nvke](https://github.com/dsx-ai-factory/nvke)**　⭐ 764\nNVKE 是英伟达推出的 GPU Kubernetes 管理平台，专门用来在裸金属服务器上部署和运维带 GPU 的 K8s 集群。它基于 Cluster API 实现集群的自动化创建、扩缩容和生命周期管理，省去手动装系统、配驱动、装 GPU 插件的麻烦。比如一个 AI 团队要搭多机多卡训练集群，用 NVKE 就能像声明配置一样把 GPU 节点纳管起来，快速拉起可用的 Kubernetes 环境。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 dsx-ai-factory ｜ 📅 更新 2026-11-07 ｜ 🏷 日榜 ｜ 🔗 [https://docs.nvidia.com/nvke/](https://docs.nvidia.com/nvke/)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "turquoise",
+       "title": {
+        "tag": "plain_text",
+        "content": "📱 移动 / 桌面应用 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [flectar/mail](https://github.com/flectar/mail)**　⭐ 2,771\nFlectar Mail 是一款用 Rust 从零打造的开源邮件客户端，主打极速体验：启动几乎瞬间完成，空闲时仅占用约 20 MB 内存。它支持 IMAP、JMAP 收发邮件，还集成 CalDAV 日历和联系人，并覆盖 Android、iOS 和桌面端。适合嫌现有邮件客户端又慢又占内存、希望跨设备统一管理邮件与日程的用户。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 flectar ｜ 📅 更新 2026-12-07 ｜ 🏷 日榜 ｜ 🔗 [http://flectar.com/mail/](http://flectar.com/mail/)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "red",
+       "title": {
+        "tag": "plain_text",
+        "content": "🔐 安全 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock)**　⭐ 121,564\nSherlock 是一款开源情报（OSINT）工具，能根据一个用户名在各大社交网络批量搜索对应账号。你只需输入像「zhangsan」这样的用户名，它就会自动检查数百个平台是否存在该账号，并列出找到的链接。常用于网络安全调查、渗透测试前的信息收集、寻找网络喷子真实身份，或检查自己的用户名被哪些网站占用，省去逐个平台手动搜索的麻烦。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 sherlock-project ｜ 📅 更新 2026-12-06 ｜ 🏷 日/月/周榜 ｜ 🔗 [https://sherlockproject.xyz](https://sherlockproject.xyz)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "orange",
+       "title": {
+        "tag": "plain_text",
+        "content": "📚 学习资源 · 2 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [avelino/awesome-go](https://github.com/avelino/awesome-go)**　⭐ 198,096\n这是一个由社区维护的 Go 语言资源大全，把优秀的框架、库和软件分门别类整理成清单，解决开发者找工具时东搜西找、难以判断质量的问题。无论你想做 Web 服务、数据库操作还是命令行工具，都能在这里快速找到经过社区认可的选择，比如想选一个 HTTP 路由库，直接看清单对比即可，省时又靠谱。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 avelino ｜ 📅 更新 2026-12-06 ｜ 🏷 日榜 ｜ 🔗 [https://awesome-go.com](https://awesome-go.com)"
+        }
+       },
+       {
+        "tag": "hr"
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**2. [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job)**　⭐ 53,981\n这是一个精选的远程工作资源清单，汇总了远程职位、招聘网站、社区和实用工具，帮助想找远程工作的人少走弯路。它解决的是信息分散、不知道去哪找远程机会的问题，比如你可以直接按清单找到远程岗位聚合站或面试准备资料，省去自己到处搜索的时间。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 lukasz-madon ｜ 📅 更新 2026-09-21 ｜ 🏷 日榜 ｜ 🔗 无"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   }
+  ]
  }
 }
