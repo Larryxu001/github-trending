@@ -89,7 +89,7 @@
  "Robbyant/lingbot-map": "2026-10-10",
  "multica-ai/andrej-karpathy-skills": "2026-11-10",
  "hugohe3/ppt-master": "2026-11-10",
- "ranxianglei/billion-context": "2026-11-10",
+ "ranxianglei/billion-context": "2026-12-10",
  "huggingface/transformers": "2026-10-11",
  "tensorflow/tensorflow": "2026-10-11",
  "danyuchn/asd-ste100-skill": "2026-10-12",
@@ -220,9 +220,9 @@
  "blader/humanizer": "2026-11-09",
  "google-deepmind/mujoco": "2026-12-09",
  "anthropics/claude-quickstarts": "2026-12-09",
- "homeassistant-ai/ha-mcp": "2026-11-10",
+ "homeassistant-ai/ha-mcp": "2026-12-10",
  "garrytan/gbrain": "2026-11-10",
- "ZhuLinsen/daily_stock_analysis": "2026-11-10",
+ "ZhuLinsen/daily_stock_analysis": "2026-12-10",
  "tokio-rs/topcoat": "2026-11-11",
  "we-promise/sure": "2026-11-11",
  "herdrdev/herdr": "2026-11-12",
@@ -312,5 +312,11 @@
  "rancher/rancher": "2026-12-09",
  "zeux/meshoptimizer": "2026-12-09",
  "fluxcd/flux2": "2026-12-09",
- "elastic/elasticsearch": "2026-12-09"
+ "elastic/elasticsearch": "2026-12-09",
+ "ethanplusai/sellbird": "2026-12-10",
+ "hindsightai/hindsight": "2026-12-10",
+ "langbot-app/LangBot": "2026-12-10",
+ "Asymptote-Labs/agent-beacon": "2026-12-10",
+ "PurpleDoubleD/locally-uncensored": "2026-12-10",
+ "XiaomingX/ai-money-maker-handbook": "2026-12-10"
 }
