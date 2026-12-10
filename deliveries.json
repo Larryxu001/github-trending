@@ -31459,5 +31459,158 @@
     }
    }
   ]
+ },
+ "daily:2026-12-10": {
+  "status": "prepared",
+  "report": {
+   "date": "2026-12-10",
+   "new_count": 9,
+   "skipped": 291,
+   "categories": [
+    {
+     "name": "Agent 技能与插件",
+     "emoji": "🧩",
+     "items": [
+      {
+       "repo": "ethanplusai/sellbird",
+       "url": "https://github.com/ethanplusai/sellbird",
+       "owner": "ethanplusai",
+       "stars": 9583,
+       "updated": "2026-12-09",
+       "lists": [
+        "daily"
+       ],
+       "desc": "Sellbird 是一个开源的自动化外联平台，能自动帮你找目标公司和决策人、验证邮箱、撰写个性化冷邮件、发送并处理回复。它直接运行在你已有的 Claude 或 ChatGPT 订阅上，无需额外付费调用 API。比如你想给某行业的 50 家公司发合作邮件，它会自动找到负责人邮箱、生成针对性文案并跟进回复，省去手动搜索和撰写的大量时间。",
+       "site": "https://sellbird.ai"
+      },
+      {
+       "repo": "homeassistant-ai/ha-mcp",
+       "url": "https://github.com/homeassistant-ai/ha-mcp",
+       "owner": "homeassistant-ai",
+       "stars": 7145,
+       "updated": "2026-11-11",
+       "lists": [
+        "daily"
+       ],
+       "desc": "这是一个让 Claude、ChatGPT 等 AI 助手直接操控 Home Assistant 的 MCP 插件。它把智能家居的设备、场景和自动化能力暴露给大模型，用户用自然语言就能配置和触发自动化，比如对 AI 说「晚上十点关灯并锁门」，AI 便会调用 Home Assistant 完成设置，省去手动编写 YAML 的麻烦。",
+       "site": "https://homeassistant-ai.github.io/ha-mcp/"
+      }
+     ]
+    },
+    {
+     "name": "Agent 基础设施与框架",
+     "emoji": "🤖",
+     "items": [
+      {
+       "repo": "hindsightai/hindsight",
+       "url": "https://github.com/hindsightai/hindsight",
+       "owner": "hindsightai",
+       "stars": 68181,
+       "updated": "2026-12-09",
+       "lists": [
+        "daily"
+       ],
+       "desc": "Hindsight 是一个给 AI 智能体提供「会学习的记忆」的 Python 项目。它让智能体把过去的对话和操作经验存下来，并在需要时自动回想，从而避免重复犯错、越用越聪明。比如客服智能体可以记住用户上次的偏好，下次直接按偏好回答，不用再问一遍。它解决的是智能体「记不住事、每次从零开始」的问题，适合需要长期陪伴或连续任务的 Agent 场景。",
+       "site": "https://hindsight.ai/oss"
+      },
+      {
+       "repo": "langbot-app/LangBot",
+       "url": "https://github.com/langbot-app/LangBot",
+       "owner": "langbot-app",
+       "stars": 20467,
+       "updated": "2026-12-09",
+       "lists": [
+        "daily"
+       ],
+       "desc": "LangBot 是一个生产级的多平台智能机器人开发平台，帮你把大模型快速接入 Discord、飞书、钉钉、企业微信、QQ 等聊天工具。它内置 Agent 编排、知识库和插件系统，可对接 ChatGPT、DeepSeek、Dify、Coze 等模型与服务。比如你想在飞书群里放一个能查资料、答问题的 AI 助手，用它配置好模型和平台即可上线，无需从零写对接代码。",
+       "site": "https://space.langbot.app/cloud"
+      },
+      {
+       "repo": "Asymptote-Labs/agent-beacon",
+       "url": "https://github.com/Asymptote-Labs/agent-beacon",
+       "owner": "Asymptote-Labs",
+       "stars": 4322,
+       "updated": "2026-12-09",
+       "lists": [
+        "weekly"
+       ],
+       "desc": "这是一个面向 AI 智能体的跨框架记忆层，解决不同 AI 编程工具之间记忆不互通、每次都要重新交代背景的问题。它能自动记录和沉淀智能体在 Claude Code、Cursor、Codex 等工具中的经验与知识，形成可复用的记忆库，让智能体越用越懂你的项目。例如你在 Cursor 里调试过的方案，换到 Claude Code 时也能直接调用，无需重复说明。",
+       "site": "https://beacon.sh"
+      }
+     ]
+    },
+    {
+     "name": "Agent 效率优化",
+     "emoji": "⚡",
+     "items": [
+      {
+       "repo": "ranxianglei/billion-context",
+       "url": "https://github.com/ranxianglei/billion-context",
+       "owner": "ranxianglei",
+       "stars": 6110,
+       "updated": "2026-11-10",
+       "lists": [
+        "daily",
+        "monthly",
+        "weekly"
+       ],
+       "desc": "billion-context 是一个上下文压缩插件，专门解决 AI 对话中上下文窗口太小、token 消耗太快、会话无法长期持续的问题。它能把上下文压缩到原来的五分之一，让 100K 窗口就够用，并支持单次会话持续数月、累计处理几十亿 token。比如你每天和 AI 助手聊工作，几个月后历史记录依然连贯，而费用和内存占用都大幅降低。",
+       "site": "无"
+      }
+     ]
+    },
+    {
+     "name": "AI / 大模型",
+     "emoji": "🧠",
+     "items": [
+      {
+       "repo": "ZhuLinsen/daily_stock_analysis",
+       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+       "owner": "ZhuLinsen",
+       "stars": 76856,
+       "updated": "2026-12-08",
+       "lists": [
+        "daily",
+        "monthly",
+        "weekly"
+       ],
+       "desc": "这是一个由大语言模型驱动的多市场股票智能分析系统，能自动抓取多个来源的行情数据和实时新闻，用 AI 生成分析结论，并通过决策看板展示、自动推送到你的手机或邮箱。它解决了普通投资者信息分散、盯盘耗时的问题，还支持零成本定时运行，比如每天收盘后自动汇总 A 股持仓异动和新闻要点，推送到微信，让你不用手动查资料也能快速掌握市场动态。",
+       "site": "https://dsa.zhulinsen.tech"
+      },
+      {
+       "repo": "PurpleDoubleD/locally-uncensored",
+       "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+       "owner": "PurpleDoubleD",
+       "stars": 6087,
+       "updated": "2026-12-09",
+       "lists": [
+        "daily"
+       ],
+       "desc": "这是一个开箱即用的本地 AI 桌面工作室，把聊天、图像与视频生成、编程助手整合进一个免费开源应用，支持 Windows 和 Linux。它解决的是普通用户部署本地大模型门槛高的问题——无需 Docker、命令行或云端账号，下载安装即可离线运行。例如你可以直接和本地模型对话、用 Flux 生成图片，或让内置编码 Agent 帮你写代码，全程数据留在自己电脑上。",
+       "site": "https://locallyuncensored.com"
+      }
+     ]
+    },
+    {
+     "name": "学习资源",
+     "emoji": "📚",
+     "items": [
+      {
+       "repo": "XiaomingX/ai-money-maker-handbook",
+       "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+       "owner": "XiaomingX",
+       "stars": 9553,
+       "updated": "2026-12-09",
+       "lists": [
+        "daily"
+       ],
+       "desc": "这是一个用 AI 做副业赚钱的指南合集，面向想增加额外收入的人。它把各种利用 AI 的副业思路整理成手册，比如用 AI 写文案接单、做图卖素材、批量生成短视频脚本等，帮你找到可上手的项目并了解怎么操作。项目以 CSS 搭建网页形式呈现，适合零基础读者边看边试，降低摸索门槛。",
+       "site": "https://mp.jobleap4u.com/"
+      }
+     ]
+    }
+   ],
+   "kind": "daily"
+  }
  }
 }

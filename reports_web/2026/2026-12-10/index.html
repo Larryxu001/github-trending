@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub Trending 日报 · 2026-12-10</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink:#2B2419; --sub:#7A7263; --red:#C02B1F;
+    --paper:#FBF7EC; --soft:#F4EEDD; --hair:#E6DDC6;
+    --serif:"Noto Serif SC","Songti SC","STSong",Georgia,"Times New Roman",serif;
+    --sans:-apple-system,"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--paper); color:var(--ink); font-family:var(--serif);
+         font-size:17px; line-height:1.75; -webkit-font-smoothing:antialiased; }
+  a { color:inherit; }
+
+  /* ---------- masthead ---------- */
+  .masthead { max-width:800px; margin:0 auto; padding:28px 24px 0; text-align:center; }
+  .topline { font-family:var(--sans); font-size:11px; letter-spacing:.22em;
+              color:var(--sub); display:flex; justify-content:space-between;
+              padding-bottom:12px; border-bottom:1px solid var(--ink); }
+  h1 { font-weight:900; font-size:clamp(34px,7vw,52px); letter-spacing:.02em;
+        padding:26px 0 10px; }
+  .standfirst { font-style:italic; color:var(--sub); font-size:16px; }
+  .dateline { font-family:var(--sans); font-size:12px; color:var(--sub);
+               letter-spacing:.06em; margin:18px 0 14px; }
+  .dateline b { color:var(--ink); font-weight:600; }
+  .doublerule { border-top:1px solid var(--ink); border-bottom:3px double var(--ink);
+                 height:5px; }
+
+  /* ---------- top nav ---------- */
+  .topnav { max-width:800px; margin:0 auto; padding:14px 24px 0;
+             font-family:var(--sans); font-size:12px; letter-spacing:.04em;
+             display:flex; gap:18px; color:var(--sub); }
+  .topnav a { color:var(--ink); text-decoration:none; }
+  .topnav a:hover { color:var(--red); }
+  .topnav .back { color:var(--sub); }
+  .topnav .back::before { content:"← "; color:var(--red); }
+
+  /* ---------- sections ---------- */
+  .layout { max-width:1180px; margin:0 auto; display:flex; align-items:flex-start; }
+  main { flex:1; min-width:0; max-width:800px; margin:0 auto; }
+  section { padding:44px 24px 8px; scroll-margin-top:20px; }
+
+  /* ---------- table of contents ---------- */
+  .toc { width:260px; flex-shrink:0; position:sticky; top:24px;
+          max-height:calc(100vh - 48px); overflow-y:auto;
+          padding:44px 8px 24px 8px; font-family:var(--sans); scrollbar-width:thin; }
+  .toc-title { font-size:11px; letter-spacing:.2em; color:var(--sub);
+                padding-bottom:10px; border-bottom:1px solid var(--ink); margin-bottom:4px; }
+  .toc a { display:flex; align-items:baseline; gap:10px;
+            color:var(--ink); text-decoration:none; transition:color .15s; }
+  .toc a:hover { color:var(--red); }
+  .toc details { border-bottom:1px solid var(--hair); padding:2px 0; }
+  .toc summary { display:flex; align-items:baseline; gap:10px;
+                  padding:10px 0 8px; font-size:13.5px; font-weight:600;
+                  cursor:pointer; list-style:none; user-select:none; transition:color .15s; }
+  .toc summary::-webkit-details-marker { display:none; }
+  .toc summary::after { content:"▾"; margin-left:auto; font-size:11px; color:var(--sub);
+                         transition:transform .2s; }
+  .toc details:not([open]) > summary::after { transform:rotate(-90deg); }
+  .toc summary:hover { color:var(--red); }
+  .toc summary .toc-n { margin-left:0; }
+  .toc summary::after { margin-left:auto; }
+  .toc-proj { padding:5px 0 5px 26px; font-size:12.5px; color:#6B6355;
+               border-bottom:1px dashed var(--hair); }
+  .toc-proj:hover { color:var(--red); }
+  .toc-no { font-family:var(--serif); font-style:italic; color:#C9BB93; font-weight:700;
+             font-size:12px; min-width:18px; }
+  .toc-n { margin-left:auto; font-size:11px; color:var(--sub); }
+  @media (max-width:1020px) {
+    .layout { display:block; }
+    .toc { position:static; width:auto; max-width:720px; margin:0 auto;
+            max-height:none; overflow:visible; padding:20px 24px 0; }
+  }
+  .sec-kicker { display:flex; align-items:baseline; gap:12px; font-family:var(--sans); }
+  .sec-no { font-size:11px; letter-spacing:.18em; color:var(--red); font-weight:600; }
+  .sec-name { font-family:var(--serif); font-weight:700; font-size:22px; }
+  .sec-count { margin-left:auto; font-size:11px; letter-spacing:.12em; color:var(--sub); }
+  .rule { border:none; border-top:1px solid var(--ink); margin:8px 0 4px; }
+
+  /* ---------- items ---------- */
+  .item { padding:26px 0 22px; border-bottom:1px solid var(--hair); }
+  .item:last-child { border-bottom:none; }
+  .item-head { display:flex; align-items:baseline; gap:14px; }
+  .no { font-family:var(--serif); font-style:italic; color:#D6C9A8;
+         font-size:26px; font-weight:700; min-width:36px; }
+  .title { font-size:20px; font-weight:700; line-height:1.4; }
+  .title a { text-decoration:none; border-bottom:2px solid transparent; transition:border-color .15s; }
+  .title a:hover { border-bottom-color:var(--red); color:var(--red); }
+  .stars { margin-left:auto; font-family:var(--serif); font-weight:700;
+            font-size:16px; white-space:nowrap; padding-left:16px; }
+  .save-btn { margin-left:12px; font-family:var(--sans); font-size:12px; font-weight:600;
+               color:var(--sub); background:transparent; border:1px solid var(--hair);
+               border-radius:4px; padding:3px 10px; cursor:pointer; white-space:nowrap;
+               transition:all .15s; }
+  .save-btn:hover { color:var(--red); border-color:var(--red); }
+  .save-btn.saved { color:var(--red); border-color:var(--red); background:#FBE7E4; }
+  .desc { margin:10px 0 14px 50px; color:#4A4234; text-wrap:pretty; }
+  .byline { margin-left:50px; font-family:var(--sans); font-size:12px;
+             color:var(--sub); display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .byline i { font-style:normal; color:var(--hair); }
+  .byline .hot { color:var(--red); font-weight:600; }
+  .site { color:var(--ink); font-weight:600; text-decoration:none;
+           border-bottom:1px solid var(--ink); }
+  .site:hover { color:var(--red); border-bottom-color:var(--red); }
+
+  /* ---------- footer ---------- */
+  footer { max-width:800px; margin:40px auto 0; padding:20px 24px 44px;
+            border-top:1px solid var(--ink); font-family:var(--sans);
+            font-size:11px; letter-spacing:.08em; color:var(--sub);
+            display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+
+  /* ---------- save toast ---------- */
+  .toast { position:fixed; bottom:28px; left:50%; transform:translateX(-50%) translateY(20px);
+            background:var(--ink); color:var(--paper); padding:10px 20px; border-radius:20px;
+            font-family:var(--sans); font-size:13px; opacity:0; transition:all .25s;
+            z-index:1100; pointer-events:none; }
+  .toast.show { opacity:1; transform:translateX(-50%) translateY(0); }
+
+  /* ---------- save dialog ---------- */
+  .dlg-mask { display:none; position:fixed; inset:0; background:rgba(43,36,25,.45);
+               z-index:1000; justify-content:center; align-items:center; padding:24px; }
+  .dlg-mask.open { display:flex; }
+  .dlg { background:var(--paper); max-width:460px; width:100%; border-radius:10px;
+          padding:26px 24px 22px; box-shadow:0 20px 60px rgba(0,0,0,.28);
+          font-family:var(--sans); position:relative; }
+  .dlg h2 { font-family:var(--serif); font-size:20px; margin:0 0 2px; }
+  .dlg .repo-name { font-size:13px; color:var(--sub); margin-bottom:18px;
+                      font-family:var(--sans); word-break:break-all; }
+  .dlg label { display:block; font-size:12px; color:var(--sub); margin:14px 0 5px; }
+  .dlg textarea { width:100%; min-height:72px; padding:10px 12px; font-size:14px;
+                   border:1px solid var(--hair); border-radius:6px; background:#fff;
+                   color:var(--ink); resize:vertical; font-family:var(--sans); }
+  .dlg input[type=text] { width:100%; padding:9px 12px; font-size:14px;
+                           border:1px solid var(--hair); border-radius:6px; background:#fff;
+                           color:var(--ink); }
+  .dlg textarea:focus, .dlg input:focus { outline:none; border-color:var(--red); }
+  .dlg .tag-chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; }
+  .dlg .tag-chip { font-size:12px; padding:4px 12px; border:1px solid var(--hair);
+                    border-radius:14px; cursor:pointer; user-select:none; color:var(--ink); }
+  .dlg .tag-chip.on { color:var(--red); border-color:var(--red); background:#FBE7E4; }
+  .dlg .btn-row { display:flex; gap:10px; margin-top:20px; }
+  .dlg .btn-row button { flex:1; padding:10px; font-size:14px; font-weight:600;
+                          border-radius:6px; cursor:pointer; border:1px solid var(--hair);
+                          background:transparent; color:var(--ink); }
+  .dlg .btn-row button.primary { background:var(--red); color:#fff; border-color:var(--red); }
+  .dlg .btn-row button.primary:disabled { opacity:.5; cursor:not-allowed; }
+  .dlg .hint { font-size:11px; color:#C9BB93; margin-top:4px; }
+
+  @media (max-width:600px) {
+    .desc,.byline { margin-left:0; }
+    .item-head { flex-wrap:wrap; }
+    .stars { padding-left:0; }
+  }
+</style>
+<style>
+#page-content[hidden],#page-access[hidden]{display:none!important}
+#page-access{min-height:100vh;box-sizing:border-box;display:grid;place-items:center;padding:32px 24px;background:#FBF7EC;color:#2B2419;font-family:-apple-system,"PingFang SC",sans-serif}
+#page-access form{width:100%;max-width:360px;border-top:3px double #2B2419;padding-top:28px}
+#page-access h1{font:700 28px Georgia,"Songti SC",serif;margin:0 0 12px}
+#page-access p{font-size:14px;line-height:1.6;margin:0 0 28px;color:#7A7263}
+#page-access label{display:block;font-size:14px;margin-bottom:10px}
+#page-access input{box-sizing:border-box;width:100%;padding:13px 12px;font:16px inherit;border:1px solid #8A7F66;background:#fff;color:#2B2419;border-radius:3px}
+#page-access button{margin-top:16px;width:100%;padding:13px;font:inherit;border:0;border-radius:3px;background:#2B2419;color:#fff;cursor:pointer}
+#page-access button:disabled{opacity:.6;cursor:wait}
+#page-access input:focus-visible,#page-access button:focus-visible{outline:3px solid #C02B1F;outline-offset:3px}
+#page-access #access-error{min-height:24px;margin:12px 0 0;color:#A92319}
+</style></head>
+<body><section id="page-access" aria-label="页面访问验证">
+<form id="access-form"><h1>GitHub 开源趋势</h1><p>输入访问密码，查看日报与精选项目。</p>
+<label for="access-password">访问密码</label><input id="access-password" type="password" required autocomplete="current-password" autofocus aria-describedby="access-error">
+<button id="access-submit" type="submit">进入页面</button><p id="access-error" role="status" aria-live="polite"></p>
+<noscript>请启用 JavaScript 后输入密码。</noscript></form></section><div id="page-content" hidden inert>
+  <nav class="topnav">
+    <a class="back" href="https://larryxu001.github.io/github-trending/index.html">返回归档</a>
+    <a href="https://larryxu001.github.io/github-trending/saved.html">★ 我的精选</a>
+  </nav>
+  <header class="masthead">
+    <div class="topline"><span>GITHUB TRENDING DAILY</span><span>VOL.069</span></div>
+    <h1>Github开源趋势日报</h1>
+    <div class="standfirst">每 3 小时采集日 / 周 / 月三榜，每天汇总新收录项目</div>
+    <div class="dateline"><b>2026 年 12 月 10 日</b>　·　第 69 期　·　本期共收录 <b>9</b> 个项目　·　30 天去重跳过 291 个</div>
+    <div class="doublerule"></div>
+  </header>
+
+  <div class="layout">
+    <aside class="toc">
+      <div class="toc-title">目录 · CONTENTS</div>
+      <details><summary><span class="toc-no">01</span>Agent 技能与插件<span class="toc-n">2</span></summary><a class="toc-proj" href="#sec-1-1"><span class="toc-no">01</span>sellbird</a><a class="toc-proj" href="#sec-1-2"><span class="toc-no">02</span>ha-mcp</a></details><details><summary><span class="toc-no">02</span>Agent 基础设施与框架<span class="toc-n">3</span></summary><a class="toc-proj" href="#sec-2-1"><span class="toc-no">01</span>hindsight</a><a class="toc-proj" href="#sec-2-2"><span class="toc-no">02</span>LangBot</a><a class="toc-proj" href="#sec-2-3"><span class="toc-no">03</span>agent-beacon</a></details><details><summary><span class="toc-no">03</span>Agent 效率优化<span class="toc-n">1</span></summary><a class="toc-proj" href="#sec-3-1"><span class="toc-no">01</span>billion-context</a></details><details><summary><span class="toc-no">04</span>AI / 大模型<span class="toc-n">2</span></summary><a class="toc-proj" href="#sec-4-1"><span class="toc-no">01</span>daily_stock_analysis</a><a class="toc-proj" href="#sec-4-2"><span class="toc-no">02</span>locally-uncensored</a></details><details><summary><span class="toc-no">05</span>学习资源<span class="toc-n">1</span></summary><a class="toc-proj" href="#sec-5-1"><span class="toc-no">01</span>ai-money-maker-handbook</a></details>
+    </aside>
+    <main>
+    
+      <section id="sec-1">
+        <div class="sec-kicker"><span class="sec-no">SECTION 01</span><span class="sec-name">Agent 技能与插件</span><span class="sec-count">2 个项目</span></div>
+        <hr class="rule">
+        
+        <article class="item" id="sec-1-1">
+          <div class="item-head">
+            <span class="no">01</span>
+            <h3 class="title"><a href="https://github.com/ethanplusai/sellbird" target="_blank">ethanplusai/sellbird</a></h3>
+            <span class="stars">★ 9,583</span>
+            <button class="save-btn" data-meta="{&quot;repo&quot;: &quot;ethanplusai/sellbird&quot;, &quot;url&quot;: &quot;https://github.com/ethanplusai/sellbird&quot;, &quot;owner&quot;: &quot;ethanplusai&quot;, &quot;stars&quot;: 9583, &quot;desc&quot;: &quot;Sellbird \u662f\u4e00\u4e2a\u5f00\u6e90\u7684\u81ea\u52a8\u5316\u5916\u8054\u5e73\u53f0\uff0c\u80fd\u81ea\u52a8\u5e2e\u4f60\u627e\u76ee\u6807\u516c\u53f8\u548c\u51b3\u7b56\u4eba\u3001\u9a8c\u8bc1\u90ae\u7bb1\u3001\u64b0\u5199\u4e2a\u6027\u5316\u51b7\u90ae\u4ef6\u3001\u53d1\u9001\u5e76\u5904\u7406\u56de\u590d\u3002\u5b83\u76f4\u63a5\u8fd0\u884c\u5728\u4f60\u5df2\u6709\u7684 Claude \u6216 ChatGPT \u8ba2\u9605\u4e0a\uff0c\u65e0\u9700\u989d\u5916\u4ed8\u8d39\u8c03\u7528 API\u3002\u6bd4\u5982\u4f60\u60f3\u7ed9\u67d0\u884c\u4e1a\u7684 50 \u5bb6\u516c\u53f8\u53d1\u5408\u4f5c\u90ae\u4ef6\uff0c\u5b83\u4f1a\u81ea\u52a8\u627e\u5230\u8d1f\u8d23\u4eba\u90ae\u7bb1\u3001\u751f\u6210\u9488\u5bf9\u6027\u6587\u6848\u5e76\u8ddf\u8fdb\u56de\u590d\uff0c\u7701\u53bb\u624b\u52a8\u641c\u7d22\u548c\u64b0\u5199\u7684\u5927\u91cf\u65f6\u95f4\u3002&quot;, &quot;site&quot;: &quot;https://sellbird.ai&quot;, &quot;category&quot;: &quot;Agent \u6280\u80fd\u4e0e\u63d2\u4ef6&quot;, &quot;emoji&quot;: &quot;\ud83e\udde9&quot;}" aria-label="收藏项目">☆ 收藏</button>
+          </div>
+          <p class="desc">Sellbird 是一个开源的自动化外联平台，能自动帮你找目标公司和决策人、验证邮箱、撰写个性化冷邮件、发送并处理回复。它直接运行在你已有的 Claude 或 ChatGPT 订阅上，无需额外付费调用 API。比如你想给某行业的 50 家公司发合作邮件，它会自动找到负责人邮箱、生成针对性文案并跟进回复，省去手动搜索和撰写的大量时间。</p>
+          
+          <div class="byline">
+            <span>ethanplusai</span><i>·</i>
+            <span>更新于 2026-12-09</span><i>·</i>
+            <span class="hot">日榜</span><i>·</i>
+            <a class="site" href="https://sellbird.ai" target="_blank">https://sellbird.ai</a><i>·</i>
+            <a class="site source-download" href="https://github.51vipai.com/download/ethanplusai/sellbird.zip" title="默认分支最新源码，不含安装依赖">下载源码 ZIP</a><i>·</i>
+            <a class="site release-download" href="https://github.51vipai.com/release/ethanplusai/sellbird">最新 Release 下载</a>
+          </div>
+        </article>
+        <article class="item" id="sec-1-2">
+          <div class="item-head">
+            <span class="no">02</span>
+            <h3 class="title"><a href="https://github.com/homeassistant-ai/ha-mcp" target="_blank">homeassistant-ai/ha-mcp</a></h3>
+            <span class="stars">★ 7,145</span>
+            <button class="save-btn" data-meta="{&quot;repo&quot;: &quot;homeassistant-ai/ha-mcp&quot;, &quot;url&quot;: &quot;https://github.com/homeassistant-ai/ha-mcp&quot;, &quot;owner&quot;: &quot;homeassistant-ai&quot;, &quot;stars&quot;: 7145, &quot;desc&quot;: &quot;\u8fd9\u662f\u4e00\u4e2a\u8ba9 Claude\u3001ChatGPT \u7b49 AI \u52a9\u624b\u76f4\u63a5\u64cd\u63a7 Home Assistant \u7684 MCP \u63d2\u4ef6\u3002\u5b83\u628a\u667a\u80fd\u5bb6\u5c45\u7684\u8bbe\u5907\u3001\u573a\u666f\u548c\u81ea\u52a8\u5316\u80fd\u529b\u66b4\u9732\u7ed9\u5927\u6a21\u578b\uff0c\u7528\u6237\u7528\u81ea\u7136\u8bed\u8a00\u5c31\u80fd\u914d\u7f6e\u548c\u89e6\u53d1\u81ea\u52a8\u5316\uff0c\u6bd4\u5982\u5bf9 AI \u8bf4\u300c\u665a\u4e0a\u5341\u70b9\u5173\u706f\u5e76\u9501\u95e8\u300d\uff0cAI \u4fbf\u4f1a\u8c03\u7528 Home Assistant \u5b8c\u6210\u8bbe\u7f6e\uff0c\u7701\u53bb\u624b\u52a8\u7f16\u5199 YAML \u7684\u9ebb\u70e6\u3002&quot;, &quot;site&quot;: &quot;https://homeassistant-ai.github.io/ha-mcp/&quot;, &quot;category&quot;: &quot;Agent \u6280\u80fd\u4e0e\u63d2\u4ef6&quot;, &quot;emoji&quot;: &quot;\ud83e\udde9&quot;}" aria-label="收藏项目">☆ 收藏</button>
+          </div>
+          <p class="desc">这是一个让 Claude、ChatGPT 等 AI 助手直接操控 Home Assistant 的 MCP 插件。它把智能家居的设备、场景和自动化能力暴露给大模型，用户用自然语言就能配置和触发自动化，比如对 AI 说「晚上十点关灯并锁门」，AI 便会调用 Home Assistant 完成设置，省去手动编写 YAML 的麻烦。</p>
+          
+          <div class="byline">
+            <span>homeassistant-ai</span><i>·</i>
+            <span>更新于 2026-11-11</span><i>·</i>
+            <span class="hot">日榜</span><i>·</i>
+            <a class="site" href="https://homeassistant-ai.github.io/ha-mcp/" target="_blank">https://homeassistant-ai.github.io/ha-mcp/</a><i>·</i>
+            <a class="site source-download" href="https://github.51vipai.com/download/homeassistant-ai/ha-mcp.zip" title="默认分支最新源码，不含安装依赖">下载源码 ZIP</a><i>·</i>
+            <a class="site release-download" href="https://github.51vipai.com/release/homeassistant-ai/ha-mcp">最新 Release 下载</a>
+          </div>
+        </article>
+      </section>
+      <section id="sec-2">
+        <div class="sec-kicker"><span class="sec-no">SECTION 02</span><span class="sec-name">Agent 基础设施与框架</span><span class="sec-count">3 个项目</span></div>
+        <hr class="rule">
+        
+        <article class="item" id="sec-2-1">
+          <div class="item-head">
+            <span class="no">01</span>
+            <h3 class="title"><a href="https://github.com/hindsightai/hindsight" target="_blank">hindsightai/hindsight</a></h3>
+            <span class="stars">★ 68,181</span>
+            <button class="save-btn" data-meta="{&quot;repo&quot;: &quot;hindsightai/hindsight&quot;, &quot;url&quot;: &quot;https://github.com/hindsightai/hindsight&quot;, &quot;owner&quot;: &quot;hindsightai&quot;, &quot;stars&quot;: 68181, &quot;desc&quot;: &quot;Hindsight \u662f\u4e00\u4e2a\u7ed9 AI \u667a\u80fd\u4f53\u63d0\u4f9b\u300c\u4f1a\u5b66\u4e60\u7684\u8bb0\u5fc6\u300d\u7684 Python \u9879\u76ee\u3002\u5b83\u8ba9\u667a\u80fd\u4f53\u628a\u8fc7\u53bb\u7684\u5bf9\u8bdd\u548c\u64cd\u4f5c\u7ecf\u9a8c\u5b58\u4e0b\u6765\uff0c\u5e76\u5728\u9700\u8981\u65f6\u81ea\u52a8\u56de\u60f3\uff0c\u4ece\u800c\u907f\u514d\u91cd\u590d\u72af\u9519\u3001\u8d8a\u7528\u8d8a\u806a\u660e\u3002\u6bd4\u5982\u5ba2\u670d\u667a\u80fd\u4f53\u53ef\u4ee5\u8bb0\u4f4f\u7528\u6237\u4e0a\u6b21\u7684\u504f\u597d\uff0c\u4e0b\u6b21\u76f4\u63a5\u6309\u504f\u597d\u56de\u7b54\uff0c\u4e0d\u7528\u518d\u95ee\u4e00\u904d\u3002\u5b83\u89e3\u51b3\u7684\u662f\u667a\u80fd\u4f53\u300c\u8bb0\u4e0d\u4f4f\u4e8b\u3001\u6bcf\u6b21\u4ece\u96f6\u5f00\u59cb\u300d\u7684\u95ee\u9898\uff0c\u9002\u5408\u9700\u8981\u957f\u671f\u966a\u4f34\u6216\u8fde\u7eed\u4efb\u52a1\u7684 Agent \u573a\u666f\u3002&quot;, &quot;site&quot;: &quot;https://hindsight.ai/oss&quot;, &quot;category&quot;: &quot;Agent \u57fa\u7840\u8bbe\u65bd\u4e0e\u6846\u67b6&quot;, &quot;emoji&quot;: &quot;\ud83e\udd16&quot;}" aria-label="收藏项目">☆ 收藏</button>
+          </div>
+          <p class="desc">Hindsight 是一个给 AI 智能体提供「会学习的记忆」的 Python 项目。它让智能体把过去的对话和操作经验存下来，并在需要时自动回想，从而避免重复犯错、越用越聪明。比如客服智能体可以记住用户上次的偏好，下次直接按偏好回答，不用再问一遍。它解决的是智能体「记不住事、每次从零开始」的问题，适合需要长期陪伴或连续任务的 Agent 场景。</p>
+          
+          <div class="byline">
+            <span>hindsightai</span><i>·</i>
+            <span>更新于 2026-12-09</span><i>·</i>
+            <span class="hot">日榜</span><i>·</i>
+            <a class="site" href="https://hindsight.ai/oss" target="_blank">https://hindsight.ai/oss</a><i>·</i>
+            <a class="site source-download" href="https://github.51vipai.com/download/hindsightai/hindsight.zip" title="默认分支最新源码，不含安装依赖">下载源码 ZIP</a><i>·</i>
+            <a class="site release-download" href="https://github.51vipai.com/release/hindsightai/hindsight">最新 Release 下载</a>
+          </div>
+        </article>
+        <article class="item" id="sec-2-2">
+          <div class="item-head">
+            <span class="no">02</span>
+            <h3 class="title"><a href="https://github.com/langbot-app/LangBot" target="_blank">langbot-app/LangBot</a></h3>
+            <span class="stars">★ 20,467</span>
+            <button class="save-btn" data-meta="{&quot;repo&quot;: &quot;langbot-app/LangBot&quot;, &quot;url&quot;: &quot;https://github.com/langbot-app/LangBot&quot;, &quot;owner&quot;: &quot;langbot-app&quot;, &quot;stars&quot;: 20467, &quot;desc&quot;: &quot;LangBot \u662f\u4e00\u4e2a\u751f\u4ea7\u7ea7\u7684\u591a\u5e73\u53f0\u667a\u80fd\u673a\u5668\u4eba\u5f00\u53d1\u5e73\u53f0\uff0c\u5e2e\u4f60\u628a\u5927\u6a21\u578b\u5feb\u901f\u63a5\u5165 Discord\u3001\u98de\u4e66\u3001\u9489\u9489\u3001\u4f01\u4e1a\u5fae\u4fe1\u3001QQ \u7b49\u804a\u5929\u5de5\u5177\u3002\u5b83\u5185\u7f6e Agent \u7f16\u6392\u3001\u77e5\u8bc6\u5e93\u548c\u63d2\u4ef6\u7cfb\u7edf\uff0c\u53ef\u5bf9\u63a5 ChatGPT\u3001DeepSeek\u3001Dify\u3001Coze \u7b49\u6a21\u578b\u4e0e\u670d\u52a1\u3002\u6bd4\u5982\u4f60\u60f3\u5728\u98de\u4e66\u7fa4\u91cc\u653e\u4e00\u4e2a\u80fd\u67e5\u8d44\u6599\u3001\u7b54\u95ee\u9898\u7684 AI \u52a9\u624b\uff0c\u7528\u5b83\u914d\u7f6e\u597d\u6a21\u578b\u548c\u5e73\u53f0\u5373\u53ef\u4e0a\u7ebf\uff0c\u65e0\u9700\u4ece\u96f6\u5199\u5bf9\u63a5\u4ee3\u7801\u3002&quot;, &quot;site&quot;: &quot;https://space.langbot.app/cloud&quot;, &quot;category&quot;: &quot;Agent \u57fa\u7840\u8bbe\u65bd\u4e0e\u6846\u67b6&quot;, &quot;emoji&quot;: &quot;\ud83e\udd16&quot;}" aria-label="收藏项目">☆ 收藏</button>
+          </div>
+          <p class="desc">LangBot 是一个生产级的多平台智能机器人开发平台，帮你把大模型快速接入 Discord、飞书、钉钉、企业微信、QQ 等聊天工具。它内置 Agent 编排、知识库和插件系统，可对接 ChatGPT、DeepSeek、Dify、Coze 等模型与服务。比如你想在飞书群里放一个能查资料、答问题的 AI 助手，用它配置好模型和平台即可上线，无需从零写对接代码。</p>
+          
+          <div class="byline">
+            <span>langbot-app</span><i>·</i>
+            <span>更新于 2026-12-09</span><i>·</i>
+            <span class="hot">日榜</span><i>·</i>
+            <a class="site" href="https://space.langbot.app/cloud" target="_blank">https://space.langbot.app/cloud</a><i>·</i>
+            <a class="site source-download" href="https://github.51vipai.com/download/langbot-app/LangBot.zip" title="默认分支最新源码，不含安装依赖">下载源码 ZIP</a><i>·</i>
+            <a class="site release-download" href="https://github.51vipai.com/release/langbot-app/LangBot">最新 Release 下载</a>
+          </div>
+        </article>
+        <article class="item" id="sec-2-3">
+          <div class="item-head">
+            <span class="no">03</span>
+            <h3 class="title"><a href="https://github.com/Asymptote-Labs/agent-beacon" target="_blank">Asymptote-Labs/agent-beacon</a></h3>
+            <span class="stars">★ 4,322</span>
+            <button class="save-btn" data-meta="{&quot;repo&quot;: &quot;Asymptote-Labs/agent-beacon&quot;, &quot;url&quot;: &quot;https://github.com/Asymptote-Labs/agent-beacon&quot;, &quot;owner&quot;: &quot;Asymptote-Labs&quot;, &quot;stars&quot;: 4322, &quot;desc&quot;: &quot;\u8fd9\u662f\u4e00\u4e2a\u9762\u5411 AI \u667a\u80fd\u4f53\u7684\u8de8\u6846\u67b6\u8bb0\u5fc6\u5c42\uff0c\u89e3\u51b3\u4e0d\u540c AI \u7f16\u7a0b\u5de5\u5177\u4e4b\u95f4\u8bb0\u5fc6\u4e0d\u4e92\u901a\u3001\u6bcf\u6b21\u90fd\u8981\u91cd\u65b0\u4ea4\u4ee3\u80cc\u666f\u7684\u95ee\u9898\u3002\u5b83\u80fd\u81ea\u52a8\u8bb0\u5f55\u548c\u6c89\u6dc0\u667a\u80fd\u4f53\u5728 Claude Code\u3001Cursor\u3001Codex \u7b49\u5de5\u5177\u4e2d\u7684\u7ecf\u9a8c\u4e0e\u77e5\u8bc6\uff0c\u5f62\u6210\u53ef\u590d\u7528\u7684\u8bb0\u5fc6\u5e93\uff0c\u8ba9\u667a\u80fd\u4f53\u8d8a\u7528\u8d8a\u61c2\u4f60\u7684\u9879\u76ee\u3002\u4f8b\u5982\u4f60\u5728 Cursor \u91cc\u8c03\u8bd5\u8fc7\u7684\u65b9\u6848\uff0c\u6362\u5230 Claude Code \u65f6\u4e5f\u80fd\u76f4\u63a5\u8c03\u7528\uff0c\u65e0\u9700\u91cd\u590d\u8bf4\u660e\u3002&quot;, &quot;site&quot;: &quot;https://beacon.sh&quot;, &quot;category&quot;: &quot;Agent \u57fa\u7840\u8bbe\u65bd\u4e0e\u6846\u67b6&quot;, &quot;emoji&quot;: &quot;\ud83e\udd16&quot;}" aria-label="收藏项目">☆ 收藏</button>
+          </div>
+          <p class="desc">这是一个面向 AI 智能体的跨框架记忆层，解决不同 AI 编程工具之间记忆不互通、每次都要重新交代背景的问题。它能自动记录和沉淀智能体在 Claude Code、Cursor、Codex 等工具中的经验与知识，形成可复用的记忆库，让智能体越用越懂你的项目。例如你在 Cursor 里调试过的方案，换到 Claude Code 时也能直接调用，无需重复说明。</p>
+          
+          <div class="byline">
+            <span>Asymptote-Labs</span><i>·</i>
+            <span>更新于 2026-12-09</span><i>·</i>
+            <span class="">周榜</span><i>·</i>
+            <a class="site" href="https://beacon.sh" target="_blank">https://beacon.sh</a><i>·</i>
+            <a class="site source-download" href="https://github.51vipai.com/download/Asymptote-Labs/agent-beacon.zip" title="默认分支最新源码，不含安装依赖">下载源码 ZIP</a><i>·</i>
+            <a class="site release-download" href="https://github.51vipai.com/release/Asymptote-Labs/agent-beacon">最新 Release 下载</a>
+          </div>
+        </article>
+      </section>
+      <section id="sec-3">
+        <div class="sec-kicker"><span class="sec-no">SECTION 03</span><span class="sec-name">Agent 效率优化</span><span class="sec-count">1 个项目</span></div>
+        <hr class="rule">
+        
+        <article class="item" id="sec-3-1">
+          <div class="item-head">
+            <span class="no">01</span>
+            <h3 class="title"><a href="https://github.com/ranxianglei/billion-context" target="_blank">ranxianglei/billion-context</a></h3>
+            <span class="stars">★ 6,110</span>
+            <button class="save-btn" data-meta="{&quot;repo&quot;: &quot;ranxianglei/billion-context&quot;, &quot;url&quot;: &quot;https://github.com/ranxianglei/billion-context&quot;, &quot;owner&quot;: &quot;ranxianglei&quot;, &quot;stars&quot;: 6110, &quot;desc&quot;: &quot;billion-context \u662f\u4e00\u4e2a\u4e0a\u4e0b\u6587\u538b\u7f29\u63d2\u4ef6\uff0c\u4e13\u95e8\u89e3\u51b3 AI \u5bf9\u8bdd\u4e2d\u4e0a\u4e0b\u6587\u7a97\u53e3\u592a\u5c0f\u3001token \u6d88\u8017\u592a\u5feb\u3001\u4f1a\u8bdd\u65e0\u6cd5\u957f\u671f\u6301\u7eed\u7684\u95ee\u9898\u3002\u5b83\u80fd\u628a\u4e0a\u4e0b\u6587\u538b\u7f29\u5230\u539f\u6765\u7684\u4e94\u5206\u4e4b\u4e00\uff0c\u8ba9 100K \u7a97\u53e3\u5c31\u591f\u7528\uff0c\u5e76\u652f\u6301\u5355\u6b21\u4f1a\u8bdd\u6301\u7eed\u6570\u6708\u3001\u7d2f\u8ba1\u5904\u7406\u51e0\u5341\u4ebf token\u3002\u6bd4\u5982\u4f60\u6bcf\u5929\u548c AI \u52a9\u624b\u804a\u5de5\u4f5c\uff0c\u51e0\u4e2a\u6708\u540e\u5386\u53f2\u8bb0\u5f55\u4f9d\u7136\u8fde\u8d2f\uff0c\u800c\u8d39\u7528\u548c\u5185\u5b58\u5360\u7528\u90fd\u5927\u5e45\u964d\u4f4e\u3002&quot;, &quot;site&quot;: &quot;\u65e0&quot;, &quot;category&quot;: &quot;Agent \u6548\u7387\u4f18\u5316&quot;, &quot;emoji&quot;: &quot;\u26a1&quot;}" aria-label="收藏项目">☆ 收藏</button>
+          </div>
+          <p class="desc">billion-context 是一个上下文压缩插件，专门解决 AI 对话中上下文窗口太小、token 消耗太快、会话无法长期持续的问题。它能把上下文压缩到原来的五分之一，让 100K 窗口就够用，并支持单次会话持续数月、累计处理几十亿 token。比如你每天和 AI 助手聊工作，几个月后历史记录依然连贯，而费用和内存占用都大幅降低。</p>
+          
+          <div class="byline">
+            <span>ranxianglei</span><i>·</i>
+            <span>更新于 2026-11-10</span><i>·</i>
+            <span class="hot">日榜 · 月榜 · 周榜</span><i>·</i>
+            无官网<i>·</i>
+            <a class="site source-download" href="https://github.51vipai.com/download/ranxianglei/billion-context.zip" title="默认分支最新源码，不含安装依赖">下载源码 ZIP</a><i>·</i>
+            <a class="site release-download" href="https://github.51vipai.com/release/ranxianglei/billion-context">最新 Release 下载</a>
+          </div>
+        </article>
+      </section>
+      <section id="sec-4">
+        <div class="sec-kicker"><span class="sec-no">SECTION 04</span><span class="sec-name">AI / 大模型</span><span class="sec-count">2 个项目</span></div>
+        <hr class="rule">
+        
+        <article class="item" id="sec-4-1">
+          <div class="item-head">
+            <span class="no">01</span>
+            <h3 class="title"><a href="https://github.com/ZhuLinsen/daily_stock_analysis" target="_blank">ZhuLinsen/daily_stock_analysis</a></h3>
+            <span class="stars">★ 76,856</span>
+            <button class="save-btn" data-meta="{&quot;repo&quot;: &quot;ZhuLinsen/daily_stock_analysis&quot;, &quot;url&quot;: &quot;https://github.com/ZhuLinsen/daily_stock_analysis&quot;, &quot;owner&quot;: &quot;ZhuLinsen&quot;, &quot;stars&quot;: 76856, &quot;desc&quot;: &quot;\u8fd9\u662f\u4e00\u4e2a\u7531\u5927\u8bed\u8a00\u6a21\u578b\u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff0c\u80fd\u81ea\u52a8\u6293\u53d6\u591a\u4e2a\u6765\u6e90\u7684\u884c\u60c5\u6570\u636e\u548c\u5b9e\u65f6\u65b0\u95fb\uff0c\u7528 AI \u751f\u6210\u5206\u6790\u7ed3\u8bba\uff0c\u5e76\u901a\u8fc7\u51b3\u7b56\u770b\u677f\u5c55\u793a\u3001\u81ea\u52a8\u63a8\u9001\u5230\u4f60\u7684\u624b\u673a\u6216\u90ae\u7bb1\u3002\u5b83\u89e3\u51b3\u4e86\u666e\u901a\u6295\u8d44\u8005\u4fe1\u606f\u5206\u6563\u3001\u76ef\u76d8\u8017\u65f6\u7684\u95ee\u9898\uff0c\u8fd8\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\uff0c\u6bd4\u5982\u6bcf\u5929\u6536\u76d8\u540e\u81ea\u52a8\u6c47\u603b A \u80a1\u6301\u4ed3\u5f02\u52a8\u548c\u65b0\u95fb\u8981\u70b9\uff0c\u63a8\u9001\u5230\u5fae\u4fe1\uff0c\u8ba9\u4f60\u4e0d\u7528\u624b\u52a8\u67e5\u8d44\u6599\u4e5f\u80fd\u5feb\u901f\u638c\u63e1\u5e02\u573a\u52a8\u6001\u3002&quot;, &quot;site&quot;: &quot;https://dsa.zhulinsen.tech&quot;, &quot;category&quot;: &quot;AI / \u5927\u6a21\u578b&quot;, &quot;emoji&quot;: &quot;\ud83e\udde0&quot;}" aria-label="收藏项目">☆ 收藏</button>
+          </div>
+          <p class="desc">这是一个由大语言模型驱动的多市场股票智能分析系统，能自动抓取多个来源的行情数据和实时新闻，用 AI 生成分析结论，并通过决策看板展示、自动推送到你的手机或邮箱。它解决了普通投资者信息分散、盯盘耗时的问题，还支持零成本定时运行，比如每天收盘后自动汇总 A 股持仓异动和新闻要点，推送到微信，让你不用手动查资料也能快速掌握市场动态。</p>
+          
+          <div class="byline">
+            <span>ZhuLinsen</span><i>·</i>
+            <span>更新于 2026-12-08</span><i>·</i>
+            <span class="hot">日榜 · 月榜 · 周榜</span><i>·</i>
+            <a class="site" href="https://dsa.zhulinsen.tech" target="_blank">https://dsa.zhulinsen.tech</a><i>·</i>
+            <a class="site source-download" href="https://github.51vipai.com/download/ZhuLinsen/daily_stock_analysis.zip" title="默认分支最新源码，不含安装依赖">下载源码 ZIP</a><i>·</i>
+            <a class="site release-download" href="https://github.51vipai.com/release/ZhuLinsen/daily_stock_analysis">最新 Release 下载</a>
+          </div>
+        </article>
+        <article class="item" id="sec-4-2">
+          <div class="item-head">
+            <span class="no">02</span>
+            <h3 class="title"><a href="https://github.com/PurpleDoubleD/locally-uncensored" target="_blank">PurpleDoubleD/locally-uncensored</a></h3>
+            <span class="stars">★ 6,087</span>
+            <button class="save-btn" data-meta="{&quot;repo&quot;: &quot;PurpleDoubleD/locally-uncensored&quot;, &quot;url&quot;: &quot;https://github.com/PurpleDoubleD/locally-uncensored&quot;, &quot;owner&quot;: &quot;PurpleDoubleD&quot;, &quot;stars&quot;: 6087, &quot;desc&quot;: &quot;\u8fd9\u662f\u4e00\u4e2a\u5f00\u7bb1\u5373\u7528\u7684\u672c\u5730 AI \u684c\u9762\u5de5\u4f5c\u5ba4\uff0c\u628a\u804a\u5929\u3001\u56fe\u50cf\u4e0e\u89c6\u9891\u751f\u6210\u3001\u7f16\u7a0b\u52a9\u624b\u6574\u5408\u8fdb\u4e00\u4e2a\u514d\u8d39\u5f00\u6e90\u5e94\u7528\uff0c\u652f\u6301 Windows \u548c Linux\u3002\u5b83\u89e3\u51b3\u7684\u662f\u666e\u901a\u7528\u6237\u90e8\u7f72\u672c\u5730\u5927\u6a21\u578b\u95e8\u69db\u9ad8\u7684\u95ee\u9898\u2014\u2014\u65e0\u9700 Docker\u3001\u547d\u4ee4\u884c\u6216\u4e91\u7aef\u8d26\u53f7\uff0c\u4e0b\u8f7d\u5b89\u88c5\u5373\u53ef\u79bb\u7ebf\u8fd0\u884c\u3002\u4f8b\u5982\u4f60\u53ef\u4ee5\u76f4\u63a5\u548c\u672c\u5730\u6a21\u578b\u5bf9\u8bdd\u3001\u7528 Flux \u751f\u6210\u56fe\u7247\uff0c\u6216\u8ba9\u5185\u7f6e\u7f16\u7801 Agent \u5e2e\u4f60\u5199\u4ee3\u7801\uff0c\u5168\u7a0b\u6570\u636e\u7559\u5728\u81ea\u5df1\u7535\u8111\u4e0a\u3002&quot;, &quot;site&quot;: &quot;https://locallyuncensored.com&quot;, &quot;category&quot;: &quot;AI / \u5927\u6a21\u578b&quot;, &quot;emoji&quot;: &quot;\ud83e\udde0&quot;}" aria-label="收藏项目">☆ 收藏</button>
+          </div>
+          <p class="desc">这是一个开箱即用的本地 AI 桌面工作室，把聊天、图像与视频生成、编程助手整合进一个免费开源应用，支持 Windows 和 Linux。它解决的是普通用户部署本地大模型门槛高的问题——无需 Docker、命令行或云端账号，下载安装即可离线运行。例如你可以直接和本地模型对话、用 Flux 生成图片，或让内置编码 Agent 帮你写代码，全程数据留在自己电脑上。</p>
+          
+          <div class="byline">
+            <span>PurpleDoubleD</span><i>·</i>
+            <span>更新于 2026-12-09</span><i>·</i>
+            <span class="hot">日榜</span><i>·</i>
+            <a class="site" href="https://locallyuncensored.com" target="_blank">https://locallyuncensored.com</a><i>·</i>
+            <a class="site source-download" href="https://github.51vipai.com/download/PurpleDoubleD/locally-uncensored.zip" title="默认分支最新源码，不含安装依赖">下载源码 ZIP</a><i>·</i>
+            <a class="site release-download" href="https://github.51vipai.com/release/PurpleDoubleD/locally-uncensored">最新 Release 下载</a>
+          </div>
+        </article>
+      </section>
+      <section id="sec-5">
+        <div class="sec-kicker"><span class="sec-no">SECTION 05</span><span class="sec-name">学习资源</span><span class="sec-count">1 个项目</span></div>
+        <hr class="rule">
+        
+        <article class="item" id="sec-5-1">
+          <div class="item-head">
+            <span class="no">01</span>
+            <h3 class="title"><a href="https://github.com/XiaomingX/ai-money-maker-handbook" target="_blank">XiaomingX/ai-money-maker-handbook</a></h3>
+            <span class="stars">★ 9,553</span>
+            <button class="save-btn" data-meta="{&quot;repo&quot;: &quot;XiaomingX/ai-money-maker-handbook&quot;, &quot;url&quot;: &quot;https://github.com/XiaomingX/ai-money-maker-handbook&quot;, &quot;owner&quot;: &quot;XiaomingX&quot;, &quot;stars&quot;: 9553, &quot;desc&quot;: &quot;\u8fd9\u662f\u4e00\u4e2a\u7528 AI \u505a\u526f\u4e1a\u8d5a\u94b1\u7684\u6307\u5357\u5408\u96c6\uff0c\u9762\u5411\u60f3\u589e\u52a0\u989d\u5916\u6536\u5165\u7684\u4eba\u3002\u5b83\u628a\u5404\u79cd\u5229\u7528 AI \u7684\u526f\u4e1a\u601d\u8def\u6574\u7406\u6210\u624b\u518c\uff0c\u6bd4\u5982\u7528 AI \u5199\u6587\u6848\u63a5\u5355\u3001\u505a\u56fe\u5356\u7d20\u6750\u3001\u6279\u91cf\u751f\u6210\u77ed\u89c6\u9891\u811a\u672c\u7b49\uff0c\u5e2e\u4f60\u627e\u5230\u53ef\u4e0a\u624b\u7684\u9879\u76ee\u5e76\u4e86\u89e3\u600e\u4e48\u64cd\u4f5c\u3002\u9879\u76ee\u4ee5 CSS \u642d\u5efa\u7f51\u9875\u5f62\u5f0f\u5448\u73b0\uff0c\u9002\u5408\u96f6\u57fa\u7840\u8bfb\u8005\u8fb9\u770b\u8fb9\u8bd5\uff0c\u964d\u4f4e\u6478\u7d22\u95e8\u69db\u3002&quot;, &quot;site&quot;: &quot;https://mp.jobleap4u.com/&quot;, &quot;category&quot;: &quot;\u5b66\u4e60\u8d44\u6e90&quot;, &quot;emoji&quot;: &quot;\ud83d\udcda&quot;}" aria-label="收藏项目">☆ 收藏</button>
+          </div>
+          <p class="desc">这是一个用 AI 做副业赚钱的指南合集，面向想增加额外收入的人。它把各种利用 AI 的副业思路整理成手册，比如用 AI 写文案接单、做图卖素材、批量生成短视频脚本等，帮你找到可上手的项目并了解怎么操作。项目以 CSS 搭建网页形式呈现，适合零基础读者边看边试，降低摸索门槛。</p>
+          
+          <div class="byline">
+            <span>XiaomingX</span><i>·</i>
+            <span>更新于 2026-12-09</span><i>·</i>
+            <span class="hot">日榜</span><i>·</i>
+            <a class="site" href="https://mp.jobleap4u.com/" target="_blank">https://mp.jobleap4u.com/</a><i>·</i>
+            <a class="site source-download" href="https://github.51vipai.com/download/XiaomingX/ai-money-maker-handbook.zip" title="默认分支最新源码，不含安装依赖">下载源码 ZIP</a><i>·</i>
+            <a class="site release-download" href="https://github.51vipai.com/release/XiaomingX/ai-money-maker-handbook">最新 Release 下载</a>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <span>GITHUB TRENDING DAILY · 自动生成</span>
+    <span><a href="https://larryxu001.github.io/github-trending/saved.html" style="color:var(--red);text-decoration:none;">★ 我的精选</a> · <a href="https://larryxu001.github.io/github-trending/index.html" style="color:var(--ink);text-decoration:none;">往期归档</a> · 数据来源 github.com/trending</span>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <div class="dlg-mask" id="dlgMask">
+    <div class="dlg" id="dlg">
+      <h2>收藏到「我的精选」</h2>
+      <div class="repo-name" id="dlgRepo"></div>
+      <label>为什么觉得有用？（备注，可选）</label>
+      <textarea id="dlgNote" placeholder="例如：用来做视频剪辑、学习 RAG 落地、给团队搭 Agent…"></textarea>
+      <label>打标签（可选，可多选或自定义）</label>
+      <div class="tag-chips" id="dlgTags"></div>
+      <input type="text" id="dlgNewTag" placeholder="输入新标签后回车添加" style="margin-top:8px;">
+      <div class="hint">标签会自动沉淀，之后可在「我的精选」里筛选</div>
+      <div class="btn-row">
+        <button onclick="closeDlg()">取消</button>
+        <button class="primary" id="dlgOk" onclick="confirmSave()">确认收藏</button>
+      </div>
+    </div>
+  </div>
+
+<script>
+(function(){
+  const saveApi = "https://github-trending-save.larryxu-4e5.workers.dev";
+  const rawSavedUrl = 'https://raw.githubusercontent.com/Larryxu001/github-trending/main/saved.json';
+  const PRESET_TAGS = ['学习','做视频','做 Agent','做工具','RAG','前端','后端','效率','安全','有趣'];
+
+
+function saveHeaders() {
+  const key = sessionStorage.getItem('trending-save-key');
+  if (!key) { location.reload(); return null; }
+  return {'Content-Type':'application/json', 'Authorization':'Bearer ' + key.trim()};
+}
+function safeUrl(value) {
+  try { const u = new URL(value); return ['https:','http:'].includes(u.protocol) ? u.href : ''; }
+  catch(_) { return ''; }
+}
+
+  let pendingMeta = null;      // 待收藏的项目 meta
+  let knownTags = [];          // 已存在的所有标签（来自 saved.json，用于联想）
+  let savedSet = new Set();    // 已收藏 repo 集合
+
+  function toast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg; t.classList.add('show');
+    clearTimeout(t._t); t._t = setTimeout(() => t.classList.remove('show'), 2200);
+  }
+
+  // 读 saved.json：优先走 Worker GET（GitHub API，无 CDN 缓存）；失败才降级 raw
+  async function loadSavedData() {
+    let items = null;
+    if (saveApi) {
+      try {
+        const r = await fetch(saveApi, { cache: 'no-store' });
+        if (r.ok) {
+          const d = await r.json();
+          if (d.ok && Array.isArray(d.items)) items = d.items;
+        }
+      } catch(_) {}
+    }
+    // 关键：只有 Worker 完全失败（items 仍为 null）才降级 raw。
+    // 不能用 items.length===0 判断，否则「取消最后一个收藏」后 Worker 正确返回 []，
+    // 会被误判为失败而读 raw 的缓存旧数据，导致按钮错误显示「已收藏」。
+    if (items === null) {
+      try {
+        const sep = rawSavedUrl.indexOf('?') >= 0 ? '&' : '?';
+        const r = await fetch(rawSavedUrl + sep + 'cb=' + Date.now(), { cache: 'no-store' });
+        if (r.ok) {
+          const d = await r.json();
+          items = (d.items || []);
+        }
+      } catch(_) {}
+    }
+    if (items === null) items = [];
+    savedSet = new Set(items.map(x => x.repo));
+    const allTags = new Set(PRESET_TAGS);
+    items.forEach(x => (x.tags || []).forEach(t => allTags.add(t)));
+    knownTags = [...allTags];
+  }
+
+  async function refreshSavedStates() {
+    document.querySelectorAll('.save-btn').forEach(btn => {
+      let meta; try { meta = JSON.parse(btn.dataset.meta); } catch(_) { return; }
+      const saved = savedSet.has(meta.repo);
+      btn.classList.toggle('saved', saved);
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    });
+  }
+
+  function renderTagChips() {
+    const box = document.getElementById('dlgTags');
+    const chips = knownTags.map(t => {
+      const on = pendingMeta && (pendingMeta.tags || []).includes(t);
+      return '<span class="tag-chip' + (on ? ' on' : '') + '" data-tag="' + escAttr(t) + '" onclick="toggleTag(this)">' + escHtml(t) + '</span>';
+    });
+    box.innerHTML = chips.join('');
+  }
+
+  function escHtml(s) { return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+  function escAttr(s) { return String(s).replace(/["&<>]/g, c => ({'"':'&quot;','&':'&amp;','<':'&lt;','>':'&gt;'}[c])); }
+
+  window.toggleTag = function(chip) {
+    const t = chip.dataset.tag;
+    if (!pendingMeta.tags) pendingMeta.tags = [];
+    const i = pendingMeta.tags.indexOf(t);
+    if (i >= 0) pendingMeta.tags.splice(i, 1); else pendingMeta.tags.push(t);
+    chip.classList.toggle('on');
+  };
+
+  window.closeDlg = function() {
+    document.getElementById('dlgMask').classList.remove('open');
+    pendingMeta = null;
+  };
+
+  window.openSaveDlg = function(meta) {
+    pendingMeta = { ...meta, tags: [], note: '' };
+    document.getElementById('dlgRepo').textContent = meta.repo;
+    document.getElementById('dlgNote').value = '';
+    document.getElementById('dlgNewTag').value = '';
+    renderTagChips();
+    document.getElementById('dlgMask').classList.add('open');
+  };
+
+  window.confirmSave = async function() {
+    if (!pendingMeta) return;
+    if (!saveApi) { toast('收藏服务未配置，请联系维护者'); return; }
+    const authHeaders = saveHeaders();
+    if (!authHeaders) return;
+    pendingMeta.note = document.getElementById('dlgNote').value.trim();
+    const btn = document.getElementById('dlgOk');
+    if (btn.disabled) return;
+    const meta = {...pendingMeta};
+    btn.disabled = true;
+    btn.textContent = '保存中…';
+    btn.setAttribute('aria-busy', 'true');
+    try {
+      const resp = await fetch(saveApi, {
+        method: 'POST',
+        headers: authHeaders,
+        body: JSON.stringify(meta),
+        signal: AbortSignal.timeout(60000),
+      });
+      const result = await resp.json();
+      if (resp.status === 401) sessionStorage.removeItem('trending-save-key');
+      if (!resp.ok || result.error) {
+        toast(result.error || '收藏失败，请重试');
+        return;
+      }
+      // 关键：closeDlg() 会把 pendingMeta 置 null，必须先把 repo / removed 取出来，
+      // 否则下面读 pendingMeta.repo 会抛 TypeError（之前误报为「网络错误」的根因）
+      const repo = meta.repo;
+      const removed = !!result.removed;
+      toast(removed ? '已取消收藏' : '已收藏到「我的精选」');
+      closeDlg();
+      // 乐观更新：成功后立刻本地标记，按钮立即变红，不依赖 raw 回读（避免缓存延迟）
+      if (removed) savedSet.delete(repo); else savedSet.add(repo);
+      refreshSavedStates();
+    } catch(err) {
+      // 区分真实网络错误和前端程序错误，避免误导排查方向
+      const msg = (err && err.message) ? err.message : '请检查网络';
+      const isNet = /fetch|network/i.test(msg);
+      toast((isNet ? '网络错误' : '程序错误') + '，收藏失败：' + msg);
+    } finally {
+      btn.disabled = false;
+      btn.textContent = '确认收藏';
+      btn.removeAttribute('aria-busy');
+    }
+  };
+
+  // 新标签输入：回车添加
+  document.getElementById('dlgNewTag').addEventListener('keydown', function(e) {
+    if (e.key !== 'Enter') return;
+    e.preventDefault();
+    const v = this.value.trim();
+    if (!v) return;
+    if (!pendingMeta.tags) pendingMeta.tags = [];
+    if (!pendingMeta.tags.includes(v)) pendingMeta.tags.push(v);
+    if (!knownTags.includes(v)) knownTags.push(v);
+    this.value = '';
+    renderTagChips();
+  });
+
+  // 已收藏时直接取消（走 Worker toggle）
+  async function removeSave(meta) {
+    if (!saveApi) { toast('收藏服务未配置'); return; }
+    const authHeaders = saveHeaders();
+    if (!authHeaders) return;
+    try {
+      const resp = await fetch(saveApi, {
+        method: 'POST',
+        headers: authHeaders,
+        body: JSON.stringify({ repo: meta.repo, _remove: true }),
+      });
+      const result = await resp.json();
+      if (resp.status === 401) sessionStorage.removeItem('trending-save-key');
+      if (!resp.ok || result.error) { toast(result.error || '取消失败'); return; }
+      toast('已取消收藏');
+      // 乐观更新：立刻本地移除，按钮立即还原
+      savedSet.delete(meta.repo);
+      refreshSavedStates();
+    } catch(err) {
+      const msg = (err && err.message) ? err.message : '请检查网络';
+      const isNet = /fetch|network/i.test(msg);
+      toast((isNet ? '网络错误' : '程序错误') + '，取消失败：' + msg);
+    }
+  }
+
+  // 绑定收藏按钮：点击弹出对话框
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.save-btn');
+    if (!btn) return;
+    let meta; try { meta = JSON.parse(btn.dataset.meta); } catch(_) { return; }
+    if (savedSet.has(meta.repo)) {
+      if (confirm('已收藏「' + meta.repo + '」，确定取消收藏？')) removeSave(meta);
+      return;
+    }
+    openSaveDlg(meta);
+  });
+
+  // 点击遮罩关闭
+  document.getElementById('dlgMask').addEventListener('click', function(e) {
+    if (e.target === this) closeDlg();
+  });
+
+  window.addEventListener('trending-unlocked', async function() {
+    await loadSavedData();
+    refreshSavedStates();
+  });
+})();
+</script>
+</div><script>
+(() => {
+const api = "https://github-trending-save.larryxu-4e5.workers.dev";
+const storageKey = 'trending-save-key';
+const gate = document.getElementById('page-access');
+const content = document.getElementById('page-content');
+const form = document.getElementById('access-form');
+const password = document.getElementById('access-password');
+const button = document.getElementById('access-submit');
+const error = document.getElementById('access-error');
+async function unlock(key) {
+  button.disabled = true;
+  button.textContent = '验证中…';
+  error.textContent = '';
+  try {
+    if (!api) throw new Error('访问验证尚未配置，请联系维护者。');
+    const response = await fetch(api.replace(/\/$/, '') + '/auth', {
+      headers: {Authorization: 'Bearer ' + key}, cache: 'no-store', signal: AbortSignal.timeout(15000)
+    });
+    if (response.status === 401) {
+      sessionStorage.removeItem(storageKey);
+      throw new Error('密码不正确，请重新输入。');
+    }
+    const result = await response.json();
+    if (!response.ok || result.ok !== true) throw new Error('验证服务暂时不可用，请稍后重试。');
+    sessionStorage.setItem(storageKey, key);
+    password.value = '';
+    content.hidden = false;
+    content.inert = false;
+    gate.hidden = true;
+    window.dispatchEvent(new Event('trending-unlocked'));
+  } catch (failure) {
+    error.textContent = failure.message === 'Failed to fetch' || failure.name === 'TimeoutError'
+      ? '网络连接失败，请检查网络后重试。' : failure.message;
+    password.focus();
+  } finally {
+    button.disabled = false;
+    button.textContent = '进入页面';
+  }
+}
+form.addEventListener('submit', event => {event.preventDefault(); unlock(password.value.trim());});
+const saved = sessionStorage.getItem(storageKey);
+if (saved) unlock(saved);
+})();
+</script></body>
+</html>
