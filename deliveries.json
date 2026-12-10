@@ -31461,7 +31461,7 @@
   ]
  },
  "daily:2026-12-10": {
-  "status": "sending",
+  "status": "prepared",
   "report": {
    "date": "2026-12-10",
    "new_count": 9,
@@ -31661,7 +31661,11 @@
       ]
      }
     },
-    "status": "sending"
+    "status": "sent",
+    "receipt": {
+     "code": 0,
+     "confirmed_at": "2026-12-10T08:01:40.480748+08:00"
+    }
    },
    {
     "message": {
