@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-11",
+ "new_count": 11,
+ "skipped": 299,
+ "categories": [
+  {
+   "name": "Agent 技能与插件",
+   "emoji": "🧩",
+   "items": [
+    {
+     "repo": "lemomo-ai/lemo-opuscar",
+     "url": "https://github.com/lemomo-ai/lemo-opuscar",
+     "owner": "lemomo-ai",
+     "stars": 27815,
+     "updated": "2026-11-26",
+     "lists": [
+      "monthly"
+     ],
+     "desc": "这是一个给 Claude Code 用的「电影风格工具箱」，内置 99 种现成风格，每种风格都包含一段风格提示词和一部完全由代码生成的演示短片，不依赖任何视频模型。你只需挑选或自定义风格，Claude 就能按提示词用 Canvas 等代码画出动画短片，适合做 AI 短视频、创意编程和快速出片。比如想做一个复古胶片风的开场动画，选好对应风格，Claude 就会生成可运行的代码动画，省去手动调参和剪辑的麻烦。",
+     "site": "https://lemomo-ai.github.io/lemo-opuscar/"
+    },
+    {
+     "repo": "arjun988/blender-skills",
+     "url": "https://github.com/arjun988/blender-skills",
+     "owner": "arjun988",
+     "stars": 6604,
+     "updated": "2026-12-10",
+     "lists": [
+      "monthly"
+     ],
+     "desc": "这是一个给 Cursor、Claude Code 等 AI 编程助手用的 Blender 技能包，内置 94 个专业建模技能，通过 MCP 把 AI 和 Blender 连起来。你只需用自然语言描述需求，AI 就能完成从粗模搭建、材质调整到导出游戏引擎的整套流程，省去手动查教程和反复调参数的麻烦。比如做游戏时让它生成一个低模角色并直接导出到 Unity，适合独立开发者快速出原型。",
+     "site": "https://blender-skills.vercel.app"
+    },
+    {
+     "repo": "forcedotcom/sf-skills",
+     "url": "https://github.com/forcedotcom/sf-skills",
+     "owner": "forcedotcom",
+     "stars": 1300,
+     "updated": "2026-12-09",
+     "lists": [
+      "daily"
+     ],
+     "desc": "这是 Salesforce 官方整理的一套 Agent 技能包，用 Python 编写，专门帮 AI 助手学会构建 Salesforce 应用。它把开发中常用的操作封装成技能，让 Agent 能按规范完成建对象、写代码等任务，避免乱猜出错。项目针对 Agentforce Vibes 做了优化，同时兼容各类 AI 工具，适合用 AI 辅助 Salesforce 开发的团队直接接入使用。",
+     "site": "无"
+    }
+   ]
+  },
+  {
+   "name": "Agent 基础设施与框架",
+   "emoji": "🤖",
+   "items": [
+    {
+     "repo": "NousResearch/hermes-agent",
+     "url": "https://github.com/NousResearch/hermes-agent",
+     "owner": "NousResearch",
+     "stars": 270072,
+     "updated": "2026-12-10",
+     "lists": [
+      "daily"
+     ],
+     "desc": "Hermes Agent 是 Nous Research 推出的可成长型 AI 智能体框架，用 Python 编写，能接入 Claude、ChatGPT 等主流大模型。它的特点是会随着使用不断积累经验和能力，而不是每次从零开始，适合想搭建长期陪伴型或持续进化型 AI 助手的开发者。比如你可以让它先学会处理某类任务，之后遇到类似问题它就能直接复用已有经验，越用越顺手。",
+     "site": "https://hermesagent.com"
+    },
+    {
+     "repo": "koala73/worldmonitor",
+     "url": "https://github.com/koala73/worldmonitor",
+     "owner": "koala73",
+     "stars": 92146,
+     "updated": "2026-12-10",
+     "lists": [
+      "daily"
+     ],
+     "desc": "WorldMonitor 是一个开源的全球实时情报仪表盘，同时提供 REST API 和 MCP 服务器，把地缘政治、冲突、航运咽喉要道、市场和国别风险等公开信息汇总到一处。它解决的是情报分散、难以快速掌握全局的问题，既可供人查看仪表盘，也能让 AI Agent 通过 MCP 直接调用这些数据。例如，你可以让 AI 助手查询某条海峡当前的航运风险，或某国近期的冲突动态。",
+     "site": "https://www.worldmonitor.app"
+    },
+    {
+     "repo": "MiniMax-AI/minimax-code",
+     "url": "https://github.com/MiniMax-AI/minimax-code",
+     "owner": "MiniMax-AI",
+     "stars": 2900,
+     "updated": "2026-12-10",
+     "lists": [
+      "daily"
+     ],
+     "desc": "MiniMax Code 是 MiniMax 推出的编程智能体框架，用 TypeScript 编写，核心目标是在成本和注意力受限的情况下仍能交付高质量智能。它提供一套 harness（运行骨架），帮助开发者搭建、调度和约束编码 Agent，让模型在有限 token 预算和上下文窗口内更高效地完成写代码、改 bug、跑测试等任务。例如在长任务中自动裁剪上下文、控制调用开销，避免 Agent 越跑越贵、越跑越乱。",
+     "site": "https://code.minimax.cn/about"
+    }
+   ]
+  },
+  {
+   "name": "开发工具与框架",
+   "emoji": "🛠",
+   "items": [
+    {
+     "repo": "zed-industries/gpui",
+     "url": "https://github.com/zed-industries/gpui",
+     "owner": "zed-industries",
+     "stars": 4337,
+     "updated": "2026-12-10",
+     "lists": [
+      "daily"
+     ],
+     "desc": "GPUI 是 Zed 编辑器团队开源的 Rust 桌面 UI 框架，利用 GPU 加速渲染，让界面流畅不卡顿。它把即时模式和保留模式结合，开发者既能像写网页一样快速搭建界面，又能保留组件状态，适合做高性能跨平台桌面应用。比如你可以用它开发类似 Zed 的代码编辑器或复杂工具软件，在 Windows、macOS、Linux 上获得丝滑的滚动和动画体验。",
+     "site": "https://gpui.rs/"
+    },
+    {
+     "repo": "laravel/rust",
+     "url": "https://github.com/laravel/rust",
+     "owner": "laravel",
+     "stars": 3097,
+     "updated": "2026-12-10",
+     "lists": [
+      "weekly"
+     ],
+     "desc": "Laravel Rust 是一个面向大型应用的全栈 Web 框架，用 TypeScript 编写，名字借用了 Laravel 的易用理念和 Rust 的高性能意象。它把前端页面、后端接口和常用基础设施整合在一起，帮开发者省去从零搭建项目结构的麻烦，专注于业务逻辑。比如要做一个带用户登录、数据库读写和后台管理的 SaaS 产品，可以直接用它起步，而不是自己拼装各种库。",
+     "site": "无"
+    },
+    {
+     "repo": "laravel/rust-framework",
+     "url": "https://github.com/laravel/rust-framework",
+     "owner": "laravel",
+     "stars": 1202,
+     "updated": "2026-12-10",
+     "lists": [
+      "weekly"
+     ],
+     "desc": "这是 Laravel 官方用 Rust 重写的 Web 应用框架，目标是让开发者用 Rust 构建高性能、高并发的 Web 服务。它把 Laravel 熟悉的开发体验（如路由、中间件、ORM 等）带到 Rust 生态，解决 Rust 写 Web 后端门槛高、样板代码多的问题。例如想做一个高吞吐的 API 服务，可以直接用它的路由和请求处理能力，而不必从零搭建底层设施。",
+     "site": "无"
+    }
+   ]
+  },
+  {
+   "name": "安全",
+   "emoji": "🔐",
+   "items": [
+    {
+     "repo": "BaaRai/ARTEX",
+     "url": "https://github.com/BaaRai/ARTEX",
+     "owner": "BaaRai",
+     "stars": 36301,
+     "updated": "2026-12-10",
+     "lists": [
+      "monthly"
+     ],
+     "desc": "ARTEX 是一个开源的 AI 自主渗透测试系统，用 Go 编写，可自行部署，不绑定特定大模型。它让 AI 代理自动完成侦察、漏洞探测等渗透测试流程，并给出有证据支撑的发现，避免模型凭空编造漏洞。适合安全团队和漏洞赏金猎人做授权测试，例如对自家 Web 服务一键发起自动化扫描，由 AI 规划攻击路径并记录可复现的验证结果。",
+     "site": "无"
+    }
+   ]
+  },
+  {
+   "name": "其他",
+   "emoji": "📦",
+   "items": [
+    {
+     "repo": "we-promise/sure",
+     "url": "https://github.com/we-promise/sure",
+     "owner": "we-promise",
+     "stars": 18970,
+     "updated": "2026-12-03",
+     "lists": [
+      "daily",
+      "weekly"
+     ],
+     "desc": "Sure 是一款面向所有人的个人财务管理应用，用 Ruby 开发。它帮你集中记录收支、追踪账户余额和消费习惯，解决手动记账繁琐、财务数据分散的问题。比如你可以把日常开销录入后，直观看到每月钱花在哪里，从而更好地做预算和储蓄规划。",
+     "site": "https://sure.am"
+    }
+   ]
+  }
+ ],
+ "kind": "daily"
+}
