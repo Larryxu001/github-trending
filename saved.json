@@ -1639,6 +1639,20 @@
    "tags": [],
    "saved_at": "2026-12-01",
    "source": "pages"
+  },
+  {
+   "repo": "ffroliva/gflow-cli",
+   "url": "https://github.com/ffroliva/gflow-cli",
+   "owner": "ffroliva",
+   "stars": 2023,
+   "category": "Agent 技能与插件",
+   "emoji": "🧩",
+   "desc": "gflow-cli 是一个开源的 MCP 服务器兼命令行工具，把 Google Flow 的视频和图片生成能力接进 Claude Code、Cursor、Codex 等 AI 编程助手或终端。它解决的是让 AI 代理能直接调用 Veo 3.1、Omni 生成视频，用 Nano Banana、Imagen 生成图片，并按用户自己的 Google 账号额度计费。比如在 Claude Code 里说一句就能生成一段竖屏视频，无需手动打开网页操作。",
+   "site": "https://ffroliva.github.io/gflow-cli/",
+   "note": "",
+   "tags": [],
+   "saved_at": "2026-12-11",
+   "source": "pages"
   }
  ]
 }
