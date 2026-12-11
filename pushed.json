@@ -224,7 +224,7 @@
  "garrytan/gbrain": "2026-11-10",
  "ZhuLinsen/daily_stock_analysis": "2026-12-10",
  "tokio-rs/topcoat": "2026-11-11",
- "we-promise/sure": "2026-11-11",
+ "we-promise/sure": "2026-12-11",
  "herdrdev/herdr": "2026-11-12",
  "shadcn/improve": "2026-11-12",
  "openai/codex-security": "2026-11-12",
@@ -318,5 +318,15 @@
  "langbot-app/LangBot": "2026-12-10",
  "Asymptote-Labs/agent-beacon": "2026-12-10",
  "PurpleDoubleD/locally-uncensored": "2026-12-10",
- "XiaomingX/ai-money-maker-handbook": "2026-12-10"
+ "XiaomingX/ai-money-maker-handbook": "2026-12-10",
+ "lemomo-ai/lemo-opuscar": "2026-12-11",
+ "arjun988/blender-skills": "2026-12-11",
+ "forcedotcom/sf-skills": "2026-12-11",
+ "NousResearch/hermes-agent": "2026-12-11",
+ "koala73/worldmonitor": "2026-12-11",
+ "MiniMax-AI/minimax-code": "2026-12-11",
+ "zed-industries/gpui": "2026-12-11",
+ "laravel/rust": "2026-12-11",
+ "laravel/rust-framework": "2026-12-11",
+ "BaaRai/ARTEX": "2026-12-11"
 }
