@@ -21,7 +21,7 @@
  "mvschwarz/openrig": "2026-11-02",
  "superdesigndev/treg": "2026-10-03",
  "affaan-m/ECC": "2026-12-02",
- "DietrichGebert/ponytail": "2026-11-02",
+ "DietrichGebert/ponytail": "2026-12-12",
  "JuliusBrussee/caveman": "2026-12-02",
  "colbymchenry/codegraph": "2026-10-03",
  "mksglu/context-mode": "2026-12-02",
@@ -227,9 +227,9 @@
  "we-promise/sure": "2026-12-11",
  "herdrdev/herdr": "2026-11-12",
  "shadcn/improve": "2026-11-12",
- "openai/codex-security": "2026-11-12",
+ "openai/codex-security": "2026-12-12",
  "TheAlgorithms/Java": "2026-11-12",
- "GoogleChrome/modern-web-guidance-src": "2026-11-12",
+ "GoogleChrome/modern-web-guidance-src": "2026-12-12",
  "QwenLM/qwen-code": "2026-11-13",
  "ggml-org/llama.cpp": "2026-11-13",
  "ashhart/TensorFold": "2026-11-13",
@@ -328,5 +328,10 @@
  "zed-industries/gpui": "2026-12-11",
  "laravel/rust": "2026-12-11",
  "laravel/rust-framework": "2026-12-11",
- "BaaRai/ARTEX": "2026-12-11"
+ "BaaRai/ARTEX": "2026-12-11",
+ "KKKKhazix/khazix-skills": "2026-12-12",
+ "MervinPraison/PraisonAI": "2026-12-12",
+ "weave-os/router": "2026-12-12",
+ "dmtrKovalenko/fframes": "2026-12-12",
+ "PathOfBuildingCommunity/PathOfBuilding-PoE2": "2026-12-12"
 }
