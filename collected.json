@@ -209,7 +209,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-10-07T10:00:13.945480+08:00",
-   "last_seen": "2026-12-12T17:00:40.690721+08:00"
+   "last_seen": "2026-12-12T20:00:44.975269+08:00"
   },
   "affaan-m/ECC": {
    "repo": "affaan-m/ECC",
@@ -724,7 +724,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-10-07T10:00:27.897372+08:00",
-   "last_seen": "2026-12-12T17:00:40.690607+08:00"
+   "last_seen": "2026-12-12T20:00:41.611557+08:00"
   },
   "Panniantong/Agent-Reach": {
    "repo": "Panniantong/Agent-Reach",
@@ -917,7 +917,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-10-07T10:00:33.111988+08:00",
-   "last_seen": "2026-12-12T17:00:40.690681+08:00"
+   "last_seen": "2026-12-12T20:00:43.274596+08:00"
   },
   "trycua/cua": {
    "repo": "trycua/cua",
@@ -1179,7 +1179,7 @@
    "updated": "2026-12-09",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-10-08T03:12:33.922537+08:00",
-   "last_seen": "2026-12-12T17:00:40.690634+08:00"
+   "last_seen": "2026-12-12T20:00:41.611608+08:00"
   },
   "Friedrich-M/UniMate": {
    "repo": "Friedrich-M/UniMate",
@@ -1333,7 +1333,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-10-09T19:07:07.458382+08:00",
-   "last_seen": "2026-12-12T17:00:40.690683+08:00"
+   "last_seen": "2026-12-12T20:00:43.274614+08:00"
   },
   "Robbyant/lingbot-map": {
    "repo": "Robbyant/lingbot-map",
@@ -1928,7 +1928,7 @@
    "updated": "2026-11-20",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-10-14T20:38:20.599871+08:00",
-   "last_seen": "2026-12-12T17:00:40.690668+08:00"
+   "last_seen": "2026-12-12T20:00:41.611621+08:00"
   },
   "ifixai-ai/iFixAi": {
    "repo": "ifixai-ai/iFixAi",
@@ -2149,7 +2149,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-10-15T20:00:43.272751+08:00",
-   "last_seen": "2026-12-12T17:00:40.690714+08:00"
+   "last_seen": "2026-12-12T20:00:44.975239+08:00"
   },
   "ruvnet/ruflo": {
    "repo": "ruvnet/ruflo",
@@ -2428,7 +2428,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-10-17T20:00:41.381272+08:00",
-   "last_seen": "2026-12-12T17:00:40.690693+08:00"
+   "last_seen": "2026-12-12T20:00:43.274561+08:00"
   },
   "anomalyco/opencode": {
    "repo": "anomalyco/opencode",
@@ -3684,10 +3684,10 @@
    "lists": [
     "daily"
    ],
-   "stars": 11389,
+   "stars": 15316,
    "owner": "CopilotKit",
-   "homepage": "open.bot",
-   "description": "Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.",
+   "homepage": "https://open.bot",
+   "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
    "language": "TypeScript",
    "topics": [
     "ag-ui",
@@ -3698,10 +3698,10 @@
     "generative-ui",
     "mcp"
    ],
-   "updated": "2026-11-12",
-   "metadata_date": "2026-11-13",
+   "updated": "2026-12-12",
+   "metadata_date": "2026-12-12",
    "first_seen": "2026-10-29T20:00:46.716762+08:00",
-   "last_seen": "2026-11-13T17:00:43.175551+08:00"
+   "last_seen": "2026-12-12T20:00:41.938139+08:00"
   },
   "Donchitos/Claude-Code-Game-Studios": {
    "repo": "Donchitos/Claude-Code-Game-Studios",
@@ -3751,7 +3751,7 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-10-30T20:00:43.316395+08:00",
-   "last_seen": "2026-12-12T17:00:40.690695+08:00"
+   "last_seen": "2026-12-12T20:00:43.274600+08:00"
   },
   "lightpanda-io/browser": {
    "repo": "lightpanda-io/browser",
@@ -4270,7 +4270,7 @@
    "updated": "2026-11-28",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-11-02T20:00:54.939094+08:00",
-   "last_seen": "2026-12-12T17:00:40.690662+08:00"
+   "last_seen": "2026-12-12T20:00:41.611613+08:00"
   },
   "floci-io/floci": {
    "repo": "floci-io/floci",
@@ -5541,7 +5541,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-11-13T20:00:45.770901+08:00",
-   "last_seen": "2026-12-12T17:00:40.690650+08:00"
+   "last_seen": "2026-12-12T20:00:41.611606+08:00"
   },
   "louislam/uptime-kuma": {
    "repo": "louislam/uptime-kuma",
@@ -5604,7 +5604,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-11-13T20:00:48.678708+08:00",
-   "last_seen": "2026-12-12T17:00:40.690689+08:00"
+   "last_seen": "2026-12-12T20:00:44.151152+08:00"
   },
   "tailscale/tailcat": {
    "repo": "tailscale/tailcat",
@@ -5895,7 +5895,7 @@
    "updated": "2026-12-10",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-11-15T23:00:45.013188+08:00",
-   "last_seen": "2026-12-12T17:00:40.690644+08:00"
+   "last_seen": "2026-12-12T20:00:41.611596+08:00"
   },
   "ggml-org/ggml": {
    "repo": "ggml-org/ggml",
@@ -5948,7 +5948,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-11-15T23:00:46.542393+08:00",
-   "last_seen": "2026-12-12T17:00:40.690638+08:00"
+   "last_seen": "2026-12-12T20:00:41.611588+08:00"
   },
   "NVIDIA/SkillEvaluator": {
    "repo": "NVIDIA/SkillEvaluator",
@@ -6077,7 +6077,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-11-16T23:00:45.388370+08:00",
-   "last_seen": "2026-12-12T17:00:40.690656+08:00"
+   "last_seen": "2026-12-12T20:00:41.611598+08:00"
   },
   "google-research/paper-orchestra": {
    "repo": "google-research/paper-orchestra",
@@ -6155,7 +6155,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-11-16T23:00:49.023924+08:00",
-   "last_seen": "2026-12-12T17:00:40.690679+08:00"
+   "last_seen": "2026-12-12T20:00:43.274590+08:00"
   },
   "jingyaogong/minimind": {
    "repo": "jingyaogong/minimind",
@@ -6175,7 +6175,7 @@
    "updated": "2026-11-26",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-11-17T20:00:45.464089+08:00",
-   "last_seen": "2026-12-12T17:00:40.690711+08:00"
+   "last_seen": "2026-12-12T20:00:44.975191+08:00"
   },
   "astral-sh/uv": {
    "repo": "astral-sh/uv",
@@ -6766,7 +6766,7 @@
    "updated": "2026-11-26",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-11-27T00:37:42.911233+08:00",
-   "last_seen": "2026-12-12T17:00:40.690705+08:00"
+   "last_seen": "2026-12-12T20:00:44.975235+08:00"
   },
   "Jakeschincariol/replica-skill": {
    "repo": "Jakeschincariol/replica-skill",
@@ -6862,7 +6862,7 @@
    "updated": "2026-12-10",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-12-04T20:00:44.640516+08:00",
-   "last_seen": "2026-12-12T17:00:40.690698+08:00"
+   "last_seen": "2026-12-12T20:00:44.975231+08:00"
   },
   "thesysdev/openui": {
    "repo": "thesysdev/openui",
@@ -6890,7 +6890,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-12-04T20:00:46.164137+08:00",
-   "last_seen": "2026-12-12T17:00:40.690642+08:00"
+   "last_seen": "2026-12-12T20:00:41.611603+08:00"
   },
   "andrewyng/openworker": {
    "repo": "andrewyng/openworker",
@@ -6907,7 +6907,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-12-04T20:00:46.952529+08:00",
-   "last_seen": "2026-12-12T17:00:40.690654+08:00"
+   "last_seen": "2026-12-12T20:00:41.611618+08:00"
   },
   "Universidade-Livre/ciencia-da-computacao": {
    "repo": "Universidade-Livre/ciencia-da-computacao",
@@ -6983,7 +6983,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-12-04T20:00:49.259122+08:00",
-   "last_seen": "2026-12-12T17:00:40.690660+08:00"
+   "last_seen": "2026-12-12T20:00:44.151122+08:00"
   },
   "Infisical/infisical": {
    "repo": "Infisical/infisical",
@@ -7021,7 +7021,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-12-04T20:00:50.076874+08:00",
-   "last_seen": "2026-12-12T17:00:40.690677+08:00"
+   "last_seen": "2026-12-12T20:00:42.438298+08:00"
   },
   "yc-software/qm": {
    "repo": "yc-software/qm",
@@ -7061,7 +7061,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-12-04T20:00:55.615820+08:00",
-   "last_seen": "2026-12-12T17:00:40.690718+08:00"
+   "last_seen": "2026-12-12T20:00:44.975273+08:00"
   },
   "BitterSecurity/Decepticon": {
    "repo": "BitterSecurity/Decepticon",
@@ -7091,7 +7091,7 @@
    "updated": "2026-12-09",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-12-05T11:00:39.859317+08:00",
-   "last_seen": "2026-12-12T17:00:40.690665+08:00"
+   "last_seen": "2026-12-12T20:00:41.611593+08:00"
   },
   "jundot/omlx": {
    "repo": "jundot/omlx",
@@ -7115,7 +7115,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-12-05T20:00:42.196733+08:00",
-   "last_seen": "2026-12-12T17:00:40.690672+08:00"
+   "last_seen": "2026-12-12T20:00:43.274609+08:00"
   },
   "unslothai/unsloth": {
    "repo": "unslothai/unsloth",
@@ -7153,7 +7153,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-12-05T20:00:43.089738+08:00",
-   "last_seen": "2026-12-12T17:00:40.690709+08:00"
+   "last_seen": "2026-12-12T20:00:44.975221+08:00"
   },
   "Niko1221/Strata": {
    "repo": "Niko1221/Strata",
@@ -7170,7 +7170,7 @@
    "updated": "2026-12-10",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-12-05T20:00:43.937134+08:00",
-   "last_seen": "2026-12-12T17:00:40.690649+08:00"
+   "last_seen": "2026-12-12T20:00:41.611611+08:00"
   },
   "figma/mcp-server-guide": {
    "repo": "figma/mcp-server-guide",
@@ -7221,7 +7221,7 @@
    "updated": "2026-12-10",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-12-05T20:00:48.349785+08:00",
-   "last_seen": "2026-12-12T17:00:40.690687+08:00"
+   "last_seen": "2026-12-12T20:00:44.975244+08:00"
   },
   "RinDig/icm-architect": {
    "repo": "RinDig/icm-architect",
@@ -7285,7 +7285,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-12-07T08:00:48.063309+08:00",
-   "last_seen": "2026-12-12T17:00:40.690636+08:00"
+   "last_seen": "2026-12-12T20:00:41.611586+08:00"
   },
   "magnitudedev/magnitude": {
    "repo": "magnitudedev/magnitude",
@@ -7302,7 +7302,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-12-07T20:00:42.797402+08:00",
-   "last_seen": "2026-12-12T17:00:40.690627+08:00"
+   "last_seen": "2026-12-12T20:00:41.611580+08:00"
   },
   "lukasz-madon/awesome-remote-job": {
    "repo": "lukasz-madon/awesome-remote-job",
@@ -7676,9 +7676,10 @@
   "PurpleDoubleD/locally-uncensored": {
    "repo": "PurpleDoubleD/locally-uncensored",
    "lists": [
-    "daily"
+    "daily",
+    "weekly"
    ],
-   "stars": 7078,
+   "stars": 8054,
    "owner": "PurpleDoubleD",
    "homepage": "https://locallyuncensored.com",
    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
@@ -7705,10 +7706,10 @@
     "video-generation",
     "windows"
    ],
-   "updated": "2026-12-09",
-   "metadata_date": "2026-12-11",
+   "updated": "2026-12-12",
+   "metadata_date": "2026-12-12",
    "first_seen": "2026-12-09T20:00:46.465927+08:00",
-   "last_seen": "2026-12-11T17:00:49.388295+08:00"
+   "last_seen": "2026-12-12T20:00:44.475098+08:00"
   },
   "langbot-app/LangBot": {
    "repo": "langbot-app/LangBot",
@@ -7746,7 +7747,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-12-09T20:00:47.537777+08:00",
-   "last_seen": "2026-12-12T17:00:40.690640+08:00"
+   "last_seen": "2026-12-12T20:00:41.611591+08:00"
   },
   "ethanplusai/sellbird": {
    "repo": "ethanplusai/sellbird",
@@ -7842,6 +7843,7 @@
   "BaaRai/ARTEX": {
    "repo": "BaaRai/ARTEX",
    "lists": [
+    "daily",
     "monthly"
    ],
    "stars": 37822,
@@ -7874,7 +7876,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-12-10T20:00:46.430277+08:00",
-   "last_seen": "2026-12-12T17:00:40.690631+08:00"
+   "last_seen": "2026-12-12T20:00:41.611575+08:00"
   },
   "forcedotcom/sf-skills": {
    "repo": "forcedotcom/sf-skills",
@@ -7897,7 +7899,7 @@
    "lists": [
     "daily"
    ],
-   "stars": 270072,
+   "stars": 270834,
    "owner": "NousResearch",
    "homepage": "https://hermesagent.com",
    "description": "The agent that grows with you",
@@ -7917,10 +7919,10 @@
     "nous-research",
     "openai"
    ],
-   "updated": "2026-12-10",
-   "metadata_date": "2026-12-11",
+   "updated": "2026-12-12",
+   "metadata_date": "2026-12-12",
    "first_seen": "2026-12-10T20:00:51.610875+08:00",
-   "last_seen": "2026-12-11T17:00:49.388256+08:00"
+   "last_seen": "2026-12-12T20:00:42.774423+08:00"
   },
   "zed-industries/gpui": {
    "repo": "zed-industries/gpui",
@@ -7947,12 +7949,13 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-12-10T20:00:55.941560+08:00",
-   "last_seen": "2026-12-12T17:00:40.690702+08:00"
+   "last_seen": "2026-12-12T20:00:41.611583+08:00"
   },
   "koala73/worldmonitor": {
    "repo": "koala73/worldmonitor",
    "lists": [
-    "daily"
+    "daily",
+    "weekly"
    ],
    "stars": 92811,
    "owner": "koala73",
@@ -7977,7 +7980,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-12-10T20:01:04.316757+08:00",
-   "last_seen": "2026-12-12T17:00:40.690646+08:00"
+   "last_seen": "2026-12-12T20:00:41.611616+08:00"
   },
   "MiniMax-AI/minimax-code": {
    "repo": "MiniMax-AI/minimax-code",
@@ -8066,7 +8069,7 @@
    "updated": "2026-11-26",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-12-10T23:00:43.442502+08:00",
-   "last_seen": "2026-12-12T17:00:40.690674+08:00"
+   "last_seen": "2026-12-12T20:00:42.438327+08:00"
   },
   "arjun988/blender-skills": {
    "repo": "arjun988/blender-skills",
@@ -8094,7 +8097,7 @@
    "updated": "2026-12-10",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-12-11T02:01:24.789757+08:00",
-   "last_seen": "2026-12-12T17:00:40.690700+08:00"
+   "last_seen": "2026-12-12T20:00:44.975226+08:00"
   },
   "KKKKhazix/khazix-skills": {
    "repo": "KKKKhazix/khazix-skills",
@@ -8180,7 +8183,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-12-11T20:00:46.171904+08:00",
-   "last_seen": "2026-12-12T17:00:40.690685+08:00"
+   "last_seen": "2026-12-12T20:00:43.274605+08:00"
   },
   "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
    "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
@@ -8196,7 +8199,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-12",
    "first_seen": "2026-12-11T20:00:47.064307+08:00",
-   "last_seen": "2026-12-12T17:00:40.690691+08:00"
+   "last_seen": "2026-12-12T20:00:41.611601+08:00"
   },
   "dmtrKovalenko/fframes": {
    "repo": "dmtrKovalenko/fframes",
@@ -8218,12 +8221,28 @@
    "metadata_date": "2026-12-12",
    "first_seen": "2026-12-11T20:00:50.700991+08:00",
    "last_seen": "2026-12-12T17:00:40.690716+08:00"
+  },
+  "twobirdsfly/Hentai-Park": {
+   "repo": "twobirdsfly/Hentai-Park",
+   "lists": [
+    "daily"
+   ],
+   "stars": 9005,
+   "owner": "twobirdsfly",
+   "homepage": "",
+   "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+   "language": "TypeScript",
+   "topics": [],
+   "updated": "2026-12-12",
+   "metadata_date": "2026-12-12",
+   "first_seen": "2026-12-12T20:00:43.650977+08:00",
+   "last_seen": "2026-12-12T20:00:43.650989+08:00"
   }
  },
- "last_collected": "2026-12-12T17:00:40.690724+08:00",
+ "last_collected": "2026-12-12T20:00:44.975279+08:00",
  "list_counts": {
-  "daily": 15,
-  "weekly": 18,
+  "daily": 12,
+  "weekly": 17,
   "monthly": 18
  }
 }
