@@ -100,10 +100,11 @@
   "heygen-com/hyperframes": {
    "repo": "heygen-com/hyperframes",
    "lists": [
+    "daily",
     "monthly",
     "weekly"
    ],
-   "stars": 95243,
+   "stars": 102626,
    "owner": "heygen-com",
    "homepage": "https://hyperframes.studio",
    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
@@ -130,10 +131,10 @@
     "video-editor",
     "video-generation"
    ],
-   "updated": "2026-12-03",
-   "metadata_date": "2026-12-04",
+   "updated": "2026-12-14",
+   "metadata_date": "2026-12-14",
    "first_seen": "2026-10-07T10:00:11.640333+08:00",
-   "last_seen": "2026-12-04T17:00:45.258955+08:00"
+   "last_seen": "2026-12-14T20:00:45.379300+08:00"
   },
   "bilawalsidhu/gods-eye-view": {
    "repo": "bilawalsidhu/gods-eye-view",
@@ -209,7 +210,7 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-10-07T10:00:13.945480+08:00",
-   "last_seen": "2026-12-14T17:00:43.638684+08:00"
+   "last_seen": "2026-12-14T20:00:49.185869+08:00"
   },
   "affaan-m/ECC": {
    "repo": "affaan-m/ECC",
@@ -724,7 +725,7 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-10-07T10:00:27.897372+08:00",
-   "last_seen": "2026-12-14T17:00:43.638587+08:00"
+   "last_seen": "2026-12-14T20:00:45.879456+08:00"
   },
   "Panniantong/Agent-Reach": {
    "repo": "Panniantong/Agent-Reach",
@@ -873,7 +874,7 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-10-07T10:00:31.628992+08:00",
-   "last_seen": "2026-12-14T17:00:43.638723+08:00"
+   "last_seen": "2026-12-14T20:00:53.635853+08:00"
   },
   "agent-substrate/substrate": {
    "repo": "agent-substrate/substrate",
@@ -1333,7 +1334,7 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-10-09T19:07:07.458382+08:00",
-   "last_seen": "2026-12-14T17:00:43.638666+08:00"
+   "last_seen": "2026-12-14T20:00:49.185843+08:00"
   },
   "Robbyant/lingbot-map": {
    "repo": "Robbyant/lingbot-map",
@@ -1698,16 +1699,16 @@
    "lists": [
     "daily"
    ],
-   "stars": 77074,
+   "stars": 79614,
    "owner": "Alishahryar1",
    "homepage": "",
    "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
    "language": "Python",
    "topics": [],
-   "updated": "2026-12-03",
-   "metadata_date": "2026-12-06",
+   "updated": "2026-12-14",
+   "metadata_date": "2026-12-14",
    "first_seen": "2026-10-12T21:01:44.096961+08:00",
-   "last_seen": "2026-12-06T17:00:43.102484+08:00"
+   "last_seen": "2026-12-14T20:00:48.685689+08:00"
   },
   "rohitg00/ai-engineering-from-scratch": {
    "repo": "rohitg00/ai-engineering-from-scratch",
@@ -1805,9 +1806,10 @@
   "xtool-org/xtool": {
    "repo": "xtool-org/xtool",
    "lists": [
-    "daily"
+    "daily",
+    "weekly"
    ],
-   "stars": 17339,
+   "stars": 18129,
    "owner": "xtool-org",
    "homepage": "https://xtool.sh",
    "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
@@ -1820,10 +1822,10 @@
     "windows",
     "xcode"
    ],
-   "updated": "2026-12-08",
-   "metadata_date": "2026-12-12",
+   "updated": "2026-12-13",
+   "metadata_date": "2026-12-14",
    "first_seen": "2026-10-13T19:24:18.892682+08:00",
-   "last_seen": "2026-12-12T17:00:40.690707+08:00"
+   "last_seen": "2026-12-14T20:00:55.253802+08:00"
   },
   "google/artemis": {
    "repo": "google/artemis",
@@ -1928,7 +1930,7 @@
    "updated": "2026-11-20",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-10-14T20:38:20.599871+08:00",
-   "last_seen": "2026-12-14T17:00:43.638652+08:00"
+   "last_seen": "2026-12-14T20:00:49.185827+08:00"
   },
   "ifixai-ai/iFixAi": {
    "repo": "ifixai-ai/iFixAi",
@@ -2149,7 +2151,7 @@
    "updated": "2026-12-12",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-10-15T20:00:43.272751+08:00",
-   "last_seen": "2026-12-14T17:00:43.638699+08:00"
+   "last_seen": "2026-12-14T20:00:50.411065+08:00"
   },
   "ruvnet/ruflo": {
    "repo": "ruvnet/ruflo",
@@ -2396,6 +2398,7 @@
    "repo": "stablyai/orca",
    "lists": [
     "daily",
+    "monthly",
     "weekly"
    ],
    "stars": 179310,
@@ -2428,7 +2431,7 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-10-17T20:00:41.381272+08:00",
-   "last_seen": "2026-12-14T17:00:43.638675+08:00"
+   "last_seen": "2026-12-14T20:00:49.185852+08:00"
   },
   "anomalyco/opencode": {
    "repo": "anomalyco/opencode",
@@ -3751,7 +3754,7 @@
    "updated": "2026-12-04",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-10-30T20:00:43.316395+08:00",
-   "last_seen": "2026-12-14T17:00:43.638678+08:00"
+   "last_seen": "2026-12-14T20:00:49.185881+08:00"
   },
   "lightpanda-io/browser": {
    "repo": "lightpanda-io/browser",
@@ -4270,7 +4273,7 @@
    "updated": "2026-11-28",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-11-02T20:00:54.939094+08:00",
-   "last_seen": "2026-12-14T17:00:43.638637+08:00"
+   "last_seen": "2026-12-14T20:00:45.879474+08:00"
   },
   "floci-io/floci": {
    "repo": "floci-io/floci",
@@ -5895,7 +5898,7 @@
    "updated": "2026-12-12",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-11-15T23:00:45.013188+08:00",
-   "last_seen": "2026-12-14T17:00:43.638632+08:00"
+   "last_seen": "2026-12-14T20:00:47.173863+08:00"
   },
   "ggml-org/ggml": {
    "repo": "ggml-org/ggml",
@@ -5948,7 +5951,7 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-11-15T23:00:46.542393+08:00",
-   "last_seen": "2026-12-14T17:00:43.638625+08:00"
+   "last_seen": "2026-12-14T20:00:45.879460+08:00"
   },
   "NVIDIA/SkillEvaluator": {
    "repo": "NVIDIA/SkillEvaluator",
@@ -6077,7 +6080,7 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-11-16T23:00:45.388370+08:00",
-   "last_seen": "2026-12-14T17:00:43.638644+08:00"
+   "last_seen": "2026-12-14T20:00:48.190746+08:00"
   },
   "google-research/paper-orchestra": {
    "repo": "google-research/paper-orchestra",
@@ -6155,7 +6158,7 @@
    "updated": "2026-12-12",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-11-16T23:00:49.023924+08:00",
-   "last_seen": "2026-12-14T17:00:43.638671+08:00"
+   "last_seen": "2026-12-14T20:00:49.185857+08:00"
   },
   "jingyaogong/minimind": {
    "repo": "jingyaogong/minimind",
@@ -6175,7 +6178,7 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-11-17T20:00:45.464089+08:00",
-   "last_seen": "2026-12-14T17:00:43.638692+08:00"
+   "last_seen": "2026-12-14T20:00:51.407698+08:00"
   },
   "astral-sh/uv": {
    "repo": "astral-sh/uv",
@@ -6766,7 +6769,7 @@
    "updated": "2026-11-26",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-11-27T00:37:42.911233+08:00",
-   "last_seen": "2026-12-14T17:00:43.638714+08:00"
+   "last_seen": "2026-12-14T20:00:52.549181+08:00"
   },
   "Jakeschincariol/replica-skill": {
    "repo": "Jakeschincariol/replica-skill",
@@ -6890,7 +6893,7 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-12-04T20:00:46.164137+08:00",
-   "last_seen": "2026-12-14T17:00:43.638657+08:00"
+   "last_seen": "2026-12-14T20:00:50.411036+08:00"
   },
   "andrewyng/openworker": {
    "repo": "andrewyng/openworker",
@@ -6907,7 +6910,7 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-12-04T20:00:46.952529+08:00",
-   "last_seen": "2026-12-14T17:00:43.638682+08:00"
+   "last_seen": "2026-12-14T20:00:52.549138+08:00"
   },
   "Universidade-Livre/ciencia-da-computacao": {
    "repo": "Universidade-Livre/ciencia-da-computacao",
@@ -7061,7 +7064,7 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-12-04T20:00:55.615820+08:00",
-   "last_seen": "2026-12-14T17:00:43.638718+08:00"
+   "last_seen": "2026-12-14T20:00:53.635882+08:00"
   },
   "BitterSecurity/Decepticon": {
    "repo": "BitterSecurity/Decepticon",
@@ -7091,7 +7094,7 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-12-05T11:00:39.859317+08:00",
-   "last_seen": "2026-12-14T17:00:43.638649+08:00"
+   "last_seen": "2026-12-14T20:00:48.190718+08:00"
   },
   "jundot/omlx": {
    "repo": "jundot/omlx",
@@ -7153,7 +7156,7 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-12-05T20:00:43.089738+08:00",
-   "last_seen": "2026-12-14T17:00:43.638701+08:00"
+   "last_seen": "2026-12-14T20:00:51.407668+08:00"
   },
   "Niko1221/Strata": {
    "repo": "Niko1221/Strata",
@@ -7170,7 +7173,7 @@
    "updated": "2026-12-12",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-12-05T20:00:43.937134+08:00",
-   "last_seen": "2026-12-14T17:00:43.638664+08:00"
+   "last_seen": "2026-12-14T20:00:49.185864+08:00"
   },
   "figma/mcp-server-guide": {
    "repo": "figma/mcp-server-guide",
@@ -7238,7 +7241,7 @@
    "updated": "2026-10-24",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-12-06T20:00:43.259124+08:00",
-   "last_seen": "2026-12-14T17:00:43.638613+08:00"
+   "last_seen": "2026-12-14T20:00:47.173833+08:00"
   },
   "kunkundi/crossdesk": {
    "repo": "kunkundi/crossdesk",
@@ -7286,7 +7289,7 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-12-07T08:00:48.063309+08:00",
-   "last_seen": "2026-12-14T17:00:43.638642+08:00"
+   "last_seen": "2026-12-14T20:00:49.185798+08:00"
   },
   "magnitudedev/magnitude": {
    "repo": "magnitudedev/magnitude",
@@ -7303,7 +7306,7 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-12-07T20:00:42.797402+08:00",
-   "last_seen": "2026-12-14T17:00:43.638603+08:00"
+   "last_seen": "2026-12-14T20:00:45.879420+08:00"
   },
   "lukasz-madon/awesome-remote-job": {
    "repo": "lukasz-madon/awesome-remote-job",
@@ -7673,7 +7676,7 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-12-09T20:00:43.904793+08:00",
-   "last_seen": "2026-12-14T17:00:43.638716+08:00"
+   "last_seen": "2026-12-14T20:00:52.549191+08:00"
   },
   "PurpleDoubleD/locally-uncensored": {
    "repo": "PurpleDoubleD/locally-uncensored",
@@ -7711,7 +7714,7 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-12-09T20:00:46.465927+08:00",
-   "last_seen": "2026-12-14T17:00:43.638689+08:00"
+   "last_seen": "2026-12-14T20:00:49.185877+08:00"
   },
   "langbot-app/LangBot": {
    "repo": "langbot-app/LangBot",
@@ -7749,7 +7752,7 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-12-09T20:00:47.537777+08:00",
-   "last_seen": "2026-12-14T17:00:43.638630+08:00"
+   "last_seen": "2026-12-14T20:00:45.879470+08:00"
   },
   "ethanplusai/sellbird": {
    "repo": "ethanplusai/sellbird",
@@ -7757,7 +7760,7 @@
     "daily",
     "weekly"
    ],
-   "stars": 10533,
+   "stars": 11075,
    "owner": "ethanplusai",
    "homepage": "https://sellbird.ai",
    "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
@@ -7781,10 +7784,10 @@
     "sales-automation",
     "sellbird"
    ],
-   "updated": "2026-12-11",
-   "metadata_date": "2026-12-12",
+   "updated": "2026-12-12",
+   "metadata_date": "2026-12-14",
    "first_seen": "2026-12-09T20:00:48.417854+08:00",
-   "last_seen": "2026-12-12T17:00:40.690713+08:00"
+   "last_seen": "2026-12-14T20:00:54.044886+08:00"
   },
   "XiaomingX/ai-money-maker-handbook": {
    "repo": "XiaomingX/ai-money-maker-handbook",
@@ -7878,23 +7881,24 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-12-10T20:00:46.430277+08:00",
-   "last_seen": "2026-12-14T17:00:43.638607+08:00"
+   "last_seen": "2026-12-14T20:00:45.879450+08:00"
   },
   "forcedotcom/sf-skills": {
    "repo": "forcedotcom/sf-skills",
    "lists": [
-    "daily"
+    "daily",
+    "weekly"
    ],
-   "stars": 1475,
+   "stars": 1616,
    "owner": "forcedotcom",
    "homepage": "",
    "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
    "language": "Python",
    "topics": [],
    "updated": "2026-12-11",
-   "metadata_date": "2026-12-12",
+   "metadata_date": "2026-12-14",
    "first_seen": "2026-12-10T20:00:50.654735+08:00",
-   "last_seen": "2026-12-12T17:00:40.690664+08:00"
+   "last_seen": "2026-12-14T20:00:53.135738+08:00"
   },
   "NousResearch/hermes-agent": {
    "repo": "NousResearch/hermes-agent",
@@ -7924,7 +7928,7 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-12-10T20:00:51.610875+08:00",
-   "last_seen": "2026-12-14T17:00:43.638661+08:00"
+   "last_seen": "2026-12-14T20:00:49.185873+08:00"
   },
   "zed-industries/gpui": {
    "repo": "zed-industries/gpui",
@@ -7982,7 +7986,7 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-12-10T20:01:04.316757+08:00",
-   "last_seen": "2026-12-14T17:00:43.638640+08:00"
+   "last_seen": "2026-12-14T20:00:49.185838+08:00"
   },
   "MiniMax-AI/minimax-code": {
    "repo": "MiniMax-AI/minimax-code",
@@ -8099,7 +8103,7 @@
    "updated": "2026-12-10",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-12-11T02:01:24.789757+08:00",
-   "last_seen": "2026-12-14T17:00:43.638709+08:00"
+   "last_seen": "2026-12-14T20:00:52.549196+08:00"
   },
   "KKKKhazix/khazix-skills": {
    "repo": "KKKKhazix/khazix-skills",
@@ -8238,7 +8242,7 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-12-12T20:00:43.650977+08:00",
-   "last_seen": "2026-12-14T17:00:43.638635+08:00"
+   "last_seen": "2026-12-14T20:00:49.185833+08:00"
   },
   "KeygraphHQ/shannon": {
    "repo": "KeygraphHQ/shannon",
@@ -8275,7 +8279,7 @@
    "updated": "2026-12-02",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-12-13T20:00:41.342800+08:00",
-   "last_seen": "2026-12-14T17:00:43.638647+08:00"
+   "last_seen": "2026-12-14T20:00:49.185861+08:00"
   },
   "AlexsJones/llmfit": {
    "repo": "AlexsJones/llmfit",
@@ -8298,7 +8302,7 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-12-13T20:00:42.170143+08:00",
-   "last_seen": "2026-12-14T17:00:43.638654+08:00"
+   "last_seen": "2026-12-14T20:00:49.185848+08:00"
   },
   "antoniaci/blackbird": {
    "repo": "antoniaci/blackbird",
@@ -8354,13 +8358,127 @@
    "updated": "2026-12-13",
    "metadata_date": "2026-12-14",
    "first_seen": "2026-12-13T20:00:45.546978+08:00",
-   "last_seen": "2026-12-14T17:00:43.638687+08:00"
+   "last_seen": "2026-12-14T20:00:45.879465+08:00"
+  },
+  "horizon-rust/horizon": {
+   "repo": "horizon-rust/horizon",
+   "lists": [
+    "daily"
+   ],
+   "stars": 12271,
+   "owner": "horizon-rust",
+   "homepage": "https://playhorizon.dev",
+   "description": "Minecraft 26.3 rewritten in Rust.",
+   "language": "Rust",
+   "topics": [
+    "game-engine",
+    "gamedev",
+    "linux",
+    "minecraft",
+    "minecraft-java",
+    "reimplementation",
+    "rust",
+    "voxel",
+    "vulkan",
+    "wgpu"
+   ],
+   "updated": "2026-12-14",
+   "metadata_date": "2026-12-14",
+   "first_seen": "2026-12-14T20:00:46.673708+08:00",
+   "last_seen": "2026-12-14T20:00:46.673720+08:00"
+  },
+  "openai/skills": {
+   "repo": "openai/skills",
+   "lists": [
+    "daily"
+   ],
+   "stars": 29635,
+   "owner": "openai",
+   "homepage": "",
+   "description": "Skills Catalog for Codex",
+   "language": "Python",
+   "topics": [],
+   "updated": "2026-10-28",
+   "metadata_date": "2026-12-14",
+   "first_seen": "2026-12-14T20:00:47.690600+08:00",
+   "last_seen": "2026-12-14T20:00:47.690612+08:00"
+  },
+  "qbittorrent/qBittorrent": {
+   "repo": "qbittorrent/qBittorrent",
+   "lists": [
+    "daily"
+   ],
+   "stars": 42478,
+   "owner": "qbittorrent",
+   "homepage": "https://www.qbittorrent.org",
+   "description": "qBittorrent BitTorrent client",
+   "language": "C++",
+   "topics": [
+    "bittorrent",
+    "bittorrent-client",
+    "c-plus-plus",
+    "crossplatform",
+    "torrent",
+    "torrent-client"
+   ],
+   "updated": "2026-12-14",
+   "metadata_date": "2026-12-14",
+   "first_seen": "2026-12-14T20:00:49.910896+08:00",
+   "last_seen": "2026-12-14T20:00:49.910908+08:00"
+  },
+  "openai/openai-cookbook": {
+   "repo": "openai/openai-cookbook",
+   "lists": [
+    "daily"
+   ],
+   "stars": 77934,
+   "owner": "openai",
+   "homepage": "https://cookbook.openai.com",
+   "description": "Examples and guides for using the OpenAI API",
+   "language": "Jupyter Notebook",
+   "topics": [
+    "chatgpt",
+    "gpt-4",
+    "openai",
+    "openai-api"
+   ],
+   "updated": "2026-12-14",
+   "metadata_date": "2026-12-14",
+   "first_seen": "2026-12-14T20:00:50.907538+08:00",
+   "last_seen": "2026-12-14T20:00:50.907550+08:00"
+  },
+  "Genymobile/scrcpy": {
+   "repo": "Genymobile/scrcpy",
+   "lists": [
+    "daily"
+   ],
+   "stars": 157471,
+   "owner": "Genymobile",
+   "homepage": "",
+   "description": "Display and control your Android device",
+   "language": "C",
+   "topics": [
+    "android",
+    "c",
+    "camera",
+    "ffmpeg",
+    "libav",
+    "mirroring",
+    "recording",
+    "screen",
+    "sdl3",
+    "virtualdisplay"
+   ],
+   "updated": "2026-12-11",
+   "metadata_date": "2026-12-14",
+   "first_seen": "2026-12-14T20:00:52.049020+08:00",
+   "last_seen": "2026-12-14T20:00:52.049032+08:00"
   }
  },
- "last_collected": "2026-12-14T17:00:43.638725+08:00",
+ "last_collected": "2026-12-14T20:00:55.753955+08:00",
  "list_counts": {
-  "daily": 12,
-  "weekly": 19,
-  "monthly": 17
+  "daily": 13,
+  "weekly": 18,
+  "monthly": 16
  }
 }
