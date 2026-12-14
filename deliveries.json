@@ -33934,7 +33934,7 @@
   ]
  },
  "weekly:2026-12-14": {
-  "status": "prepared",
+  "status": "sending",
   "report": {
    "date": "2026-12-14",
    "new_count": 1,
@@ -33962,6 +33962,92 @@
    "kind": "weekly",
    "period_start": "2026-12-07",
    "period_end": "2026-12-14"
-  }
+  },
+  "cards": [
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "indigo",
+       "title": {
+        "tag": "plain_text",
+        "content": "📊 GitHub Trending 精选周报"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "2026-12-14 ｜ 精选 1 个项目 ｜ 收藏范围 2026-12-07 至 2026-12-14（不含结束日）"
+        }
+       },
+       {
+        "tag": "action",
+        "actions": [
+         {
+          "tag": "button",
+          "text": {
+           "tag": "plain_text",
+           "content": "🎨 查看完整精美网页版报告"
+          },
+          "type": "primary",
+          "url": "https://larryxu001.github.io/github-trending/2026/2026-12-14-weekly/index.html"
+         }
+        ]
+       },
+       {
+        "tag": "note",
+        "elements": [
+         {
+          "tag": "plain_text",
+          "content": "共 2 张卡片，按分类浏览"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "status": "sending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "violet",
+       "title": {
+        "tag": "plain_text",
+        "content": "🧩 Agent 技能与插件 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [ffroliva/gflow-cli](https://github.com/ffroliva/gflow-cli)**　⭐ 2,023\ngflow-cli 是一个开源的 MCP 服务器兼命令行工具，把 Google Flow 的视频和图片生成能力接进 Claude Code、Cursor、Codex 等 AI 编程助手或终端。它解决的是让 AI 代理能直接调用 Veo 3.1、Omni 生成视频，用 Nano Banana、Imagen 生成图片，并按用户自己的 Google 账号额度计费。比如在 Claude Code 里说一句就能生成一段竖屏视频，无需手动打开网页操作。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 ffroliva ｜ 📅 更新 2026-12-11 ｜ 🏷 榜 ｜ 🔗 [https://ffroliva.github.io/gflow-cli/](https://ffroliva.github.io/gflow-cli/)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   }
+  ]
  }
 }
