@@ -33320,5 +33320,210 @@
     }
    }
   ]
+ },
+ "daily:2026-12-14": {
+  "status": "prepared",
+  "report": {
+   "date": "2026-12-14",
+   "new_count": 12,
+   "skipped": 308,
+   "categories": [
+    {
+     "name": "Agent 技能与插件",
+     "emoji": "🧩",
+     "items": [
+      {
+       "repo": "ChromeDevTools/chrome-devtools-mcp",
+       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+       "owner": "ChromeDevTools",
+       "stars": 62843,
+       "updated": "2026-12-09",
+       "lists": [
+        "daily",
+        "weekly"
+       ],
+       "desc": "这是 Chrome 官方推出的 MCP 服务器，让 AI 编程助手能直接操控 Chrome 开发者工具。它把浏览器调试能力（如查看网络请求、分析性能、检查页面元素）封装成 AI 可调用的工具，解决 AI 写前端代码时「看不见浏览器」的问题。例如 AI 改完页面后，可自动打开 DevTools 抓取控制台报错或性能数据，据此继续修复，无需人工复制粘贴。",
+       "site": "https://developer.chrome.com/docs/devtools/agents"
+      },
+      {
+       "repo": "google/elephant-goldfish-model",
+       "url": "https://github.com/google/elephant-goldfish-model",
+       "owner": "google",
+       "stars": 25220,
+       "updated": "2026-12-05",
+       "lists": [
+        "monthly",
+        "weekly"
+       ],
+       "desc": "这是一个开源插件，用来让 AI 编程助手（如 Claude Code、Codex、Gemini）更规范地设计和评审软件。它把软件设计、代码审查等流程做成可复用的“技能”，让智能体按固定步骤工作，减少随意发挥。比如你要加新功能，它能引导智能体先出设计方案再写代码，并自动做代码评审，适合团队提升 AI 辅助开发的可靠性和一致性。",
+       "site": "https://egm.dev"
+      },
+      {
+       "repo": "tradermonty/claude-trading-skills",
+       "url": "https://github.com/tradermonty/claude-trading-skills",
+       "owner": "tradermonty",
+       "stars": 10841,
+       "updated": "2026-12-13",
+       "lists": [
+        "daily",
+        "monthly",
+        "weekly"
+       ],
+       "desc": "这是一个为 Claude Code 打造的技能包，专门服务股票投资者和交易员。它把市场分析、技术图表绘制、经济日历、选股筛选和交易策略开发等能力封装成可调用的技能，让用户直接通过对话完成原本需要多个工具切换的投研工作。例如你可以让它分析某只股票的技术形态、生成图表，或根据经济日历提醒重要数据发布，从而提升交易研究与决策效率。",
+       "site": "https://tradermonty.github.io/claude-trading-skills/"
+      }
+     ]
+    },
+    {
+     "name": "Agent 基础设施与框架",
+     "emoji": "🤖",
+     "items": [
+      {
+       "repo": "HKUDS/CLI-Anything",
+       "url": "https://github.com/HKUDS/CLI-Anything",
+       "owner": "HKUDS",
+       "stars": 73173,
+       "updated": "2026-11-20",
+       "lists": [
+        "daily",
+        "monthly",
+        "weekly"
+       ],
+       "desc": "一个面向 AI Agent 的基础设施/框架类项目，简介：\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+       "site": "https://clianything.cc/"
+      },
+      {
+       "repo": "backnotprop/plannotator",
+       "url": "https://github.com/backnotprop/plannotator",
+       "owner": "backnotprop",
+       "stars": 17324,
+       "updated": "2026-12-13",
+       "lists": [
+        "daily",
+        "monthly",
+        "weekly"
+       ],
+       "desc": "Plannotator 是一个面向 AI 编程代理的协作工作台，解决代理自动改代码时人难以参与和把关的问题。它让你在代理执行任务的过程中随时规划、批注、审查代码，并把反馈一键发回给代理，形成人机来回协作的闭环。例如 Claude Code 改完一批文件后，你可以直接在界面上圈出问题、写下意见，点一下就把这些反馈交给代理继续修改，同时还能分享给团队一起看。",
+       "site": "https://plannotator.ai"
+      }
+     ]
+    },
+    {
+     "name": "AI / 大模型",
+     "emoji": "🧠",
+     "items": [
+      {
+       "repo": "AlexsJones/llmfit",
+       "url": "https://github.com/AlexsJones/llmfit",
+       "owner": "AlexsJones",
+       "stars": 40093,
+       "updated": "2026-12-13",
+       "lists": [
+        "daily"
+       ],
+       "desc": "这是一个用 Rust 编写的命令行工具，帮你快速判断哪些大模型能在你的电脑上跑起来。它汇总了数百个模型和提供方（支持 gguf、mlx 等格式），只需一条命令，就会根据你的硬件配置筛选出可运行的模型，省去逐个查参数、试加载的麻烦。比如你想在本地跑大模型，输入命令就能知道哪些合适，避免下载后才发现显存不够。",
+       "site": "无"
+      }
+     ]
+    },
+    {
+     "name": "开发工具与框架",
+     "emoji": "🛠",
+     "items": [
+      {
+       "repo": "louislam/uptime-kuma",
+       "url": "https://github.com/louislam/uptime-kuma",
+       "owner": "louislam",
+       "stars": 94145,
+       "updated": "2026-11-14",
+       "lists": [
+        "daily"
+       ],
+       "desc": "Uptime Kuma 是一个可自托管的网站与服务监控工具，界面美观、响应式，支持 HTTP、TCP、Ping、DNS 等多种监控类型，能定时检测目标是否在线，并在异常时通过通知提醒你。它解决了依赖第三方监控服务成本高、数据不透明的问题，适合个人或团队部署在自己的服务器上，比如监控公司官网、API 接口或家庭 NAS 是否宕机。",
+       "site": "https://uptime.kuma.pet"
+      },
+      {
+       "repo": "abhinavxd/libredesk",
+       "url": "https://github.com/abhinavxd/libredesk",
+       "owner": "abhinavxd",
+       "stars": 4010,
+       "updated": "2026-12-13",
+       "lists": [
+        "daily"
+       ],
+       "desc": "LibreDesk 是一个开源、可自托管的客户支持工单系统，用 Go 编写并打包成单个二进制文件，部署起来非常轻便。它把实时聊天、帮助中心、知识库和客服工单整合在一起，相当于一个轻量级的 Intercom、Zendesk 或 Chatwoot 替代品。比如小团队想在自己的服务器上搭建客服系统，又不想付高昂的 SaaS 订阅费，就可以直接运行它，通过网页聊天窗口接待用户咨询并管理工单。",
+       "site": "https://libredesk.io"
+      }
+     ]
+    },
+    {
+     "name": "移动 / 桌面应用",
+     "emoji": "📱",
+     "items": [
+      {
+       "repo": "Likely7/Veyra-NRVideo",
+       "url": "https://github.com/Likely7/Veyra-NRVideo",
+       "owner": "Likely7",
+       "stars": 1979,
+       "updated": "2026-11-14",
+       "lists": [
+        "daily"
+       ],
+       "desc": "Veyra-NRVideo 是一款 Windows 视频播放与采集增强工具，主打实时预览视频、图片和采集卡画面，并叠加 AI 超分辨率、DLSS5 画质增强和帧生成技术，让低分辨率或低帧率内容看起来更清晰流畅。比如把 PS5 上的 GTA6 采集到电脑后，它能通过补帧和画质提升，模拟出接近 120FPS 的观感，适合游戏直播、录屏和影音爱好者。",
+       "site": "无"
+      }
+     ]
+    },
+    {
+     "name": "安全",
+     "emoji": "🔐",
+     "items": [
+      {
+       "repo": "KeygraphHQ/shannon",
+       "url": "https://github.com/KeygraphHQ/shannon",
+       "owner": "KeygraphHQ",
+       "stars": 53251,
+       "updated": "2026-12-02",
+       "lists": [
+        "daily"
+       ],
+       "desc": "Shannon 是一款 AI 渗透测试工具，专门针对 Web 应用和 API。它会读取你的源代码，自动找出可能的攻击入口，并真实执行漏洞利用来验证风险，而不是只给理论报告。比如在代码上线前，它能模拟攻击者尝试注入或越权，证明漏洞确实存在，帮助团队在 CI/CD 流程中提前修复，降低生产环境被攻破的风险。",
+       "site": "https://keygraph.io/"
+      },
+      {
+       "repo": "antoniaci/blackbird",
+       "url": "https://github.com/antoniaci/blackbird",
+       "owner": "antoniaci",
+       "stars": 10709,
+       "updated": "2026-11-03",
+       "lists": [
+        "daily"
+       ],
+       "desc": "Blackbird 是一款开源情报（OSINT）工具，专门通过用户名或邮箱在各大社交网络中批量搜索对应的账号。它解决了手动逐个平台查找账号的繁琐问题，常用于网络安全评估、渗透测试前期信息收集和数字足迹排查。例如，输入一个用户名，它就能快速列出该名字在 Twitter、GitHub、Instagram 等平台是否存在，帮助安全人员快速掌握目标公开账号分布。",
+       "site": "https://p1ngul1n0.gitbook.io/blackbird/"
+      }
+     ]
+    },
+    {
+     "name": "其他",
+     "emoji": "📦",
+     "items": [
+      {
+       "repo": "nvm-sh/nvm",
+       "url": "https://github.com/nvm-sh/nvm",
+       "owner": "nvm-sh",
+       "stars": 96123,
+       "updated": "2026-11-17",
+       "lists": [
+        "daily"
+       ],
+       "desc": "一个开源项目，简介：Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions",
+       "site": "无"
+      }
+     ]
+    }
+   ],
+   "kind": "daily"
+  }
  }
 }
