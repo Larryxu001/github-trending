@@ -1,0 +1,161 @@
+{
+ "date": "2026-12-15",
+ "new_count": 10,
+ "skipped": 315,
+ "categories": [
+  {
+   "name": "Agent 技能与插件",
+   "emoji": "🧩",
+   "items": [
+    {
+     "repo": "openai/skills",
+     "url": "https://github.com/openai/skills",
+     "owner": "openai",
+     "stars": 29762,
+     "updated": "2026-10-28",
+     "lists": [
+      "daily"
+     ],
+     "desc": "这是 OpenAI 为 Codex 提供的官方技能目录，收录了一批可复用的技能模块，让 Codex 这类编程 Agent 能按需调用现成能力，而不必每次从零编写提示词或工具。它解决的是 Agent 能力零散、难以复用的问题：开发者可以直接挑选技能，比如让 Codex 按规范生成代码、执行特定工作流或调用外部工具，从而提升编码任务的稳定性和效率。",
+     "site": "无"
+    },
+    {
+     "repo": "Vincentwei1021/video-shotcraft",
+     "url": "https://github.com/Vincentwei1021/video-shotcraft",
+     "owner": "Vincentwei1021",
+     "stars": 21222,
+     "updated": "2026-11-18",
+     "lists": [
+      "monthly"
+     ],
+     "desc": "这是一个给 Claude Code 和 Codex 用的 AI 视频技能插件，专门帮人快速做出电影感、可编辑的产品宣传片。它内置 124 张镜头配方卡和 150 个动效预览，能自动卡音乐节拍、设计音效，还提供 Motion Workbench 工作台，并支持导出到剪映。比如你想给新 App 做一条 30 秒推广视频，只需描述需求，它就能按镜头配方生成 Remotion 工程，你还能继续改细节。",
+     "site": "https://vincentwei1021.github.io/video-shotcraft/"
+    }
+   ]
+  },
+  {
+   "name": "Agent 基础设施与框架",
+   "emoji": "🤖",
+   "items": [
+    {
+     "repo": "ruvnet/ruflo",
+     "url": "https://github.com/ruvnet/ruflo",
+     "owner": "ruvnet",
+     "stars": 83729,
+     "updated": "2026-12-09",
+     "lists": [
+      "daily",
+      "weekly"
+     ],
+     "desc": "ruflo 是一个用于构建和运行 AI 智能体（Agent）的底层框架，主打多智能体协作与自主工作流编排。它让开发者能部署多个 AI 智能体像团队一样分工合作，并内置自适应记忆、自我学习和向量检索能力，方便搭建对话式 AI 系统。例如，你可以用它让一组智能体自动完成代码审查、资料检索和报告生成，而无需自己处理调度与记忆管理。",
+     "site": "https://Cognitum.One"
+    },
+    {
+     "repo": "ag-ui-protocol/ag-ui",
+     "url": "https://github.com/ag-ui-protocol/ag-ui",
+     "owner": "ag-ui-protocol",
+     "stars": 22556,
+     "updated": "2026-12-03",
+     "lists": [
+      "daily",
+      "weekly"
+     ],
+     "desc": "AG-UI 是一套让 AI 智能体接入前端应用的交互协议，用 TypeScript 实现。它解决的是智能体与界面之间如何实时传递消息、状态和操作的问题，让开发者不必自己设计通信格式。比如在聊天应用里，智能体可以边思考边把进度、工具调用结果和最终回答推送到页面上，用户还能随时打断或补充指令。",
+     "site": "https://ag-ui.com"
+    },
+    {
+     "repo": "Tencent/LoopForge",
+     "url": "https://github.com/Tencent/LoopForge",
+     "owner": "Tencent",
+     "stars": 2980,
+     "updated": "2026-11-17",
+     "lists": [
+      "daily"
+     ],
+     "desc": "LoopForge 是腾讯开源的编码智能体编排平台，用脚本把 CodeBuddy、Codex、Claude Code 等编码助手串成自动化工作流，并在关键步骤插入人工审批关卡，避免 AI 改代码失控。它可自托管，适合团队把 AI 写代码、审代码的流程标准化，例如让智能体自动生成补丁后先由人确认再合并。",
+     "site": "https://loopforge.cn"
+    }
+   ]
+  },
+  {
+   "name": "开发工具与框架",
+   "emoji": "🛠",
+   "items": [
+    {
+     "repo": "Genymobile/scrcpy",
+     "url": "https://github.com/Genymobile/scrcpy",
+     "owner": "Genymobile",
+     "stars": 157654,
+     "updated": "2026-12-11",
+     "lists": [
+      "daily"
+     ],
+     "desc": "scrcpy 是一款开源工具，能把安卓手机的画面实时投屏到电脑上，并用鼠标键盘直接操作手机。它通过 USB 或无线连接，无需在手机上安装任何应用，延迟低、画质高，还能录屏和模拟摄像头。开发者调试应用、演示手机界面或做自动化测试时非常方便，比如在电脑上一边看日志一边点按手机界面。",
+     "site": "无"
+    },
+    {
+     "repo": "qbittorrent/qBittorrent",
+     "url": "https://github.com/qbittorrent/qBittorrent",
+     "owner": "qbittorrent",
+     "stars": 42545,
+     "updated": "2026-12-14",
+     "lists": [
+      "daily"
+     ],
+     "desc": "qBittorrent 是一款开源的 BitTorrent 下载客户端，支持 Windows、macOS 和 Linux 等多平台。它让用户通过种子文件或磁力链接下载大文件，界面简洁、功能齐全，内置搜索、限速、RSS 订阅和网页远程控制等特性，且不含广告和捆绑软件。比如你可以用它下载 Linux 系统镜像或开源软件包，并随时查看下载进度和做种状态。",
+     "site": "https://www.qbittorrent.org"
+    },
+    {
+     "repo": "dream-num/univer",
+     "url": "https://github.com/dream-num/univer",
+     "owner": "dream-num",
+     "stars": 32473,
+     "updated": "2026-12-03",
+     "lists": [
+      "daily",
+      "weekly"
+     ],
+     "desc": "Univer 是一个开源的办公套件 SDK，用 TypeScript 编写，让开发者能把类似 Excel、Word、PPT 的编辑、计算、协作和文件处理能力嵌入自己的产品，还支持 AI 智能体参与操作。它解决了企业自建在线文档系统门槛高的问题，比如你可以在自己的项目管理工具里直接嵌入可多人实时编辑的表格，而不用从零开发。",
+     "site": "https://univer.ai"
+    }
+   ]
+  },
+  {
+   "name": "学习资源",
+   "emoji": "📚",
+   "items": [
+    {
+     "repo": "openai/openai-cookbook",
+     "url": "https://github.com/openai/openai-cookbook",
+     "owner": "openai",
+     "stars": 78032,
+     "updated": "2026-12-14",
+     "lists": [
+      "daily"
+     ],
+     "desc": "这是 OpenAI 官方维护的示例代码与使用指南合集，用大量可运行的 Jupyter Notebook 演示如何调用 OpenAI API。内容涵盖 ChatGPT 对话、GPT-4 推理、文本嵌入、函数调用、图像生成、语音转写等常见场景，并给出提示词工程和最佳实践。开发者可以照着示例快速上手，比如直接复制一个 notebook 就能搭建自己的问答机器人或文档检索应用，省去从零摸索 API 细节的时间。",
+     "site": "https://cookbook.openai.com"
+    }
+   ]
+  },
+  {
+   "name": "其他",
+   "emoji": "📦",
+   "items": [
+    {
+     "repo": "horizon-rust/horizon",
+     "url": "https://github.com/horizon-rust/horizon",
+     "owner": "horizon-rust",
+     "stars": 12639,
+     "updated": "2026-12-14",
+     "lists": [
+      "daily"
+     ],
+     "desc": "Horizon 是用 Rust 重写的《我的世界》Java 版，基于 wgpu/Vulkan 渲染，目标是让体素沙盒游戏在 Linux 上跑得更快、更省资源。它复刻了原版的方块世界、挖掘建造和多人联机玩法，适合想体验高性能开源 Minecraft 替代品、或研究游戏引擎实现的玩家和开发者。",
+     "site": "https://playhorizon.dev"
+    }
+   ]
+  }
+ ],
+ "kind": "daily"
+}

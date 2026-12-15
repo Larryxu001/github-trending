@@ -2038,5 +2038,35 @@
   "emoji": "🛠",
   "desc": "LibreDesk 是一个开源、可自托管的客户支持工单系统，用 Go 编写并打包成单个二进制文件，部署起来非常轻便。它把实时聊天、帮助中心、知识库和客服工单整合在一起，相当于一个轻量级的 Intercom、Zendesk 或 Chatwoot 替代品。比如小团队想在自己的服务器上搭建客服系统，又不想付高昂的 SaaS 订阅费，就可以直接运行它，通过网页聊天窗口接待用户咨询并管理工单。",
   "site": "https://libredesk.io"
+ },
+ "horizon-rust/horizon": {
+  "cat": "其他",
+  "emoji": "📦",
+  "desc": "Horizon 是用 Rust 重写的《我的世界》Java 版，基于 wgpu/Vulkan 渲染，目标是让体素沙盒游戏在 Linux 上跑得更快、更省资源。它复刻了原版的方块世界、挖掘建造和多人联机玩法，适合想体验高性能开源 Minecraft 替代品、或研究游戏引擎实现的玩家和开发者。",
+  "site": "https://playhorizon.dev"
+ },
+ "openai/skills": {
+  "cat": "Agent 技能与插件",
+  "emoji": "🧩",
+  "desc": "这是 OpenAI 为 Codex 提供的官方技能目录，收录了一批可复用的技能模块，让 Codex 这类编程 Agent 能按需调用现成能力，而不必每次从零编写提示词或工具。它解决的是 Agent 能力零散、难以复用的问题：开发者可以直接挑选技能，比如让 Codex 按规范生成代码、执行特定工作流或调用外部工具，从而提升编码任务的稳定性和效率。",
+  "site": "无"
+ },
+ "qbittorrent/qBittorrent": {
+  "cat": "开发工具与框架",
+  "emoji": "🛠",
+  "desc": "qBittorrent 是一款开源的 BitTorrent 下载客户端，支持 Windows、macOS 和 Linux 等多平台。它让用户通过种子文件或磁力链接下载大文件，界面简洁、功能齐全，内置搜索、限速、RSS 订阅和网页远程控制等特性，且不含广告和捆绑软件。比如你可以用它下载 Linux 系统镜像或开源软件包，并随时查看下载进度和做种状态。",
+  "site": "https://www.qbittorrent.org"
+ },
+ "openai/openai-cookbook": {
+  "cat": "学习资源",
+  "emoji": "📚",
+  "desc": "这是 OpenAI 官方维护的示例代码与使用指南合集，用大量可运行的 Jupyter Notebook 演示如何调用 OpenAI API。内容涵盖 ChatGPT 对话、GPT-4 推理、文本嵌入、函数调用、图像生成、语音转写等常见场景，并给出提示词工程和最佳实践。开发者可以照着示例快速上手，比如直接复制一个 notebook 就能搭建自己的问答机器人或文档检索应用，省去从零摸索 API 细节的时间。",
+  "site": "https://cookbook.openai.com"
+ },
+ "Genymobile/scrcpy": {
+  "cat": "开发工具与框架",
+  "emoji": "🛠",
+  "desc": "scrcpy 是一款开源工具，能把安卓手机的画面实时投屏到电脑上，并用鼠标键盘直接操作手机。它通过 USB 或无线连接，无需在手机上安装任何应用，延迟低、画质高，还能录屏和模拟摄像头。开发者调试应用、演示手机界面或做自动化测试时非常方便，比如在电脑上一边看日志一边点按手机界面。",
+  "site": "无"
  }
 }
