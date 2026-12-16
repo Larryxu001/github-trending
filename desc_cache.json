@@ -2068,5 +2068,23 @@
   "emoji": "🛠",
   "desc": "scrcpy 是一款开源工具，能把安卓手机的画面实时投屏到电脑上，并用鼠标键盘直接操作手机。它通过 USB 或无线连接，无需在手机上安装任何应用，延迟低、画质高，还能录屏和模拟摄像头。开发者调试应用、演示手机界面或做自动化测试时非常方便，比如在电脑上一边看日志一边点按手机界面。",
   "site": "无"
+ },
+ "EL4CTEO/blender-skills": {
+  "cat": "Agent 技能与插件",
+  "emoji": "🧩",
+  "desc": "这个项目把 Blender 5.3 的专业工作流打包成 Agent 技能，供 Claude Code、Codex、Gemini CLI、Copilot 和 Cursor 等 AI 编程助手直接调用。它覆盖建模、UV 展开、PBR 材质、烘焙、绑定、动画、导出和质检等环节，让 AI 代理能按规范操作 Blender 生成游戏资产。比如你让 AI 做一个低模道具，它会自动完成建模、UV、贴图烘焙并导出到 Godot，省去手动查文档和反复调试的麻烦。",
+  "site": "无"
+ },
+ "danieldaeschle/rusty-teams": {
+  "cat": "移动 / 桌面应用",
+  "emoji": "📱",
+  "desc": "Rusty Teams 是一个用 Rust 编写的原生 Microsoft Teams 聊天客户端，基于 GPUI 图形框架构建。它主打启动快、内存占用低、界面响应流畅，用来替代官方 Teams 客户端常见的卡顿和资源占用高问题。日常使用中，你可以像用普通桌面聊天软件一样登录 Teams 账号、收发消息和查看会话，但获得更轻快的本地体验。",
+  "site": "https://danieldaeschle.github.io/rusty-teams/"
+ },
+ "openai/plugins": {
+  "cat": "Agent 技能与插件",
+  "emoji": "🧩",
+  "desc": "这是 OpenAI 官方提供的插件接入示例与工具集，主要用 JavaScript 演示如何为 ChatGPT 等大模型应用编写、注册和调用外部插件。它解决了模型无法直接访问实时数据或执行外部操作的问题，让开发者能把天气查询、数据库检索、第三方 API 等能力封装成插件供模型调用。适合想给 AI 助手扩展实际功能的开发者参考。",
+  "site": "无"
  }
 }
