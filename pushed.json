@@ -248,9 +248,9 @@
  "Tencent/LoopForge": "2026-12-15",
  "dream-num/univer": "2026-12-15",
  "martin-olivier/airgorah": "2026-11-15",
- "google-labs-code/stitch-skills": "2026-11-16",
- "elementalsouls/Claude-BugHunter": "2026-11-16",
- "NVIDIA/SkillEvaluator": "2026-11-16",
+ "google-labs-code/stitch-skills": "2026-12-16",
+ "elementalsouls/Claude-BugHunter": "2026-12-16",
+ "NVIDIA/SkillEvaluator": "2026-12-16",
  "ggml-org/ggml": "2026-11-16",
  "mvanhorn/last30days-skill": "2026-11-17",
  "kajisho5/ffmpeg-skill": "2026-11-17",
@@ -343,5 +343,8 @@
  "Genymobile/scrcpy": "2026-12-15",
  "qbittorrent/qBittorrent": "2026-12-15",
  "openai/openai-cookbook": "2026-12-15",
- "horizon-rust/horizon": "2026-12-15"
+ "horizon-rust/horizon": "2026-12-15",
+ "openai/plugins": "2026-12-16",
+ "EL4CTEO/blender-skills": "2026-12-16",
+ "danieldaeschle/rusty-teams": "2026-12-16"
 }
