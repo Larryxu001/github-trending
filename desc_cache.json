@@ -2086,5 +2086,41 @@
   "emoji": "🧩",
   "desc": "这是 OpenAI 官方提供的插件接入示例与工具集，主要用 JavaScript 演示如何为 ChatGPT 等大模型应用编写、注册和调用外部插件。它解决了模型无法直接访问实时数据或执行外部操作的问题，让开发者能把天气查询、数据库检索、第三方 API 等能力封装成插件供模型调用。适合想给 AI 助手扩展实际功能的开发者参考。",
   "site": "无"
+ },
+ "shanraisshan/claude-code-best-practice": {
+  "cat": "学习资源",
+  "emoji": "📚",
+  "desc": "这是一个围绕 Claude Code 的实践指南项目，用 HTML 页面整理从「凭感觉写代码」到「Agent 工程化」的最佳实践。它解决的是开发者用 AI 编码时缺乏方法论、提示词和流程零散的问题，把经验沉淀成可复用的做法。比如你可以照着它学习如何拆分任务、组织上下文、让 Claude 稳定完成多步骤开发，适合想系统提升 AI 编程效率的工程师。",
+  "site": "https://linkedin.com/in/shanraisshan"
+ },
+ "Zaneris/passenger": {
+  "cat": "开发工具与框架",
+  "emoji": "🛠",
+  "desc": "Passenger 是一款用 Avalonia 构建的开源 C#/.NET 集成开发环境，支持 Windows、macOS 和 Linux。它内置基于 Roslyn 的代码编辑器、自带调试器与热重载、CPU 和内存性能分析器，以及 Avalonia 和 WPF 的 XAML 工具，还提供面向编程智能体的 MCP 服务器。开发者可以用它编写、调试和优化 .NET 应用，例如在调试时修改代码并即时生效，或分析程序的内存占用。",
+  "site": "https://passenger-ide.net"
+ },
+ "vllm-project/vllm-ascend": {
+  "cat": "AI / 大模型",
+  "emoji": "🧠",
+  "desc": "这是 vLLM 的华为昇腾硬件插件，让原本面向英伟达 GPU 的大模型推理服务框架能在昇腾 NPU 上跑起来。它负责把 vLLM 的推理调度、KV 缓存等能力适配到昇腾芯片，解决国产算力上部署大模型服务缺少高效推理引擎的问题。比如企业想把 Qwen、DeepSeek 等模型部署在昇腾服务器上对外提供 API 服务，就可以用它替代原生 GPU 方案。",
+  "site": "https://docs.vllm.ai/projects/ascend"
+ },
+ "aquasecurity/trivy": {
+  "cat": "安全",
+  "emoji": "🔐",
+  "desc": "Trivy 是一款开源的云原生安全扫描工具，能自动检测容器镜像、Kubernetes 集群、代码仓库、IaC 配置文件和云环境中的漏洞、错误配置与敏感信息，并生成软件物料清单（SBOM）。比如在 CI/CD 流水线中，它可以在镜像上线前发现依赖库中的已知 CVE，帮助团队提前修复，降低安全风险。",
+  "site": "https://trivy.dev"
+ },
+ "gofiber/fiber": {
+  "cat": "开发工具与框架",
+  "emoji": "🛠",
+  "desc": "Fiber 是一个用 Go 语言编写的 Web 框架，设计灵感来自 Node.js 的 Express，主打高性能和易上手。它解决了 Go 原生开发 Web 服务时路由、中间件、请求处理等重复造轮子的问题，让开发者用类似 Express 的简洁 API 快速搭建 API 服务和网站。例如写一个返回 JSON 的接口只需几行代码，适合追求速度与开发效率的后端项目。",
+  "site": "https://gofiber.io"
+ },
+ "MengTo/Skills": {
+  "cat": "Agent 技能与插件",
+  "emoji": "🧩",
+  "desc": "这是一个面向设计师和开发者的 AI 编程 Agent 技能集合，主要提供 HTML 形式的技能说明与提示词，让 Codex、Claude、Cursor 等 AI 编码助手能更好地完成设计与前端构建任务。它解决的是 AI 助手缺少设计规范、输出风格不统一的问题，用户可把技能文件放进项目里，让 Agent 按既定设计语言生成页面或组件，例如统一配色、排版和交互细节。",
+  "site": "无"
  }
 }
