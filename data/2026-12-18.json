@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-18",
+ "new_count": 3,
+ "skipped": 334,
+ "categories": [
+  {
+   "name": "Agent 技能与插件",
+   "emoji": "🧩",
+   "items": [
+    {
+     "repo": "google-gemini/gemini-skills",
+     "url": "https://github.com/google-gemini/gemini-skills",
+     "owner": "google-gemini",
+     "stars": 5828,
+     "updated": "2026-12-17",
+     "lists": [
+      "daily"
+     ],
+     "desc": "这是 Google 官方为 Gemini API 和 SDK 提供的一套「技能」集合，把调用大模型、与 Agent 交互的常见做法封装成可复用的模块。开发者不用从零摸索提示词和接口细节，直接按技能接入即可，比如让模型按规范完成结构化输出、工具调用或多轮对话编排，从而更快搭出稳定的 AI 应用。",
+     "site": "https://ai.google.dev/gemini-api/docs"
+    }
+   ]
+  },
+  {
+   "name": "AI / 大模型",
+   "emoji": "🧠",
+   "items": [
+    {
+     "repo": "jingyaogong/minimind",
+     "url": "https://github.com/jingyaogong/minimind",
+     "owner": "jingyaogong",
+     "stars": 77326,
+     "updated": "2026-12-17",
+     "lists": [
+      "daily",
+      "monthly"
+     ],
+     "desc": "MiniMind 是一个极简的大语言模型训练项目，用 Python 从零开始训练一个仅 6400 万参数的小型 LLM，全程只需约 2 小时。它解决了普通人难以亲手训练大模型的问题，把数据准备、模型结构、训练流程都压缩到可读的代码里。适合想理解 LLM 原理的学生和开发者，比如在单张消费级显卡上跑完整个训练，亲眼看到模型从随机权重学会对话。",
+     "site": "https://jingyaogong.github.io/minimind"
+    }
+   ]
+  },
+  {
+   "name": "其他",
+   "emoji": "📦",
+   "items": [
+    {
+     "repo": "commaai/openpilot",
+     "url": "https://github.com/commaai/openpilot",
+     "owner": "commaai",
+     "stars": 65149,
+     "updated": "2026-12-17",
+     "lists": [
+      "daily"
+     ],
+     "desc": "openpilot 是 comma.ai 开源的机器人操作系统，目前主要用于升级汽车的驾驶辅助系统。它通过摄像头和传感器感知路况，实现自适应巡航、车道保持等辅助驾驶功能，已支持 300 多款车型。比如在支持的车上安装后，可让原本没有辅助驾驶的老车获得类似新车的车道居中与跟车能力，同时代码完全开放，便于研究者和开发者二次开发。",
+     "site": "https://comma.ai/openpilot"
+    }
+   ]
+  }
+ ],
+ "kind": "daily"
+}
