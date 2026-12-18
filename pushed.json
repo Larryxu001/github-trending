@@ -258,7 +258,7 @@
  "sveltejs/svelte": "2026-12-17",
  "getarcaneapp/arcane": "2026-12-17",
  "DeanChensj/jiangshan-map": "2026-12-17",
- "jingyaogong/minimind": "2026-11-18",
+ "jingyaogong/minimind": "2026-12-18",
  "punkpeye/awesome-mcp-servers": "2026-11-19",
  "openvinotoolkit/openvino": "2026-11-19",
  "n8n-io/n8n": "2026-11-19",
@@ -352,5 +352,7 @@
  "gofiber/fiber": "2026-12-17",
  "Zaneris/passenger": "2026-12-17",
  "aquasecurity/trivy": "2026-12-17",
- "shanraisshan/claude-code-best-practice": "2026-12-17"
+ "shanraisshan/claude-code-best-practice": "2026-12-17",
+ "google-gemini/gemini-skills": "2026-12-18",
+ "commaai/openpilot": "2026-12-18"
 }
