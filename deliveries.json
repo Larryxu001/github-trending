@@ -35730,7 +35730,7 @@
   ]
  },
  "daily:2026-12-19": {
-  "status": "prepared",
+  "status": "sending",
   "report": {
    "date": "2026-12-19",
    "new_count": 7,
@@ -35854,6 +35854,262 @@
     }
    ],
    "kind": "daily"
-  }
+  },
+  "cards": [
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "indigo",
+       "title": {
+        "tag": "plain_text",
+        "content": "📊 GitHub Trending 日报"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "2026-12-19 ｜ 今日新项目 7 个 ｜ 5 个分类 ｜ 30 天去重跳过 335 个"
+        }
+       },
+       {
+        "tag": "action",
+        "actions": [
+         {
+          "tag": "button",
+          "text": {
+           "tag": "plain_text",
+           "content": "🎨 查看完整精美网页版报告"
+          },
+          "type": "primary",
+          "url": "https://larryxu001.github.io/github-trending/2026/2026-12-19/index.html"
+         }
+        ]
+       },
+       {
+        "tag": "note",
+        "elements": [
+         {
+          "tag": "plain_text",
+          "content": "共 6 张卡片，按分类浏览"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "status": "sending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "violet",
+       "title": {
+        "tag": "plain_text",
+        "content": "🧩 Agent 技能与插件 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)**　⭐ 3,686\nCinetic 是一个面向编码 Agent 的技能插件，让你用自然语言指挥 AI 生成电影级产品发布片和动态设计视频。它基于 Remotion 用代码渲染动画，解决传统剪辑软件门槛高、迭代慢的问题。比如你只需告诉 Claude Code「做一支 30 秒的 App 发布短片」，它就能自动写出动画代码并渲染成片。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 Leonxlnx ｜ 📅 更新 2026-12-16 ｜ 🏷 日/周榜 ｜ 🔗 无"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "carmine",
+       "title": {
+        "tag": "plain_text",
+        "content": "🧠 AI / 大模型 · 2 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)**　⭐ 50,123\nKronos 是一个专门面向金融市场的基座大模型，把行情、财报、新闻等金融数据当作一种「语言」来理解和生成。它解决的是通用大模型缺乏金融领域知识、难以直接用于量化分析和投研的问题。比如输入一段历史价格走势和财报文本，模型可辅助预测趋势或生成分析摘要，供研究员和量化团队参考。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 shiyu-coder ｜ 📅 更新 2026-04-13 ｜ 🏷 日/周榜 ｜ 🔗 无"
+        }
+       },
+       {
+        "tag": "hr"
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**2. [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)**　⭐ 13,719\nOpenVINO 是英特尔开源的一套 AI 推理优化与部署工具包，主要解决训练好的模型在真实设备上跑得慢、部署难的问题。它能把 PyTorch、TensorFlow 等框架的模型转换并优化，让它们在英特尔 CPU、集成显卡、NPU 等硬件上高效运行，还支持大语言模型和扩散模型。比如开发者可以用它把 Llama 模型部署到普通笔记本上做本地推理，无需昂贵 GPU。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 openvinotoolkit ｜ 📅 更新 2026-12-03 ｜ 🏷 日榜 ｜ 🔗 [https://docs.openvino.ai](https://docs.openvino.ai)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "indigo",
+       "title": {
+        "tag": "plain_text",
+        "content": "🛠 开发工具与框架 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)**　⭐ 3,755\nPhysicsNeMo 是英伟达开源的物理 AI 框架，帮助研究人员和工程师用深度学习求解流体、结构等物理问题。它把 PyTorch 与 GPU 加速的物理仿真结合起来，让用户能训练、部署物理感知模型，比如预测飞机周围的气流或桥梁受力，从而加速传统 CFD 和工程仿真。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 NVIDIA ｜ 📅 更新 2026-12-18 ｜ 🏷 日榜 ｜ 🔗 [https://developer.nvidia.com/physicsnemo](https://developer.nvidia.com/physicsnemo)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "wathet",
+       "title": {
+        "tag": "plain_text",
+        "content": "💾 数据 / 数据库 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)**　⭐ 3,872\nUnity Catalog 是一个开源的多模态数据与 AI 资产目录，用来统一管理数据表、文件、模型等资产及其权限。它解决了不同数据引擎（如 Spark、Iceberg、Delta Lake）各自维护目录、元数据割裂的问题，让团队可以用同一套接口发现、授权和治理数据。例如，数据工程师在 Spark 中建表后，分析师可直接通过 REST 接口查询该表并申请访问权限。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 unitycatalog ｜ 📅 更新 2026-12-18 ｜ 🏷 日榜 ｜ 🔗 [https://unitycatalog.io/](https://unitycatalog.io/)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "turquoise",
+       "title": {
+        "tag": "plain_text",
+        "content": "📱 移动 / 桌面应用 · 2 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)**　⭐ 25,890\nArgus 是一款用 Rust 和 GPUI 打造的现代 Windows 任务管理器，用来替代系统自带的任务管理器。它能实时查看进程、CPU、内存、磁盘和网络占用，界面更清爽、响应更快，适合想深入了解电脑运行状况的用户。比如某个程序卡死时，你可以快速定位并结束它，还能按资源占用排序找出偷偷吃内存的进程。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 Ray-lea ｜ 📅 更新 2026-12-18 ｜ 🏷 周榜 ｜ 🔗 [https://argustask.com](https://argustask.com)"
+        }
+       },
+       {
+        "tag": "hr"
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**2. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)**　⭐ 10,417\nanarlog 是一款开源、本地优先的 AI 会议笔记桌面应用，用 Rust 和 GPUI 原生开发。它不依赖会议机器人，录音转写和笔记都保存在本地 SQLite 中，并支持自带 API Key（BYOK），让用户自己选择大模型。适合注重隐私的团队或个人开会时自动生成纪要，例如远程周会结束后直接得到结构化待办事项，数据不出本机。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 fastrepl ｜ 📅 更新 2026-12-18 ｜ 🏷 日榜 ｜ 🔗 [https://anarlog.so](https://anarlog.so)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   }
+  ]
  }
 }
