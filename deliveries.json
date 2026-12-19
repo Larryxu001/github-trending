@@ -35728,5 +35728,132 @@
     }
    }
   ]
+ },
+ "daily:2026-12-19": {
+  "status": "prepared",
+  "report": {
+   "date": "2026-12-19",
+   "new_count": 7,
+   "skipped": 335,
+   "categories": [
+    {
+     "name": "Agent 技能与插件",
+     "emoji": "🧩",
+     "items": [
+      {
+       "repo": "Leonxlnx/cinetic",
+       "url": "https://github.com/Leonxlnx/cinetic",
+       "owner": "Leonxlnx",
+       "stars": 3686,
+       "updated": "2026-12-16",
+       "lists": [
+        "daily",
+        "weekly"
+       ],
+       "desc": "Cinetic 是一个面向编码 Agent 的技能插件，让你用自然语言指挥 AI 生成电影级产品发布片和动态设计视频。它基于 Remotion 用代码渲染动画，解决传统剪辑软件门槛高、迭代慢的问题。比如你只需告诉 Claude Code「做一支 30 秒的 App 发布短片」，它就能自动写出动画代码并渲染成片。",
+       "site": "无"
+      }
+     ]
+    },
+    {
+     "name": "AI / 大模型",
+     "emoji": "🧠",
+     "items": [
+      {
+       "repo": "shiyu-coder/Kronos",
+       "url": "https://github.com/shiyu-coder/Kronos",
+       "owner": "shiyu-coder",
+       "stars": 50123,
+       "updated": "2026-04-13",
+       "lists": [
+        "daily",
+        "weekly"
+       ],
+       "desc": "Kronos 是一个专门面向金融市场的基座大模型，把行情、财报、新闻等金融数据当作一种「语言」来理解和生成。它解决的是通用大模型缺乏金融领域知识、难以直接用于量化分析和投研的问题。比如输入一段历史价格走势和财报文本，模型可辅助预测趋势或生成分析摘要，供研究员和量化团队参考。",
+       "site": "无"
+      },
+      {
+       "repo": "openvinotoolkit/openvino",
+       "url": "https://github.com/openvinotoolkit/openvino",
+       "owner": "openvinotoolkit",
+       "stars": 13719,
+       "updated": "2026-12-03",
+       "lists": [
+        "daily"
+       ],
+       "desc": "OpenVINO 是英特尔开源的一套 AI 推理优化与部署工具包，主要解决训练好的模型在真实设备上跑得慢、部署难的问题。它能把 PyTorch、TensorFlow 等框架的模型转换并优化，让它们在英特尔 CPU、集成显卡、NPU 等硬件上高效运行，还支持大语言模型和扩散模型。比如开发者可以用它把 Llama 模型部署到普通笔记本上做本地推理，无需昂贵 GPU。",
+       "site": "https://docs.openvino.ai"
+      }
+     ]
+    },
+    {
+     "name": "开发工具与框架",
+     "emoji": "🛠",
+     "items": [
+      {
+       "repo": "NVIDIA/physicsnemo",
+       "url": "https://github.com/NVIDIA/physicsnemo",
+       "owner": "NVIDIA",
+       "stars": 3755,
+       "updated": "2026-12-18",
+       "lists": [
+        "daily"
+       ],
+       "desc": "PhysicsNeMo 是英伟达开源的物理 AI 框架，帮助研究人员和工程师用深度学习求解流体、结构等物理问题。它把 PyTorch 与 GPU 加速的物理仿真结合起来，让用户能训练、部署物理感知模型，比如预测飞机周围的气流或桥梁受力，从而加速传统 CFD 和工程仿真。",
+       "site": "https://developer.nvidia.com/physicsnemo"
+      }
+     ]
+    },
+    {
+     "name": "数据 / 数据库",
+     "emoji": "💾",
+     "items": [
+      {
+       "repo": "unitycatalog/unitycatalog",
+       "url": "https://github.com/unitycatalog/unitycatalog",
+       "owner": "unitycatalog",
+       "stars": 3872,
+       "updated": "2026-12-18",
+       "lists": [
+        "daily"
+       ],
+       "desc": "Unity Catalog 是一个开源的多模态数据与 AI 资产目录，用来统一管理数据表、文件、模型等资产及其权限。它解决了不同数据引擎（如 Spark、Iceberg、Delta Lake）各自维护目录、元数据割裂的问题，让团队可以用同一套接口发现、授权和治理数据。例如，数据工程师在 Spark 中建表后，分析师可直接通过 REST 接口查询该表并申请访问权限。",
+       "site": "https://unitycatalog.io/"
+      }
+     ]
+    },
+    {
+     "name": "移动 / 桌面应用",
+     "emoji": "📱",
+     "items": [
+      {
+       "repo": "Ray-lea/Argus",
+       "url": "https://github.com/Ray-lea/Argus",
+       "owner": "Ray-lea",
+       "stars": 25890,
+       "updated": "2026-12-18",
+       "lists": [
+        "weekly"
+       ],
+       "desc": "Argus 是一款用 Rust 和 GPUI 打造的现代 Windows 任务管理器，用来替代系统自带的任务管理器。它能实时查看进程、CPU、内存、磁盘和网络占用，界面更清爽、响应更快，适合想深入了解电脑运行状况的用户。比如某个程序卡死时，你可以快速定位并结束它，还能按资源占用排序找出偷偷吃内存的进程。",
+       "site": "https://argustask.com"
+      },
+      {
+       "repo": "fastrepl/anarlog",
+       "url": "https://github.com/fastrepl/anarlog",
+       "owner": "fastrepl",
+       "stars": 10417,
+       "updated": "2026-12-18",
+       "lists": [
+        "daily"
+       ],
+       "desc": "anarlog 是一款开源、本地优先的 AI 会议笔记桌面应用，用 Rust 和 GPUI 原生开发。它不依赖会议机器人，录音转写和笔记都保存在本地 SQLite 中，并支持自带 API Key（BYOK），让用户自己选择大模型。适合注重隐私的团队或个人开会时自动生成纪要，例如远程周会结束后直接得到结构化待办事项，数据不出本机。",
+       "site": "https://anarlog.so"
+      }
+     ]
+    }
+   ],
+   "kind": "daily"
+  }
  }
 }
