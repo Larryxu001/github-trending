@@ -35730,7 +35730,7 @@
   ]
  },
  "daily:2026-12-19": {
-  "status": "sending",
+  "status": "prepared",
   "report": {
    "date": "2026-12-19",
    "new_count": 7,
@@ -35904,7 +35904,11 @@
       ]
      }
     },
-    "status": "sending"
+    "status": "sent",
+    "receipt": {
+     "code": 0,
+     "confirmed_at": "2026-12-19T08:01:49.868983+08:00"
+    }
    },
    {
     "message": {
