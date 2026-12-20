@@ -95,7 +95,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-10-07T10:00:10.890893+08:00",
-   "last_seen": "2026-12-20T20:00:46.089267+08:00"
+   "last_seen": "2026-12-20T23:00:53.428947+08:00"
   },
   "heygen-com/hyperframes": {
    "repo": "heygen-com/hyperframes",
@@ -210,7 +210,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-10-07T10:00:13.945480+08:00",
-   "last_seen": "2026-12-20T20:00:46.089307+08:00"
+   "last_seen": "2026-12-20T23:00:51.022136+08:00"
   },
   "affaan-m/ECC": {
    "repo": "affaan-m/ECC",
@@ -725,7 +725,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-10-07T10:00:27.897372+08:00",
-   "last_seen": "2026-12-20T20:00:46.089263+08:00"
+   "last_seen": "2026-12-20T23:00:48.558824+08:00"
   },
   "Panniantong/Agent-Reach": {
    "repo": "Panniantong/Agent-Reach",
@@ -1206,7 +1206,7 @@
     "monthly",
     "weekly"
    ],
-   "stars": 124206,
+   "stars": 130912,
    "owner": "debpalash",
    "homepage": "https://voicestudio.sh",
    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
@@ -1232,10 +1232,10 @@
     "voicestudio",
     "workflow"
    ],
-   "updated": "2026-12-06",
-   "metadata_date": "2026-12-07",
+   "updated": "2026-12-20",
+   "metadata_date": "2026-12-20",
    "first_seen": "2026-10-08T19:08:02.537479+08:00",
-   "last_seen": "2026-12-07T05:00:40.179347+08:00"
+   "last_seen": "2026-12-20T23:00:52.928827+08:00"
   },
   "storytold/artcraft": {
    "repo": "storytold/artcraft",
@@ -1335,7 +1335,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-10-09T19:07:07.458382+08:00",
-   "last_seen": "2026-12-20T20:00:46.089287+08:00"
+   "last_seen": "2026-12-20T23:00:48.558830+08:00"
   },
   "Robbyant/lingbot-map": {
    "repo": "Robbyant/lingbot-map",
@@ -1931,7 +1931,7 @@
    "updated": "2026-11-20",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-10-14T20:38:20.599871+08:00",
-   "last_seen": "2026-12-20T20:00:46.089273+08:00"
+   "last_seen": "2026-12-20T23:00:50.211072+08:00"
   },
   "ifixai-ai/iFixAi": {
    "repo": "ifixai-ai/iFixAi",
@@ -2152,7 +2152,7 @@
    "updated": "2026-12-18",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-10-15T20:00:43.272751+08:00",
-   "last_seen": "2026-12-20T20:00:46.089327+08:00"
+   "last_seen": "2026-12-20T23:00:53.428976+08:00"
   },
   "ruvnet/ruflo": {
    "repo": "ruvnet/ruflo",
@@ -2432,7 +2432,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-10-17T20:00:41.381272+08:00",
-   "last_seen": "2026-12-20T20:00:46.089280+08:00"
+   "last_seen": "2026-12-20T23:00:48.558796+08:00"
   },
   "anomalyco/opencode": {
    "repo": "anomalyco/opencode",
@@ -2606,7 +2606,7 @@
    "updated": "2026-04-13",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-10-19T20:00:45.452575+08:00",
-   "last_seen": "2026-12-20T20:00:46.089304+08:00"
+   "last_seen": "2026-12-20T23:00:52.620737+08:00"
   },
   "Graphify-Labs/graphify": {
    "repo": "Graphify-Labs/graphify",
@@ -2681,7 +2681,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-10-20T20:00:46.108910+08:00",
-   "last_seen": "2026-12-20T20:00:46.089255+08:00"
+   "last_seen": "2026-12-20T23:00:48.558818+08:00"
   },
   "vllm-project/vllm": {
    "repo": "vllm-project/vllm",
@@ -2996,7 +2996,7 @@
    "lists": [
     "daily"
    ],
-   "stars": 8204,
+   "stars": 12779,
    "owner": "SnailSploit",
    "homepage": "",
    "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
@@ -3009,10 +3009,10 @@
     "redteam-tools",
     "skills"
    ],
-   "updated": "2026-10-12",
-   "metadata_date": "2026-10-24",
+   "updated": "2026-11-17",
+   "metadata_date": "2026-12-20",
    "first_seen": "2026-10-23T19:15:32.789833+08:00",
-   "last_seen": "2026-10-24T18:34:32.617006+08:00"
+   "last_seen": "2026-12-20T23:00:50.521989+08:00"
   },
   "OpenBMB/VoxCPM": {
    "repo": "OpenBMB/VoxCPM",
@@ -3755,7 +3755,7 @@
    "updated": "2026-12-17",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-10-30T20:00:43.316395+08:00",
-   "last_seen": "2026-12-20T20:00:46.089320+08:00"
+   "last_seen": "2026-12-20T23:00:52.620767+08:00"
   },
   "lightpanda-io/browser": {
    "repo": "lightpanda-io/browser",
@@ -4274,7 +4274,7 @@
    "updated": "2026-11-28",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-11-02T20:00:54.939094+08:00",
-   "last_seen": "2026-12-20T20:00:46.089293+08:00"
+   "last_seen": "2026-12-20T23:00:48.558811+08:00"
   },
   "floci-io/floci": {
    "repo": "floci-io/floci",
@@ -5804,7 +5804,7 @@
     "daily",
     "weekly"
    ],
-   "stars": 22556,
+   "stars": 23188,
    "owner": "ag-ui-protocol",
    "homepage": "https://ag-ui.com",
    "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
@@ -5816,10 +5816,10 @@
     "agentic-workflow",
     "ai-agents"
    ],
-   "updated": "2026-12-03",
-   "metadata_date": "2026-12-04",
+   "updated": "2026-12-20",
+   "metadata_date": "2026-12-20",
    "first_seen": "2026-11-14T21:13:30.265028+08:00",
-   "last_seen": "2026-12-04T17:00:45.258910+08:00"
+   "last_seen": "2026-12-20T23:00:47.285817+08:00"
   },
   "Tencent/LoopForge": {
    "repo": "Tencent/LoopForge",
@@ -5900,7 +5900,7 @@
    "updated": "2026-12-16",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-11-15T23:00:45.013188+08:00",
-   "last_seen": "2026-12-20T20:00:46.089300+08:00"
+   "last_seen": "2026-12-20T23:00:51.022160+08:00"
   },
   "ggml-org/ggml": {
    "repo": "ggml-org/ggml",
@@ -5953,7 +5953,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-11-15T23:00:46.542393+08:00",
-   "last_seen": "2026-12-20T20:00:46.089253+08:00"
+   "last_seen": "2026-12-20T23:00:47.003639+08:00"
   },
   "NVIDIA/SkillEvaluator": {
    "repo": "NVIDIA/SkillEvaluator",
@@ -6082,7 +6082,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-11-16T23:00:45.388370+08:00",
-   "last_seen": "2026-12-20T20:00:46.089265+08:00"
+   "last_seen": "2026-12-20T23:00:47.786003+08:00"
   },
   "google-research/paper-orchestra": {
    "repo": "google-research/paper-orchestra",
@@ -6160,7 +6160,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-11-16T23:00:49.023924+08:00",
-   "last_seen": "2026-12-20T20:00:46.089331+08:00"
+   "last_seen": "2026-12-20T23:00:53.429001+08:00"
   },
   "jingyaogong/minimind": {
    "repo": "jingyaogong/minimind",
@@ -6989,7 +6989,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-12-04T20:00:49.259122+08:00",
-   "last_seen": "2026-12-20T20:00:46.089313+08:00"
+   "last_seen": "2026-12-20T23:00:51.022182+08:00"
   },
   "Infisical/infisical": {
    "repo": "Infisical/infisical",
@@ -7067,7 +7067,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-12-04T20:00:55.615820+08:00",
-   "last_seen": "2026-12-20T20:00:46.089340+08:00"
+   "last_seen": "2026-12-20T23:00:53.428993+08:00"
   },
   "BitterSecurity/Decepticon": {
    "repo": "BitterSecurity/Decepticon",
@@ -7097,7 +7097,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-12-05T11:00:39.859317+08:00",
-   "last_seen": "2026-12-20T20:00:46.089240+08:00"
+   "last_seen": "2026-12-20T23:00:47.003620+08:00"
   },
   "jundot/omlx": {
    "repo": "jundot/omlx",
@@ -7316,7 +7316,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-12-07T20:00:42.797402+08:00",
-   "last_seen": "2026-12-20T20:00:46.089291+08:00"
+   "last_seen": "2026-12-20T23:00:51.022153+08:00"
   },
   "lukasz-madon/awesome-remote-job": {
    "repo": "lukasz-madon/awesome-remote-job",
@@ -7763,7 +7763,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-12-09T20:00:47.537777+08:00",
-   "last_seen": "2026-12-20T20:00:46.089285+08:00"
+   "last_seen": "2026-12-20T23:00:51.864714+08:00"
   },
   "ethanplusai/sellbird": {
    "repo": "ethanplusai/sellbird",
@@ -7892,7 +7892,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-12-10T20:00:46.430277+08:00",
-   "last_seen": "2026-12-20T20:00:46.089244+08:00"
+   "last_seen": "2026-12-20T23:00:47.003626+08:00"
   },
   "forcedotcom/sf-skills": {
    "repo": "forcedotcom/sf-skills",
@@ -7940,7 +7940,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-12-10T20:00:51.610875+08:00",
-   "last_seen": "2026-12-20T20:00:46.089298+08:00"
+   "last_seen": "2026-12-20T23:00:51.022175+08:00"
   },
   "zed-industries/gpui": {
    "repo": "zed-industries/gpui",
@@ -8259,7 +8259,7 @@
    "updated": "2026-12-18",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-12-12T20:00:43.650977+08:00",
-   "last_seen": "2026-12-20T20:00:46.089250+08:00"
+   "last_seen": "2026-12-20T23:00:47.785973+08:00"
   },
   "KeygraphHQ/shannon": {
    "repo": "KeygraphHQ/shannon",
@@ -8345,9 +8345,10 @@
   "abhinavxd/libredesk": {
    "repo": "abhinavxd/libredesk",
    "lists": [
-    "daily"
+    "daily",
+    "weekly"
    ],
-   "stars": 4806,
+   "stars": 5515,
    "owner": "abhinavxd",
    "homepage": "https://libredesk.io",
    "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
@@ -8372,10 +8373,10 @@
     "vue",
     "zendesk"
    ],
-   "updated": "2026-12-14",
-   "metadata_date": "2026-12-15",
+   "updated": "2026-12-20",
+   "metadata_date": "2026-12-20",
    "first_seen": "2026-12-13T20:00:45.546978+08:00",
-   "last_seen": "2026-12-15T17:00:41.849097+08:00"
+   "last_seen": "2026-12-20T23:00:49.710936+08:00"
   },
   "horizon-rust/horizon": {
    "repo": "horizon-rust/horizon",
@@ -8563,7 +8564,7 @@
    "updated": "2026-12-18",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-12-15T20:00:58.669505+08:00",
-   "last_seen": "2026-12-20T20:00:46.089258+08:00"
+   "last_seen": "2026-12-20T23:00:47.003635+08:00"
   },
   "shanraisshan/claude-code-best-practice": {
    "repo": "shanraisshan/claude-code-best-practice",
@@ -8601,7 +8602,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-12-16T20:00:44.074687+08:00",
-   "last_seen": "2026-12-20T20:00:46.089270+08:00"
+   "last_seen": "2026-12-20T23:00:47.003646+08:00"
   },
   "Zaneris/passenger": {
    "repo": "Zaneris/passenger",
@@ -8747,7 +8748,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-12-16T20:00:57.022664+08:00",
-   "last_seen": "2026-12-20T20:00:46.089336+08:00"
+   "last_seen": "2026-12-20T23:00:53.428985+08:00"
   },
   "google-gemini/gemini-skills": {
    "repo": "google-gemini/gemini-skills",
@@ -8768,7 +8769,7 @@
    "updated": "2026-12-18",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-12-17T20:00:47.467493+08:00",
-   "last_seen": "2026-12-20T20:00:46.089311+08:00"
+   "last_seen": "2026-12-20T23:00:51.022106+08:00"
   },
   "commaai/openpilot": {
    "repo": "commaai/openpilot",
@@ -8812,7 +8813,7 @@
    "updated": "2026-12-16",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-12-18T20:00:55.365424+08:00",
-   "last_seen": "2026-12-20T20:00:46.089247+08:00"
+   "last_seen": "2026-12-20T23:00:47.003642+08:00"
   },
   "Ray-lea/Argus": {
    "repo": "Ray-lea/Argus",
@@ -8836,7 +8837,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-12-18T20:00:57.085924+08:00",
-   "last_seen": "2026-12-20T20:00:46.089278+08:00"
+   "last_seen": "2026-12-20T23:00:48.558766+08:00"
   },
   "unitycatalog/unitycatalog": {
    "repo": "unitycatalog/unitycatalog",
@@ -8889,7 +8890,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-12-18T20:01:00.706552+08:00",
-   "last_seen": "2026-12-20T20:00:46.089282+08:00"
+   "last_seen": "2026-12-20T23:00:51.022144+08:00"
   },
   "NVIDIA/physicsnemo": {
    "repo": "NVIDIA/physicsnemo",
@@ -8940,7 +8941,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-12-19T20:00:42.774707+08:00",
-   "last_seen": "2026-12-20T20:00:46.089223+08:00"
+   "last_seen": "2026-12-20T23:00:47.003598+08:00"
   },
   "HiveForensics-AI/knolo-core": {
    "repo": "HiveForensics-AI/knolo-core",
@@ -8974,7 +8975,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-12-19T20:00:44.352755+08:00",
-   "last_seen": "2026-12-20T20:00:46.089260+08:00"
+   "last_seen": "2026-12-20T23:00:47.003631+08:00"
   },
   "antirez/ds4": {
    "repo": "antirez/ds4",
@@ -8990,7 +8991,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-12-19T20:00:45.127652+08:00",
-   "last_seen": "2026-12-20T20:00:46.089295+08:00"
+   "last_seen": "2026-12-20T23:00:48.558804+08:00"
   },
   "0x4m4/hexstrike-ai": {
    "repo": "0x4m4/hexstrike-ai",
@@ -9086,7 +9087,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-20",
    "first_seen": "2026-12-19T20:00:47.534738+08:00",
-   "last_seen": "2026-12-20T20:00:46.089316+08:00"
+   "last_seen": "2026-12-20T23:00:51.022168+08:00"
   },
   "HKUDS/Vibe-Trading": {
    "repo": "HKUDS/Vibe-Trading",
@@ -9114,12 +9115,103 @@
    "metadata_date": "2026-12-20",
    "first_seen": "2026-12-19T20:00:48.325830+08:00",
    "last_seen": "2026-12-20T20:00:46.089322+08:00"
+  },
+  "1jehuang/jcode": {
+   "repo": "1jehuang/jcode",
+   "lists": [
+    "daily"
+   ],
+   "stars": 22901,
+   "owner": "1jehuang",
+   "homepage": "https://jcode.sh",
+   "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+   "language": "Rust",
+   "topics": [
+    "ai",
+    "ai-agent",
+    "ai-coding-agent",
+    "claude",
+    "cli",
+    "coding-agent",
+    "llm",
+    "mcp",
+    "openai",
+    "rust",
+    "terminal",
+    "tui"
+   ],
+   "updated": "2026-12-20",
+   "metadata_date": "2026-12-20",
+   "first_seen": "2026-12-20T23:00:48.058626+08:00",
+   "last_seen": "2026-12-20T23:00:48.058638+08:00"
+  },
+  "google-research/harness2": {
+   "repo": "google-research/harness2",
+   "lists": [
+    "daily"
+   ],
+   "stars": 30636,
+   "owner": "google-research",
+   "homepage": "",
+   "description": "",
+   "language": "Python",
+   "topics": [],
+   "updated": "2026-11-02",
+   "metadata_date": "2026-12-20",
+   "first_seen": "2026-12-20T23:00:48.880393+08:00",
+   "last_seen": "2026-12-20T23:00:48.880405+08:00"
+  },
+  "openhackai/OpenHack": {
+   "repo": "openhackai/OpenHack",
+   "lists": [
+    "daily"
+   ],
+   "stars": 2497,
+   "owner": "openhackai",
+   "homepage": "https://openhack.com",
+   "description": "The #1 Open Source Pentest Harness",
+   "language": "TypeScript",
+   "topics": [
+    "agents",
+    "ai",
+    "cybersecurity",
+    "hacking",
+    "llm",
+    "pentest",
+    "sast",
+    "security"
+   ],
+   "updated": "2026-12-20",
+   "metadata_date": "2026-12-20",
+   "first_seen": "2026-12-20T23:00:51.364556+08:00",
+   "last_seen": "2026-12-20T23:00:51.364567+08:00"
+  },
+  "ZigZagBoi1/V14.00-v14.23-Research": {
+   "repo": "ZigZagBoi1/V14.00-v14.23-Research",
+   "lists": [
+    "daily"
+   ],
+   "stars": 863,
+   "owner": "ZigZagBoi1",
+   "homepage": "http://paypal.me/salwanstudios",
+   "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+   "language": "Assembly",
+   "topics": [
+    "ps5",
+    "ps5-homebrew",
+    "ps5-jailbreak",
+    "ps5-tools"
+   ],
+   "updated": "2026-12-19",
+   "metadata_date": "2026-12-20",
+   "first_seen": "2026-12-20T23:00:52.120617+08:00",
+   "last_seen": "2026-12-20T23:00:52.120628+08:00"
   }
  },
- "last_collected": "2026-12-20T20:00:46.089343+08:00",
+ "last_collected": "2026-12-20T23:00:53.429010+08:00",
  "list_counts": {
   "daily": 14,
-  "weekly": 16,
-  "monthly": 18
+  "weekly": 15,
+  "monthly": 17
  }
 }
