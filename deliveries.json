@@ -36860,7 +36860,7 @@
   ]
  },
  "daily:2026-12-21": {
-  "status": "prepared",
+  "status": "sending",
   "report": {
    "date": "2026-12-21",
    "new_count": 5,
@@ -36946,6 +36946,194 @@
     }
    ],
    "kind": "daily"
-  }
+  },
+  "cards": [
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "indigo",
+       "title": {
+        "tag": "plain_text",
+        "content": "📊 GitHub Trending 日报"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "2026-12-21 ｜ 今日新项目 5 个 ｜ 3 个分类 ｜ 30 天去重跳过 348 个"
+        }
+       },
+       {
+        "tag": "action",
+        "actions": [
+         {
+          "tag": "button",
+          "text": {
+           "tag": "plain_text",
+           "content": "🎨 查看完整精美网页版报告"
+          },
+          "type": "primary",
+          "url": "https://larryxu001.github.io/github-trending/2026/2026-12-21/index.html"
+         }
+        ]
+       },
+       {
+        "tag": "note",
+        "elements": [
+         {
+          "tag": "plain_text",
+          "content": "共 4 张卡片，按分类浏览"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "status": "sending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "blue",
+       "title": {
+        "tag": "plain_text",
+        "content": "🤖 Agent 基础设施与框架 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [1jehuang/jcode](https://github.com/1jehuang/jcode)**　⭐ 22,954\njcode 是一个用 Rust 编写的高性能编码智能体（coding agent）运行框架，面向需要同时调度多个 AI 智能体协作的重度开发场景。它在终端里以 TUI 形式运行，可接入 Claude、OpenAI 等大模型，并支持 MCP 工具协议，让智能体读写代码、执行命令。相比脚本拼凑的方案，它更强调速度与并发，适合让多个智能体并行处理重构、测试、代码审查等任务。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 1jehuang ｜ 📅 更新 2026-12-20 ｜ 🏷 日榜 ｜ 🔗 [https://jcode.sh](https://jcode.sh)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "carmine",
+       "title": {
+        "tag": "plain_text",
+        "content": "🧠 AI / 大模型 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [google-research/harness2](https://github.com/google-research/harness2)**　⭐ 30,734\nharness2 是 Google Research 开源的 LLM 评测与实验框架，用来把模型、提示词、工具调用和评分规则组合成可复现的测试流程。它解决的是大模型效果难以统一衡量、实验代码零散的问题，适合做基准测试、A/B 对比和回归验证。例如，你可以用它批量跑同一套问答题，比较两个模型版本的准确率与稳定性。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 google-research ｜ 📅 更新 2026-11-02 ｜ 🏷 日榜 ｜ 🔗 无"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "red",
+       "title": {
+        "tag": "plain_text",
+        "content": "🔐 安全 · 3 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red)**　⭐ 12,831\nClaude-Red 是一个面向 Claude 技能系统的攻击性安全技能库，每个技能都是一个结构化的 SKILL.md 文件，为 Claude 注入针对特定攻击面的专家级方法论，覆盖 SQL 注入、shellcode、EDR 规避、漏洞开发等方向。它解决的是安全研究人员在红队测试中缺乏系统化 AI 辅助知识的问题，让 Claude 能按标准流程给出专业建议。例如做 SQL 注入测试时，加载对应技能后 Claude 会按实战方法论引导你完成探测与利用。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 SnailSploit ｜ 📅 更新 2026-11-17 ｜ 🏷 日榜 ｜ 🔗 无"
+        }
+       },
+       {
+        "tag": "hr"
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**2. [openhackai/OpenHack](https://github.com/openhackai/OpenHack)**　⭐ 2,668\nOpenHack 是一个开源的渗透测试 AI 代理框架，把大语言模型接入安全测试流程，让 AI 自动完成侦察、漏洞扫描和代码审计等任务。它解决了传统渗透测试依赖人工、耗时长、门槛高的问题，安全团队可以用它快速发现 Web 应用或代码库中的潜在漏洞，例如自动分析源码找出注入风险并生成验证思路。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 openhackai ｜ 📅 更新 2026-12-20 ｜ 🏷 日榜 ｜ 🔗 [https://openhack.com](https://openhack.com)"
+        }
+       },
+       {
+        "tag": "hr"
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**3. [ZigZagBoi1/V14.00-v14.23-Research](https://github.com/ZigZagBoi1/V14.00-v14.23-Research)**　⭐ 897\n这是一个面向 PS5 主机 14.00 至 14.23 固件的开源越狱研究项目，用汇编语言实现了完整的内核读写（Kernel R/W）能力。它解决的是研究者在这些固件版本上无法直接读写内核内存的问题，让玩家和开发者可以自行克隆代码、编译构建越狱工具，用于探索系统底层、运行自制程序或开展安全研究。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 ZigZagBoi1 ｜ 📅 更新 2026-12-19 ｜ 🏷 日榜 ｜ 🔗 [http://paypal.me/salwanstudios](http://paypal.me/salwanstudios)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   }
+  ]
  }
 }
