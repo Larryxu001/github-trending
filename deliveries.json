@@ -37151,5 +37151,36 @@
     }
    }
   ]
+ },
+ "weekly:2026-12-21": {
+  "status": "prepared",
+  "report": {
+   "date": "2026-12-21",
+   "new_count": 1,
+   "skipped": 0,
+   "categories": [
+    {
+     "name": "开发工具与框架",
+     "emoji": "🛠",
+     "items": [
+      {
+       "repo": "heygen-com/hyperframes",
+       "url": "https://github.com/heygen-com/hyperframes",
+       "owner": "heygen-com",
+       "stars": 102468,
+       "updated": "2026-12-14",
+       "lists": [],
+       "desc": "HyperFrames 是 HeyGen 开源的 AI 视频编辑器与渲染框架：用 HTML、CSS、JavaScript 和可定位动画描述画面，再确定性地渲染成 MP4，无需 React。它既能让 Claude Code、Codex 等编码智能体或 CLI 直接生成和修改视频，也提供 Studio 网页/桌面应用，支持剪辑自有素材、加字幕、重制任意视频，适合做产品发布片、解说视频和动态图形。",
+       "site": "https://hyperframes.studio",
+       "note": "",
+       "tags": []
+      }
+     ]
+    }
+   ],
+   "kind": "weekly",
+   "period_start": "2026-12-14",
+   "period_end": "2026-12-21"
+  }
  }
 }
