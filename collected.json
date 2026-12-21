@@ -95,7 +95,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-10-07T10:00:10.890893+08:00",
-   "last_seen": "2026-12-21T17:00:47.811256+08:00"
+   "last_seen": "2026-12-21T20:00:58.260096+08:00"
   },
   "heygen-com/hyperframes": {
    "repo": "heygen-com/hyperframes",
@@ -210,7 +210,7 @@
    "updated": "2026-12-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-10-07T10:00:13.945480+08:00",
-   "last_seen": "2026-12-21T17:00:47.811235+08:00"
+   "last_seen": "2026-12-21T20:00:59.108741+08:00"
   },
   "affaan-m/ECC": {
    "repo": "affaan-m/ECC",
@@ -219,7 +219,7 @@
     "monthly",
     "weekly"
    ],
-   "stars": 306306,
+   "stars": 325997,
    "owner": "affaan-m",
    "homepage": "https://ecc.tools",
    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
@@ -234,10 +234,10 @@
     "mcp",
     "productivity"
    ],
-   "updated": "2026-11-17",
-   "metadata_date": "2026-11-19",
+   "updated": "2026-12-21",
+   "metadata_date": "2026-12-21",
    "first_seen": "2026-10-07T10:00:14.676963+08:00",
-   "last_seen": "2026-11-19T19:18:36.292924+08:00"
+   "last_seen": "2026-12-21T20:00:58.608581+08:00"
   },
   "boykopovar/AnyPS5": {
    "repo": "boykopovar/AnyPS5",
@@ -725,7 +725,7 @@
    "updated": "2026-12-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-10-07T10:00:27.897372+08:00",
-   "last_seen": "2026-12-21T17:00:47.811222+08:00"
+   "last_seen": "2026-12-21T20:01:00.807606+08:00"
   },
   "Panniantong/Agent-Reach": {
    "repo": "Panniantong/Agent-Reach",
@@ -1235,7 +1235,7 @@
    "updated": "2026-12-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-10-08T19:08:02.537479+08:00",
-   "last_seen": "2026-12-21T17:00:47.811251+08:00"
+   "last_seen": "2026-12-21T20:00:54.793877+08:00"
   },
   "storytold/artcraft": {
    "repo": "storytold/artcraft",
@@ -1335,7 +1335,7 @@
    "updated": "2026-12-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-10-09T19:07:07.458382+08:00",
-   "last_seen": "2026-12-21T17:00:47.811224+08:00"
+   "last_seen": "2026-12-21T20:00:55.644612+08:00"
   },
   "Robbyant/lingbot-map": {
    "repo": "Robbyant/lingbot-map",
@@ -1931,7 +1931,7 @@
    "updated": "2026-11-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-10-14T20:38:20.599871+08:00",
-   "last_seen": "2026-12-21T17:00:47.811230+08:00"
+   "last_seen": "2026-12-21T20:00:58.260125+08:00"
   },
   "ifixai-ai/iFixAi": {
    "repo": "ifixai-ai/iFixAi",
@@ -2152,7 +2152,7 @@
    "updated": "2026-12-18",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-10-15T20:00:43.272751+08:00",
-   "last_seen": "2026-12-21T17:00:47.811258+08:00"
+   "last_seen": "2026-12-21T20:01:01.650144+08:00"
   },
   "ruvnet/ruflo": {
    "repo": "ruvnet/ruflo",
@@ -2432,7 +2432,7 @@
    "updated": "2026-12-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-10-17T20:00:41.381272+08:00",
-   "last_seen": "2026-12-21T17:00:47.811214+08:00"
+   "last_seen": "2026-12-21T20:00:54.793892+08:00"
   },
   "anomalyco/opencode": {
    "repo": "anomalyco/opencode",
@@ -2681,7 +2681,7 @@
    "updated": "2026-12-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-10-20T20:00:46.108910+08:00",
-   "last_seen": "2026-12-21T17:00:47.811220+08:00"
+   "last_seen": "2026-12-21T20:00:54.793825+08:00"
   },
   "vllm-project/vllm": {
    "repo": "vllm-project/vllm",
@@ -3755,7 +3755,7 @@
    "updated": "2026-12-17",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-10-30T20:00:43.316395+08:00",
-   "last_seen": "2026-12-21T17:00:47.811255+08:00"
+   "last_seen": "2026-12-21T20:01:00.807644+08:00"
   },
   "lightpanda-io/browser": {
    "repo": "lightpanda-io/browser",
@@ -4274,7 +4274,7 @@
    "updated": "2026-11-28",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-11-02T20:00:54.939094+08:00",
-   "last_seen": "2026-12-21T17:00:47.811218+08:00"
+   "last_seen": "2026-12-21T20:00:54.793874+08:00"
   },
   "floci-io/floci": {
    "repo": "floci-io/floci",
@@ -4496,7 +4496,7 @@
    "lists": [
     "daily"
    ],
-   "stars": 2911,
+   "stars": 5377,
    "owner": "scenario-labs",
    "homepage": "https://www.skills.sh/scenario-labs/skills",
    "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
@@ -4523,10 +4523,10 @@
     "video-generation",
     "zbrush"
    ],
-   "updated": "2026-11-05",
-   "metadata_date": "2026-11-06",
+   "updated": "2026-12-20",
+   "metadata_date": "2026-12-21",
    "first_seen": "2026-11-04T20:00:51.537666+08:00",
-   "last_seen": "2026-11-06T18:34:55.944327+08:00"
+   "last_seen": "2026-12-21T20:00:57.759955+08:00"
   },
   "calesthio/OpenMontage": {
    "repo": "calesthio/OpenMontage",
@@ -5226,7 +5226,7 @@
     "monthly",
     "weekly"
    ],
-   "stars": 76856,
+   "stars": 77850,
    "owner": "ZhuLinsen",
    "homepage": "https://dsa.zhulinsen.tech",
    "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
@@ -5235,15 +5235,23 @@
     "a-stock",
     "ai-agent",
     "aigc",
+    "desktop-app",
+    "electron",
+    "equity-research",
+    "hk-stock",
     "llm",
+    "mcp",
     "quant",
     "quantitative-finance",
-    "quantitative-trading"
+    "quantitative-trading",
+    "stock-analysis",
+    "taiwan-stock",
+    "us-stock"
    ],
-   "updated": "2026-12-08",
-   "metadata_date": "2026-12-09",
+   "updated": "2026-12-20",
+   "metadata_date": "2026-12-21",
    "first_seen": "2026-11-09T20:00:48.299793+08:00",
-   "last_seen": "2026-12-09T17:00:44.619478+08:00"
+   "last_seen": "2026-12-21T20:01:01.150003+08:00"
   },
   "homeassistant-ai/ha-mcp": {
    "repo": "homeassistant-ai/ha-mcp",
@@ -5900,7 +5908,7 @@
    "updated": "2026-12-16",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-11-15T23:00:45.013188+08:00",
-   "last_seen": "2026-12-21T17:00:47.811241+08:00"
+   "last_seen": "2026-12-21T20:00:59.108757+08:00"
   },
   "ggml-org/ggml": {
    "repo": "ggml-org/ggml",
@@ -5953,7 +5961,7 @@
    "updated": "2026-12-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-11-15T23:00:46.542393+08:00",
-   "last_seen": "2026-12-21T17:00:47.811197+08:00"
+   "last_seen": "2026-12-21T20:00:54.793864+08:00"
   },
   "NVIDIA/SkillEvaluator": {
    "repo": "NVIDIA/SkillEvaluator",
@@ -6082,7 +6090,7 @@
    "updated": "2026-12-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-11-16T23:00:45.388370+08:00",
-   "last_seen": "2026-12-21T17:00:47.811208+08:00"
+   "last_seen": "2026-12-21T20:00:54.793883+08:00"
   },
   "google-research/paper-orchestra": {
    "repo": "google-research/paper-orchestra",
@@ -6160,7 +6168,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-11-16T23:00:49.023924+08:00",
-   "last_seen": "2026-12-21T17:00:47.811264+08:00"
+   "last_seen": "2026-12-21T20:01:01.650183+08:00"
   },
   "jingyaogong/minimind": {
    "repo": "jingyaogong/minimind",
@@ -6989,7 +6997,7 @@
    "updated": "2026-12-11",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-12-04T20:00:49.259122+08:00",
-   "last_seen": "2026-12-21T17:00:47.811246+08:00"
+   "last_seen": "2026-12-21T20:00:57.401884+08:00"
   },
   "Infisical/infisical": {
    "repo": "Infisical/infisical",
@@ -7067,7 +7075,7 @@
    "updated": "2026-12-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-12-04T20:00:55.615820+08:00",
-   "last_seen": "2026-12-21T17:00:47.811262+08:00"
+   "last_seen": "2026-12-21T20:01:01.650175+08:00"
   },
   "BitterSecurity/Decepticon": {
    "repo": "BitterSecurity/Decepticon",
@@ -7097,7 +7105,7 @@
    "updated": "2026-12-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-12-05T11:00:39.859317+08:00",
-   "last_seen": "2026-12-21T17:00:47.811186+08:00"
+   "last_seen": "2026-12-21T20:00:54.793844+08:00"
   },
   "jundot/omlx": {
    "repo": "jundot/omlx",
@@ -7316,7 +7324,7 @@
    "updated": "2026-12-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-12-07T20:00:42.797402+08:00",
-   "last_seen": "2026-12-21T17:00:47.811239+08:00"
+   "last_seen": "2026-12-21T20:00:59.108715+08:00"
   },
   "lukasz-madon/awesome-remote-job": {
    "repo": "lukasz-madon/awesome-remote-job",
@@ -7892,7 +7900,7 @@
    "updated": "2026-12-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-12-10T20:00:46.430277+08:00",
-   "last_seen": "2026-12-21T17:00:47.811190+08:00"
+   "last_seen": "2026-12-21T20:00:54.793850+08:00"
   },
   "forcedotcom/sf-skills": {
    "repo": "forcedotcom/sf-skills",
@@ -7940,7 +7948,7 @@
    "updated": "2026-12-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-12-10T20:00:51.610875+08:00",
-   "last_seen": "2026-12-21T17:00:47.811244+08:00"
+   "last_seen": "2026-12-21T20:00:59.108752+08:00"
   },
   "zed-industries/gpui": {
    "repo": "zed-industries/gpui",
@@ -8259,7 +8267,7 @@
    "updated": "2026-12-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-12-12T20:00:43.650977+08:00",
-   "last_seen": "2026-12-21T17:00:47.811206+08:00"
+   "last_seen": "2026-12-21T20:00:54.793880+08:00"
   },
   "KeygraphHQ/shannon": {
    "repo": "KeygraphHQ/shannon",
@@ -8381,9 +8389,10 @@
   "horizon-rust/horizon": {
    "repo": "horizon-rust/horizon",
    "lists": [
-    "daily"
+    "daily",
+    "weekly"
    ],
-   "stars": 14667,
+   "stars": 15485,
    "owner": "horizon-rust",
    "homepage": "https://playhorizon.dev",
    "description": "Minecraft 26.3 rewritten in Rust.",
@@ -8400,10 +8409,10 @@
     "vulkan",
     "wgpu"
    ],
-   "updated": "2026-12-16",
-   "metadata_date": "2026-12-17",
+   "updated": "2026-12-21",
+   "metadata_date": "2026-12-21",
    "first_seen": "2026-12-14T20:00:46.673708+08:00",
-   "last_seen": "2026-12-17T17:00:46.743471+08:00"
+   "last_seen": "2026-12-21T20:01:00.307429+08:00"
   },
   "openai/skills": {
    "repo": "openai/skills",
@@ -8564,7 +8573,7 @@
    "updated": "2026-12-18",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-12-15T20:00:58.669505+08:00",
-   "last_seen": "2026-12-21T17:00:47.811195+08:00"
+   "last_seen": "2026-12-21T20:00:54.793857+08:00"
   },
   "shanraisshan/claude-code-best-practice": {
    "repo": "shanraisshan/claude-code-best-practice",
@@ -8602,7 +8611,7 @@
    "updated": "2026-12-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-12-16T20:00:44.074687+08:00",
-   "last_seen": "2026-12-21T17:00:47.811202+08:00"
+   "last_seen": "2026-12-21T20:00:54.793870+08:00"
   },
   "Zaneris/passenger": {
    "repo": "Zaneris/passenger",
@@ -8737,6 +8746,7 @@
   "MengTo/Skills": {
    "repo": "MengTo/Skills",
    "lists": [
+    "daily",
     "monthly"
    ],
    "stars": 11583,
@@ -8748,7 +8758,7 @@
    "updated": "2026-12-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-12-16T20:00:57.022664+08:00",
-   "last_seen": "2026-12-21T17:00:47.811260+08:00"
+   "last_seen": "2026-12-21T20:01:00.807651+08:00"
   },
   "google-gemini/gemini-skills": {
    "repo": "google-gemini/gemini-skills",
@@ -8769,7 +8779,7 @@
    "updated": "2026-12-18",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-12-17T20:00:47.467493+08:00",
-   "last_seen": "2026-12-21T17:00:47.811233+08:00"
+   "last_seen": "2026-12-21T20:00:55.644578+08:00"
   },
   "commaai/openpilot": {
    "repo": "commaai/openpilot",
@@ -8813,7 +8823,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-12-18T20:00:55.365424+08:00",
-   "last_seen": "2026-12-21T17:00:47.811200+08:00"
+   "last_seen": "2026-12-21T20:00:54.793853+08:00"
   },
   "Ray-lea/Argus": {
    "repo": "Ray-lea/Argus",
@@ -8837,7 +8847,7 @@
    "updated": "2026-12-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-12-18T20:00:57.085924+08:00",
-   "last_seen": "2026-12-21T17:00:47.811212+08:00"
+   "last_seen": "2026-12-21T20:00:54.793889+08:00"
   },
   "unitycatalog/unitycatalog": {
    "repo": "unitycatalog/unitycatalog",
@@ -8865,7 +8875,8 @@
   "fastrepl/anarlog": {
    "repo": "fastrepl/anarlog",
    "lists": [
-    "daily"
+    "daily",
+    "weekly"
    ],
    "stars": 11525,
    "owner": "fastrepl",
@@ -8890,7 +8901,7 @@
    "updated": "2026-12-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-12-18T20:01:00.706552+08:00",
-   "last_seen": "2026-12-21T17:00:47.811237+08:00"
+   "last_seen": "2026-12-21T20:00:54.793886+08:00"
   },
   "NVIDIA/physicsnemo": {
    "repo": "NVIDIA/physicsnemo",
@@ -8941,7 +8952,7 @@
    "updated": "2026-12-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-12-19T20:00:42.774707+08:00",
-   "last_seen": "2026-12-21T17:00:47.811168+08:00"
+   "last_seen": "2026-12-21T20:00:54.793861+08:00"
   },
   "HiveForensics-AI/knolo-core": {
    "repo": "HiveForensics-AI/knolo-core",
@@ -8975,7 +8986,7 @@
    "updated": "2026-12-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-12-19T20:00:44.352755+08:00",
-   "last_seen": "2026-12-21T17:00:47.811193+08:00"
+   "last_seen": "2026-12-21T20:01:00.807636+08:00"
   },
   "antirez/ds4": {
    "repo": "antirez/ds4",
@@ -9094,7 +9105,7 @@
    "lists": [
     "daily"
    ],
-   "stars": 40530,
+   "stars": 41276,
    "owner": "HKUDS",
    "homepage": "https://vibetrading.wiki/",
    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
@@ -9111,10 +9122,10 @@
     "quantitative-finance",
     "trading"
    ],
-   "updated": "2026-12-19",
-   "metadata_date": "2026-12-20",
+   "updated": "2026-12-21",
+   "metadata_date": "2026-12-21",
    "first_seen": "2026-12-19T20:00:48.325830+08:00",
-   "last_seen": "2026-12-20T20:00:46.089322+08:00"
+   "last_seen": "2026-12-21T20:00:55.144381+08:00"
   },
   "1jehuang/jcode": {
    "repo": "1jehuang/jcode",
@@ -9143,7 +9154,7 @@
    "updated": "2026-12-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-12-20T23:00:48.058626+08:00",
-   "last_seen": "2026-12-21T17:00:47.811210+08:00"
+   "last_seen": "2026-12-21T20:00:59.108746+08:00"
   },
   "google-research/harness2": {
    "repo": "google-research/harness2",
@@ -9184,7 +9195,7 @@
    "updated": "2026-12-20",
    "metadata_date": "2026-12-21",
    "first_seen": "2026-12-20T23:00:51.364556+08:00",
-   "last_seen": "2026-12-21T17:00:47.811247+08:00"
+   "last_seen": "2026-12-21T20:00:54.793867+08:00"
   },
   "ZigZagBoi1/V14.00-v14.23-Research": {
    "repo": "ZigZagBoi1/V14.00-v14.23-Research",
@@ -9206,12 +9217,91 @@
    "metadata_date": "2026-12-21",
    "first_seen": "2026-12-20T23:00:52.120617+08:00",
    "last_seen": "2026-12-21T08:00:45.971281+08:00"
+  },
+  "NVIDIA/garak": {
+   "repo": "NVIDIA/garak",
+   "lists": [
+    "daily"
+   ],
+   "stars": 11242,
+   "owner": "NVIDIA",
+   "homepage": "https://discord.gg/uVch4puUCs",
+   "description": "the LLM vulnerability scanner",
+   "language": "Python",
+   "topics": [
+    "ai",
+    "llm-evaluation",
+    "llm-security",
+    "security-scanners",
+    "vulnerability-assessment"
+   ],
+   "updated": "2026-12-17",
+   "metadata_date": "2026-12-21",
+   "first_seen": "2026-12-21T20:00:56.058599+08:00",
+   "last_seen": "2026-12-21T20:00:56.058612+08:00"
+  },
+  "deepseek-ai/3FS": {
+   "repo": "deepseek-ai/3FS",
+   "lists": [
+    "daily",
+    "weekly"
+   ],
+   "stars": 11345,
+   "owner": "deepseek-ai",
+   "homepage": "",
+   "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+   "language": "C++",
+   "topics": [
+    "ai-infra",
+    "distributed-file-system",
+    "erasure-coding",
+    "kvcache",
+    "rdma"
+   ],
+   "updated": "2026-12-21",
+   "metadata_date": "2026-12-21",
+   "first_seen": "2026-12-21T20:00:56.901723+08:00",
+   "last_seen": "2026-12-21T20:00:56.901734+08:00"
+  },
+  "HuskerMinion/techo5": {
+   "repo": "HuskerMinion/techo5",
+   "lists": [
+    "daily"
+   ],
+   "stars": 1540,
+   "owner": "HuskerMinion",
+   "homepage": "",
+   "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+   "language": "Go",
+   "topics": [
+    "alexa-alternative",
+    "alpine-linux",
+    "checkers",
+    "cronos",
+    "echo-show",
+    "echo-show-5",
+    "esphome",
+    "firmware",
+    "home-assistant",
+    "linux",
+    "local-first",
+    "microwakeword",
+    "mt8163",
+    "ota-updates",
+    "privacy",
+    "voice-assistant",
+    "wake-word"
+   ],
+   "updated": "2026-12-21",
+   "metadata_date": "2026-12-21",
+   "first_seen": "2026-12-21T20:00:59.473776+08:00",
+   "last_seen": "2026-12-21T20:00:59.473787+08:00"
   }
  },
- "last_collected": "2026-12-21T17:00:47.811266+08:00",
+ "last_collected": "2026-12-21T20:01:01.650192+08:00",
  "list_counts": {
-  "daily": 13,
-  "weekly": 15,
+  "daily": 16,
+  "weekly": 13,
   "monthly": 17
  }
 }
