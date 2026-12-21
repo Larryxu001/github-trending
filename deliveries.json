@@ -37153,7 +37153,7 @@
   ]
  },
  "weekly:2026-12-21": {
-  "status": "prepared",
+  "status": "sending",
   "report": {
    "date": "2026-12-21",
    "new_count": 1,
@@ -37181,6 +37181,92 @@
    "kind": "weekly",
    "period_start": "2026-12-14",
    "period_end": "2026-12-21"
-  }
+  },
+  "cards": [
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "indigo",
+       "title": {
+        "tag": "plain_text",
+        "content": "📊 GitHub Trending 精选周报"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "2026-12-21 ｜ 精选 1 个项目 ｜ 收藏范围 2026-12-14 至 2026-12-21（不含结束日）"
+        }
+       },
+       {
+        "tag": "action",
+        "actions": [
+         {
+          "tag": "button",
+          "text": {
+           "tag": "plain_text",
+           "content": "🎨 查看完整精美网页版报告"
+          },
+          "type": "primary",
+          "url": "https://larryxu001.github.io/github-trending/2026/2026-12-21-weekly/index.html"
+         }
+        ]
+       },
+       {
+        "tag": "note",
+        "elements": [
+         {
+          "tag": "plain_text",
+          "content": "共 2 张卡片，按分类浏览"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "status": "sending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "indigo",
+       "title": {
+        "tag": "plain_text",
+        "content": "🛠 开发工具与框架 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)**　⭐ 102,468\nHyperFrames 是 HeyGen 开源的 AI 视频编辑器与渲染框架：用 HTML、CSS、JavaScript 和可定位动画描述画面，再确定性地渲染成 MP4，无需 React。它既能让 Claude Code、Codex 等编码智能体或 CLI 直接生成和修改视频，也提供 Studio 网页/桌面应用，支持剪辑自有素材、加字幕、重制任意视频，适合做产品发布片、解说视频和动态图形。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 heygen-com ｜ 📅 更新 2026-12-14 ｜ 🏷 榜 ｜ 🔗 [https://hyperframes.studio](https://hyperframes.studio)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   }
+  ]
  }
 }
