@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-22",
+ "new_count": 4,
+ "skipped": 352,
+ "categories": [
+  {
+   "name": "AI / 大模型",
+   "emoji": "🧠",
+   "items": [
+    {
+     "repo": "deepseek-ai/3FS",
+     "url": "https://github.com/deepseek-ai/3FS",
+     "owner": "deepseek-ai",
+     "stars": 11484,
+     "updated": "2026-12-21",
+     "lists": [
+      "daily",
+      "weekly"
+     ],
+     "desc": "3FS 是 DeepSeek 开源的高性能分布式文件系统，专为 AI 训练和推理场景设计。它通过 RDMA 网络、纠删码和 KV Cache 优化，解决大模型训练中海量数据读写慢、存储成本高的问题。例如在训练千亿参数模型时，它能加速数据加载和检查点保存，让 GPU 少等数据、多算模型，提升整体训练效率。",
+     "site": "无"
+    }
+   ]
+  },
+  {
+   "name": "开发工具与框架",
+   "emoji": "🛠",
+   "items": [
+    {
+     "repo": "php/php-src",
+     "url": "https://github.com/php/php-src",
+     "owner": "php",
+     "stars": 41961,
+     "updated": "2026-12-18",
+     "lists": [
+      "daily",
+      "monthly",
+      "weekly"
+     ],
+     "desc": "PHP 官方解释器源码仓库，用 C 语言实现，负责把 PHP 代码解析并执行。它解决的是「PHP 程序如何运行」这一根本问题，是 WordPress、Laravel 等无数网站和框架的底层引擎。例如你写 echo 'Hello'，就是由它编译执行并输出结果。开发者可在此参与语言特性开发、修复漏洞或研究内部实现。",
+     "site": "https://www.php.net"
+    }
+   ]
+  },
+  {
+   "name": "安全",
+   "emoji": "🔐",
+   "items": [
+    {
+     "repo": "NVIDIA/garak",
+     "url": "https://github.com/NVIDIA/garak",
+     "owner": "NVIDIA",
+     "stars": 11617,
+     "updated": "2026-12-17",
+     "lists": [
+      "daily"
+     ],
+     "desc": "Garak 是英伟达开源的 LLM 漏洞扫描器，专门用来检测大模型的安全隐患。它内置大量攻击探针，能自动测试模型是否会被提示注入、越狱、泄露训练数据或输出有害内容，并生成检测报告。比如上线前用它扫描自家聊天机器人，就能提前发现哪些提示词能绕过安全限制，帮助团队修复后再发布。",
+     "site": "https://discord.gg/uVch4puUCs"
+    }
+   ]
+  },
+  {
+   "name": "其他",
+   "emoji": "📦",
+   "items": [
+    {
+     "repo": "HuskerMinion/techo5",
+     "url": "https://github.com/HuskerMinion/techo5",
+     "owner": "HuskerMinion",
+     "stars": 1628,
+     "updated": "2026-12-21",
+     "lists": [
+      "daily"
+     ],
+     "desc": "这是一个给第一、二代 Echo Show 5 刷机的开源固件，用 Alpine Linux 取代 Android，彻底去掉 Alexa。它把音箱变成本地 Home Assistant 语音终端：自带触摸屏、设备端唤醒词、SSH 登录和 A/B 分区 OTA 升级。适合想保留硬件、摆脱云端依赖的智能家居玩家，比如喊一声就能在本地控制灯光和温控。",
+     "site": "无"
+    }
+   ]
+  }
+ ],
+ "kind": "daily"
+}
