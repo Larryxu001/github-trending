@@ -134,7 +134,7 @@
  "strelov1/freehire": "2026-10-22",
  "supabase/supabase": "2026-11-21",
  "fastapi/fastapi": "2026-11-22",
- "php/php-src": "2026-11-22",
+ "php/php-src": "2026-12-22",
  "Meloong-Git/PCL": "2026-10-23",
  "luongnv89/claude-howto": "2026-11-22",
  "OpenBMB/VoxCPM": "2026-10-24",
@@ -369,5 +369,8 @@
  "1jehuang/jcode": "2026-12-21",
  "google-research/harness2": "2026-12-21",
  "openhackai/OpenHack": "2026-12-21",
- "ZigZagBoi1/V14.00-v14.23-Research": "2026-12-21"
+ "ZigZagBoi1/V14.00-v14.23-Research": "2026-12-21",
+ "deepseek-ai/3FS": "2026-12-22",
+ "NVIDIA/garak": "2026-12-22",
+ "HuskerMinion/techo5": "2026-12-22"
 }
