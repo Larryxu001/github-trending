@@ -37278,7 +37278,7 @@
   ]
  },
  "daily:2026-12-22": {
-  "status": "prepared",
+  "status": "sending",
   "report": {
    "date": "2026-12-22",
    "new_count": 4,
@@ -37361,6 +37361,194 @@
     }
    ],
    "kind": "daily"
-  }
+  },
+  "cards": [
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "indigo",
+       "title": {
+        "tag": "plain_text",
+        "content": "📊 GitHub Trending 日报"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "2026-12-22 ｜ 今日新项目 4 个 ｜ 4 个分类 ｜ 30 天去重跳过 352 个"
+        }
+       },
+       {
+        "tag": "action",
+        "actions": [
+         {
+          "tag": "button",
+          "text": {
+           "tag": "plain_text",
+           "content": "🎨 查看完整精美网页版报告"
+          },
+          "type": "primary",
+          "url": "https://larryxu001.github.io/github-trending/2026/2026-12-22/index.html"
+         }
+        ]
+       },
+       {
+        "tag": "note",
+        "elements": [
+         {
+          "tag": "plain_text",
+          "content": "共 5 张卡片，按分类浏览"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "status": "sending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "carmine",
+       "title": {
+        "tag": "plain_text",
+        "content": "🧠 AI / 大模型 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)**　⭐ 11,484\n3FS 是 DeepSeek 开源的高性能分布式文件系统，专为 AI 训练和推理场景设计。它通过 RDMA 网络、纠删码和 KV Cache 优化，解决大模型训练中海量数据读写慢、存储成本高的问题。例如在训练千亿参数模型时，它能加速数据加载和检查点保存，让 GPU 少等数据、多算模型，提升整体训练效率。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 deepseek-ai ｜ 📅 更新 2026-12-21 ｜ 🏷 日/周榜 ｜ 🔗 无"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "indigo",
+       "title": {
+        "tag": "plain_text",
+        "content": "🛠 开发工具与框架 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [php/php-src](https://github.com/php/php-src)**　⭐ 41,961\nPHP 官方解释器源码仓库，用 C 语言实现，负责把 PHP 代码解析并执行。它解决的是「PHP 程序如何运行」这一根本问题，是 WordPress、Laravel 等无数网站和框架的底层引擎。例如你写 echo 'Hello'，就是由它编译执行并输出结果。开发者可在此参与语言特性开发、修复漏洞或研究内部实现。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 php ｜ 📅 更新 2026-12-18 ｜ 🏷 日/月/周榜 ｜ 🔗 [https://www.php.net](https://www.php.net)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "red",
+       "title": {
+        "tag": "plain_text",
+        "content": "🔐 安全 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [NVIDIA/garak](https://github.com/NVIDIA/garak)**　⭐ 11,617\nGarak 是英伟达开源的 LLM 漏洞扫描器，专门用来检测大模型的安全隐患。它内置大量攻击探针，能自动测试模型是否会被提示注入、越狱、泄露训练数据或输出有害内容，并生成检测报告。比如上线前用它扫描自家聊天机器人，就能提前发现哪些提示词能绕过安全限制，帮助团队修复后再发布。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 NVIDIA ｜ 📅 更新 2026-12-17 ｜ 🏷 日榜 ｜ 🔗 [https://discord.gg/uVch4puUCs](https://discord.gg/uVch4puUCs)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "grey",
+       "title": {
+        "tag": "plain_text",
+        "content": "📦 其他 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5)**　⭐ 1,628\n这是一个给第一、二代 Echo Show 5 刷机的开源固件，用 Alpine Linux 取代 Android，彻底去掉 Alexa。它把音箱变成本地 Home Assistant 语音终端：自带触摸屏、设备端唤醒词、SSH 登录和 A/B 分区 OTA 升级。适合想保留硬件、摆脱云端依赖的智能家居玩家，比如喊一声就能在本地控制灯光和温控。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 HuskerMinion ｜ 📅 更新 2026-12-21 ｜ 🏷 日榜 ｜ 🔗 无"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   }
+  ]
  }
 }
