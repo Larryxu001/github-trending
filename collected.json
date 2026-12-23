@@ -62,7 +62,7 @@
     "monthly",
     "weekly"
    ],
-   "stars": 59903,
+   "stars": 60289,
    "owner": "alibaba",
    "homepage": "https://open-codereview.ai",
    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
@@ -75,10 +75,10 @@
     "harness",
     "repository-level-context"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-10-07T10:00:10.164331+08:00",
-   "last_seen": "2026-12-23T23:00:55.903801+08:00"
+   "last_seen": "2026-12-24T02:01:09.282306+08:00"
   },
   "mattpocock/skills": {
    "repo": "mattpocock/skills",
@@ -86,16 +86,16 @@
     "daily",
     "weekly"
    ],
-   "stars": 355310,
+   "stars": 356077,
    "owner": "mattpocock",
    "homepage": "https://aihero.dev/skills",
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
    "language": "Shell",
    "topics": [],
-   "updated": "2026-12-21",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-10-07T10:00:10.890893+08:00",
-   "last_seen": "2026-12-23T23:00:55.903824+08:00"
+   "last_seen": "2026-12-24T02:01:18.679914+08:00"
   },
   "heygen-com/hyperframes": {
    "repo": "heygen-com/hyperframes",
@@ -104,7 +104,7 @@
     "monthly",
     "weekly"
    ],
-   "stars": 112045,
+   "stars": 112738,
    "owner": "heygen-com",
    "homepage": "https://hyperframes.studio",
    "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
@@ -131,10 +131,10 @@
     "video-editor",
     "video-generation"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-10-07T10:00:11.640333+08:00",
-   "last_seen": "2026-12-23T23:00:55.903866+08:00"
+   "last_seen": "2026-12-24T02:01:31.885758+08:00"
   },
   "bilawalsidhu/gods-eye-view": {
    "repo": "bilawalsidhu/gods-eye-view",
@@ -201,16 +201,16 @@
     "monthly",
     "weekly"
    ],
-   "stars": 27133,
+   "stars": 27348,
    "owner": "cursor",
    "homepage": "",
    "description": "Cursor plugin specification and official plugins",
    "language": "TypeScript",
    "topics": [],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-10-07T10:00:13.945480+08:00",
-   "last_seen": "2026-12-23T23:00:55.903817+08:00"
+   "last_seen": "2026-12-24T02:01:16.836603+08:00"
   },
   "affaan-m/ECC": {
    "repo": "affaan-m/ECC",
@@ -695,7 +695,7 @@
     "monthly",
     "weekly"
    ],
-   "stars": 43889,
+   "stars": 44117,
    "owner": "mksglu",
    "homepage": "https://contextmode.ai/engine",
    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
@@ -722,10 +722,10 @@
     "skills",
     "zed-extension"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-10-07T10:00:27.897372+08:00",
-   "last_seen": "2026-12-23T23:00:55.903808+08:00"
+   "last_seen": "2026-12-24T02:01:14.025315+08:00"
   },
   "Panniantong/Agent-Reach": {
    "repo": "Panniantong/Agent-Reach",
@@ -1317,7 +1317,7 @@
     "monthly",
     "weekly"
    ],
-   "stars": 108567,
+   "stars": 109625,
    "owner": "pingdotgg",
    "homepage": "https://t3.codes",
    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
@@ -1332,10 +1332,10 @@
     "code",
     "vibe-coding"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-10-09T19:07:07.458382+08:00",
-   "last_seen": "2026-12-23T23:00:55.903794+08:00"
+   "last_seen": "2026-12-24T02:01:11.169013+08:00"
   },
   "Robbyant/lingbot-map": {
    "repo": "Robbyant/lingbot-map",
@@ -1922,16 +1922,16 @@
     "monthly",
     "weekly"
    ],
-   "stars": 75331,
+   "stars": 75521,
    "owner": "HKUDS",
    "homepage": "https://clianything.cc/",
    "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
    "language": "Python",
    "topics": [],
    "updated": "2026-11-20",
-   "metadata_date": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-10-14T20:38:20.599871+08:00",
-   "last_seen": "2026-12-23T23:00:55.903833+08:00"
+   "last_seen": "2026-12-24T02:01:21.510562+08:00"
   },
   "ifixai-ai/iFixAi": {
    "repo": "ifixai-ai/iFixAi",
@@ -2134,7 +2134,7 @@
     "monthly",
     "weekly"
    ],
-   "stars": 342255,
+   "stars": 342792,
    "owner": "obra",
    "homepage": "",
    "description": "An agentic skills framework & software development methodology that works.",
@@ -2150,9 +2150,9 @@
     "superpowers"
    ],
    "updated": "2026-12-18",
-   "metadata_date": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-10-15T20:00:43.272751+08:00",
-   "last_seen": "2026-12-23T23:00:55.903860+08:00"
+   "last_seen": "2026-12-24T02:01:30.057724+08:00"
   },
   "ruvnet/ruflo": {
    "repo": "ruvnet/ruflo",
@@ -2402,7 +2402,7 @@
     "monthly",
     "weekly"
    ],
-   "stars": 204531,
+   "stars": 207432,
    "owner": "stablyai",
    "homepage": "https://orca.dev",
    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
@@ -2429,10 +2429,10 @@
     "worktrees",
     "yc-backed"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-10-17T20:00:41.381272+08:00",
-   "last_seen": "2026-12-23T23:00:55.903767+08:00"
+   "last_seen": "2026-12-24T02:01:02.764631+08:00"
   },
   "anomalyco/opencode": {
    "repo": "anomalyco/opencode",
@@ -3745,7 +3745,7 @@
     "monthly",
     "weekly"
    ],
-   "stars": 210841,
+   "stars": 211237,
    "owner": "anthropics",
    "homepage": "",
    "description": "Public repository for Agent Skills",
@@ -3754,9 +3754,9 @@
     "agent-skills"
    ],
    "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-10-30T20:00:43.316395+08:00",
-   "last_seen": "2026-12-23T23:00:55.903854+08:00"
+   "last_seen": "2026-12-24T02:01:28.197621+08:00"
   },
   "lightpanda-io/browser": {
    "repo": "lightpanda-io/browser",
@@ -4258,7 +4258,7 @@
     "monthly",
     "weekly"
    ],
-   "stars": 49597,
+   "stars": 49711,
    "owner": "p-e-w",
    "homepage": "https://heretic-project.org",
    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
@@ -4273,9 +4273,9 @@
     "transformer"
    ],
    "updated": "2026-11-28",
-   "metadata_date": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-11-02T20:00:54.939094+08:00",
-   "last_seen": "2026-12-23T23:00:55.903761+08:00"
+   "last_seen": "2026-12-24T02:01:00.833730+08:00"
   },
   "floci-io/floci": {
    "repo": "floci-io/floci",
@@ -4653,7 +4653,7 @@
     "daily",
     "weekly"
    ],
-   "stars": 26626,
+   "stars": 27074,
    "owner": "google",
    "homepage": "",
    "description": "Agent Skills for Google products and technologies",
@@ -4663,10 +4663,10 @@
     "googlecloud",
     "skills"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-11-05T20:00:46.683725+08:00",
-   "last_seen": "2026-12-23T23:00:55.903755+08:00"
+   "last_seen": "2026-12-24T02:00:58.901164+08:00"
   },
   "vercel-labs/agent-browser": {
    "repo": "vercel-labs/agent-browser",
@@ -5900,16 +5900,16 @@
     "monthly",
     "weekly"
    ],
-   "stars": 18725,
+   "stars": 18828,
    "owner": "google-labs-code",
    "homepage": "https://stitch.withgoogle.com/docs/mcp/setup",
    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
    "language": "TypeScript",
    "topics": [],
    "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-11-15T23:00:45.013188+08:00",
-   "last_seen": "2026-12-23T23:00:55.903839+08:00"
+   "last_seen": "2026-12-24T02:01:24.310805+08:00"
   },
   "ggml-org/ggml": {
    "repo": "ggml-org/ggml",
@@ -5936,7 +5936,7 @@
     "monthly",
     "weekly"
    ],
-   "stars": 40348,
+   "stars": 40548,
    "owner": "elementalsouls",
    "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
@@ -5959,10 +5959,10 @@
     "security-tools",
     "web-security"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-11-15T23:00:46.542393+08:00",
-   "last_seen": "2026-12-23T23:00:55.903751+08:00"
+   "last_seen": "2026-12-24T02:00:57.998624+08:00"
   },
   "NVIDIA/SkillEvaluator": {
    "repo": "NVIDIA/SkillEvaluator",
@@ -6061,7 +6061,7 @@
     "monthly",
     "weekly"
    ],
-   "stars": 86719,
+   "stars": 87030,
    "owner": "mvanhorn",
    "homepage": "",
    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
@@ -6088,10 +6088,10 @@
     "twitter",
     "youtube"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-11-16T23:00:45.388370+08:00",
-   "last_seen": "2026-12-23T23:00:55.903776+08:00"
+   "last_seen": "2026-12-24T02:01:05.572636+08:00"
   },
   "google-research/paper-orchestra": {
    "repo": "google-research/paper-orchestra",
@@ -6979,7 +6979,7 @@
     "monthly",
     "weekly"
    ],
-   "stars": 144250,
+   "stars": 144844,
    "owner": "VoltAgent",
    "homepage": "https://getdesign.md/design-md-pro",
    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
@@ -6996,9 +6996,9 @@
     "vibecoding"
    ],
    "updated": "2026-12-21",
-   "metadata_date": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-04T20:00:49.259122+08:00",
-   "last_seen": "2026-12-23T23:00:55.903785+08:00"
+   "last_seen": "2026-12-24T02:01:08.353339+08:00"
   },
   "Infisical/infisical": {
    "repo": "Infisical/infisical",
@@ -7084,7 +7084,7 @@
     "daily",
     "weekly"
    ],
-   "stars": 22462,
+   "stars": 23037,
    "owner": "BitterSecurity",
    "homepage": "https://decepticon.red",
    "description": "Autonomous Hacking Agent for Red Team",
@@ -7104,10 +7104,10 @@
     "pentest",
     "pentesting"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-05T11:00:39.859317+08:00",
-   "last_seen": "2026-12-23T23:00:55.903758+08:00"
+   "last_seen": "2026-12-24T02:00:59.865700+08:00"
   },
   "jundot/omlx": {
    "repo": "jundot/omlx",
@@ -7449,7 +7449,7 @@
     "daily",
     "monthly"
    ],
-   "stars": 167037,
+   "stars": 168281,
    "owner": "nextlevelbuilder",
    "homepage": "https://www.uupm.cc/",
    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
@@ -7475,10 +7475,10 @@
     "uikit",
     "windsurf-ai"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-07T20:00:48.363097+08:00",
-   "last_seen": "2026-12-23T23:00:55.903842+08:00"
+   "last_seen": "2026-12-24T02:01:22.426076+08:00"
   },
   "helm/helm": {
    "repo": "helm/helm",
@@ -7873,7 +7873,7 @@
     "daily",
     "monthly"
    ],
-   "stars": 49591,
+   "stars": 50596,
    "owner": "BaaRai",
    "homepage": "",
    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
@@ -7900,10 +7900,10 @@
     "sqlite",
     "typescript"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-10T20:00:46.430277+08:00",
-   "last_seen": "2026-12-23T23:00:55.903733+08:00"
+   "last_seen": "2026-12-24T02:00:53.190236+08:00"
   },
   "forcedotcom/sf-skills": {
    "repo": "forcedotcom/sf-skills",
@@ -8070,7 +8070,7 @@
    "lists": [
     "monthly"
    ],
-   "stars": 32017,
+   "stars": 32463,
    "owner": "lemomo-ai",
    "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
    "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
@@ -8098,9 +8098,9 @@
     "webgl"
    ],
    "updated": "2026-11-26",
-   "metadata_date": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-10T23:00:43.442502+08:00",
-   "last_seen": "2026-12-23T23:00:55.903848+08:00"
+   "last_seen": "2026-12-24T02:01:26.144558+08:00"
   },
   "arjun988/blender-skills": {
    "repo": "arjun988/blender-skills",
@@ -8261,16 +8261,16 @@
     "daily",
     "weekly"
    ],
-   "stars": 24309,
+   "stars": 24855,
    "owner": "twobirdsfly",
    "homepage": "",
    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
    "language": "TypeScript",
    "topics": [],
    "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-12T20:00:43.650977+08:00",
-   "last_seen": "2026-12-23T23:00:55.903804+08:00"
+   "last_seen": "2026-12-24T02:01:13.099397+08:00"
   },
   "KeygraphHQ/shannon": {
    "repo": "KeygraphHQ/shannon",
@@ -8395,7 +8395,7 @@
     "daily",
     "weekly"
    ],
-   "stars": 15711,
+   "stars": 15925,
    "owner": "horizon-rust",
    "homepage": "https://playhorizon.dev",
    "description": "Minecraft 26.3 rewritten in Rust.",
@@ -8412,10 +8412,10 @@
     "vulkan",
     "wgpu"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-14T20:00:46.673708+08:00",
-   "last_seen": "2026-12-23T23:00:55.903845+08:00"
+   "last_seen": "2026-12-24T02:01:23.354212+08:00"
   },
   "openai/skills": {
    "repo": "openai/skills",
@@ -8545,7 +8545,7 @@
     "daily",
     "weekly"
    ],
-   "stars": 3740,
+   "stars": 3832,
    "owner": "danieldaeschle",
    "homepage": "http://rusty-teams.app/",
    "description": "A fast, native Microsoft Teams chat client.",
@@ -8556,10 +8556,10 @@
     "ms-teams",
     "rust"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-15T20:00:57.830647+08:00",
-   "last_seen": "2026-12-23T23:00:55.903773+08:00"
+   "last_seen": "2026-12-24T02:01:04.655922+08:00"
   },
   "openai/plugins": {
    "repo": "openai/plugins",
@@ -8568,16 +8568,16 @@
     "monthly",
     "weekly"
    ],
-   "stars": 12761,
+   "stars": 12910,
    "owner": "openai",
    "homepage": "",
    "description": "OpenAI Plugins",
    "language": "JavaScript",
    "topics": [],
-   "updated": "2026-12-21",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-22",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-15T20:00:58.669505+08:00",
-   "last_seen": "2026-12-23T23:00:55.903741+08:00"
+   "last_seen": "2026-12-24T02:00:55.126683+08:00"
   },
   "shanraisshan/claude-code-best-practice": {
    "repo": "shanraisshan/claude-code-best-practice",
@@ -8585,7 +8585,7 @@
     "daily",
     "weekly"
    ],
-   "stars": 75103,
+   "stars": 75381,
    "owner": "shanraisshan",
    "homepage": "https://linkedin.com/in/shanraisshan",
    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
@@ -8612,10 +8612,10 @@
     "pakistani-developer",
     "vibe-coding"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-16T20:00:44.074687+08:00",
-   "last_seen": "2026-12-23T23:00:55.903748+08:00"
+   "last_seen": "2026-12-24T02:00:57.027038+08:00"
   },
   "Zaneris/passenger": {
    "repo": "Zaneris/passenger",
@@ -8753,16 +8753,16 @@
     "daily",
     "monthly"
    ],
-   "stars": 13015,
+   "stars": 13569,
    "owner": "MengTo",
    "homepage": "https://designcode.io",
    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
    "language": "HTML",
    "topics": [],
    "updated": "2026-12-21",
-   "metadata_date": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-16T20:00:57.022664+08:00",
-   "last_seen": "2026-12-23T23:00:55.903820+08:00"
+   "last_seen": "2026-12-24T02:01:14.974883+08:00"
   },
   "google-gemini/gemini-skills": {
    "repo": "google-gemini/gemini-skills",
@@ -8770,7 +8770,7 @@
     "daily",
     "weekly"
    ],
-   "stars": 7725,
+   "stars": 7861,
    "owner": "google-gemini",
    "homepage": "https://ai.google.dev/gemini-api/docs",
    "description": "Skills for the Gemini API, SDK and model/agent interactions",
@@ -8781,9 +8781,9 @@
     "skills"
    ],
    "updated": "2026-12-18",
-   "metadata_date": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-17T20:00:47.467493+08:00",
-   "last_seen": "2026-12-23T23:00:55.903791+08:00"
+   "last_seen": "2026-12-24T02:01:10.211579+08:00"
   },
   "commaai/openpilot": {
    "repo": "commaai/openpilot",
@@ -8791,7 +8791,7 @@
     "daily",
     "weekly"
    ],
-   "stars": 66529,
+   "stars": 66636,
    "owner": "commaai",
    "homepage": "https://comma.ai/openpilot",
    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
@@ -8801,10 +8801,10 @@
     "driver-assistance-systems",
     "robotics"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-17T20:00:48.318555+08:00",
-   "last_seen": "2026-12-23T23:00:55.903830+08:00"
+   "last_seen": "2026-12-24T02:01:20.575768+08:00"
   },
   "Leonxlnx/cinetic": {
    "repo": "Leonxlnx/cinetic",
@@ -8812,7 +8812,7 @@
     "daily",
     "weekly"
    ],
-   "stars": 10180,
+   "stars": 11346,
    "owner": "Leonxlnx",
    "homepage": "",
    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
@@ -8826,16 +8826,16 @@
     "remotion"
    ],
    "updated": "2026-12-19",
-   "metadata_date": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-18T20:00:55.365424+08:00",
-   "last_seen": "2026-12-23T23:00:55.903724+08:00"
+   "last_seen": "2026-12-24T02:00:52.208668+08:00"
   },
   "Ray-lea/Argus": {
    "repo": "Ray-lea/Argus",
    "lists": [
     "weekly"
    ],
-   "stars": 32657,
+   "stars": 34325,
    "owner": "Ray-lea",
    "homepage": "https://argustask.com",
    "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
@@ -8849,10 +8849,10 @@
     "windows",
     "windows-11"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-18T20:00:57.085924+08:00",
-   "last_seen": "2026-12-23T23:00:55.903782+08:00"
+   "last_seen": "2026-12-24T02:01:07.439715+08:00"
   },
   "unitycatalog/unitycatalog": {
    "repo": "unitycatalog/unitycatalog",
@@ -8883,7 +8883,7 @@
     "daily",
     "weekly"
    ],
-   "stars": 13092,
+   "stars": 13700,
    "owner": "fastrepl",
    "homepage": "https://anarlog.so",
    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
@@ -8903,10 +8903,10 @@
     "typescript",
     "whisper"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-18T20:01:00.706552+08:00",
-   "last_seen": "2026-12-23T23:00:55.903814+08:00"
+   "last_seen": "2026-12-24T02:01:15.932247+08:00"
   },
   "NVIDIA/physicsnemo": {
    "repo": "NVIDIA/physicsnemo",
@@ -8943,7 +8943,7 @@
    "lists": [
     "daily"
    ],
-   "stars": 8021,
+   "stars": 8861,
    "owner": "google",
    "homepage": "https://google.github.io/GNM/",
    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
@@ -8955,9 +8955,9 @@
     "parametric-model"
    ],
    "updated": "2026-12-21",
-   "metadata_date": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-19T20:00:42.774707+08:00",
-   "last_seen": "2026-12-23T23:00:55.903737+08:00"
+   "last_seen": "2026-12-24T02:00:54.161547+08:00"
   },
   "HiveForensics-AI/knolo-core": {
    "repo": "HiveForensics-AI/knolo-core",
@@ -9015,7 +9015,7 @@
     "daily",
     "weekly"
    ],
-   "stars": 16384,
+   "stars": 16524,
    "owner": "0x4m4",
    "homepage": "https://www.hexstrike.com/",
    "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
@@ -9043,9 +9043,9 @@
     "pentesting-tools"
    ],
    "updated": "2026-08-03",
-   "metadata_date": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-19T20:00:45.934933+08:00",
-   "last_seen": "2026-12-23T23:00:55.903851+08:00"
+   "last_seen": "2026-12-24T02:01:25.259592+08:00"
   },
   "seemoo-lab/openhaystack": {
    "repo": "seemoo-lab/openhaystack",
@@ -9112,7 +9112,7 @@
     "daily",
     "weekly"
    ],
-   "stars": 42281,
+   "stars": 43017,
    "owner": "HKUDS",
    "homepage": "https://vibetrading.wiki/",
    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
@@ -9129,17 +9129,17 @@
     "quantitative-finance",
     "trading"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-19T20:00:48.325830+08:00",
-   "last_seen": "2026-12-23T23:00:55.903770+08:00"
+   "last_seen": "2026-12-24T02:01:01.789894+08:00"
   },
   "1jehuang/jcode": {
    "repo": "1jehuang/jcode",
    "lists": [
     "daily"
    ],
-   "stars": 23675,
+   "stars": 23914,
    "owner": "1jehuang",
    "homepage": "https://jcode.sh",
    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
@@ -9158,33 +9158,33 @@
     "terminal",
     "tui"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-20T23:00:48.058626+08:00",
-   "last_seen": "2026-12-23T23:00:55.903826+08:00"
+   "last_seen": "2026-12-24T02:01:17.789421+08:00"
   },
   "google-research/harness2": {
    "repo": "google-research/harness2",
    "lists": [
     "daily"
    ],
-   "stars": 32156,
+   "stars": 32944,
    "owner": "google-research",
    "homepage": "",
    "description": "",
    "language": "Python",
    "topics": [],
    "updated": "2026-11-02",
-   "metadata_date": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-20T23:00:48.880393+08:00",
-   "last_seen": "2026-12-23T23:00:55.903788+08:00"
+   "last_seen": "2026-12-24T02:01:06.502009+08:00"
   },
   "openhackai/OpenHack": {
    "repo": "openhackai/OpenHack",
    "lists": [
     "daily"
    ],
-   "stars": 4760,
+   "stars": 5613,
    "owner": "openhackai",
    "homepage": "https://openhack.com",
    "description": "The #1 Open Source Pentest Harness",
@@ -9199,10 +9199,10 @@
     "sast",
     "security"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-20T23:00:51.364556+08:00",
-   "last_seen": "2026-12-23T23:00:55.903811+08:00"
+   "last_seen": "2026-12-24T02:01:12.144989+08:00"
   },
   "ZigZagBoi1/V14.00-v14.23-Research": {
    "repo": "ZigZagBoi1/V14.00-v14.23-Research",
@@ -9230,7 +9230,7 @@
    "lists": [
     "daily"
    ],
-   "stars": 12402,
+   "stars": 12847,
    "owner": "NVIDIA",
    "homepage": "https://discord.gg/uVch4puUCs",
    "description": "the LLM vulnerability scanner",
@@ -9243,9 +9243,9 @@
     "vulnerability-assessment"
    ],
    "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-21T20:00:56.058599+08:00",
-   "last_seen": "2026-12-23T23:00:55.903779+08:00"
+   "last_seen": "2026-12-24T02:01:03.733122+08:00"
   },
   "deepseek-ai/3FS": {
    "repo": "deepseek-ai/3FS",
@@ -9253,7 +9253,7 @@
     "daily",
     "weekly"
    ],
-   "stars": 12032,
+   "stars": 12470,
    "owner": "deepseek-ai",
    "homepage": "",
    "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
@@ -9265,10 +9265,10 @@
     "kvcache",
     "rdma"
    ],
-   "updated": "2026-12-21",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-21T20:00:56.901723+08:00",
-   "last_seen": "2026-12-23T23:00:55.903745+08:00"
+   "last_seen": "2026-12-24T02:00:56.074995+08:00"
   },
   "HuskerMinion/techo5": {
    "repo": "HuskerMinion/techo5",
@@ -9325,16 +9325,16 @@
    "lists": [
     "daily"
    ],
-   "stars": 8050,
+   "stars": 10732,
    "owner": "NVIDIA",
    "homepage": "https://docs.nvidia.com/noca/docs/overview",
    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
    "language": "Python",
    "topics": [],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-22T20:00:46.869699+08:00",
-   "last_seen": "2026-12-23T23:00:55.903696+08:00"
+   "last_seen": "2026-12-24T02:00:51.299754+08:00"
   },
   "kalil0321/reverse-api-engineer": {
    "repo": "kalil0321/reverse-api-engineer",
@@ -9357,7 +9357,7 @@
    "lists": [
     "daily"
    ],
-   "stars": 175315,
+   "stars": 175601,
    "owner": "twbs",
    "homepage": "https://getbootstrap.com",
    "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
@@ -9371,33 +9371,33 @@
     "sass",
     "scss"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-22T20:00:52.727753+08:00",
-   "last_seen": "2026-12-23T23:00:55.903836+08:00"
+   "last_seen": "2026-12-24T02:01:19.627547+08:00"
   },
   "earendil-works/pi": {
    "repo": "earendil-works/pi",
    "lists": [
     "daily"
    ],
-   "stars": 128432,
+   "stars": 128887,
    "owner": "earendil-works",
    "homepage": "",
    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
    "language": "TypeScript",
    "topics": [],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-22T20:00:55.185403+08:00",
-   "last_seen": "2026-12-23T23:00:55.903857+08:00"
+   "last_seen": "2026-12-24T02:01:27.124040+08:00"
   },
   "Jakubantalik/transitions.dev": {
    "repo": "Jakubantalik/transitions.dev",
    "lists": [
     "daily"
    ],
-   "stars": 7341,
+   "stars": 7825,
    "owner": "Jakubantalik",
    "homepage": "https://transitions.dev/",
    "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
@@ -9412,17 +9412,17 @@
     "ux",
     "ux-design"
    ],
-   "updated": "2026-12-20",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-22T20:00:56.946469+08:00",
-   "last_seen": "2026-12-23T23:00:55.903863+08:00"
+   "last_seen": "2026-12-24T02:01:29.169465+08:00"
   },
   "vitejs/vite": {
    "repo": "vitejs/vite",
    "lists": [
     "daily"
    ],
-   "stars": 84714,
+   "stars": 84985,
    "owner": "vitejs",
    "homepage": "http://vite.dev",
    "description": "Next generation frontend tooling. It's fast!",
@@ -9434,17 +9434,17 @@
     "hmr",
     "vite"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-23",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-22T20:00:57.728443+08:00",
-   "last_seen": "2026-12-23T23:00:55.903869+08:00"
+   "last_seen": "2026-12-24T02:01:30.968011+08:00"
   },
   "hacksider/Deep-Live-Cam": {
    "repo": "hacksider/Deep-Live-Cam",
    "lists": [
     "daily"
    ],
-   "stars": 100494,
+   "stars": 101364,
    "owner": "hacksider",
    "homepage": "https://deeplivecam.net/",
    "description": "real time face swap and one-click video deepfake with only a single image",
@@ -9470,15 +9470,15 @@
     "webcamera"
    ],
    "updated": "2026-12-20",
-   "metadata_date": "2026-12-23",
+   "metadata_date": "2026-12-24",
    "first_seen": "2026-12-22T20:00:58.516706+08:00",
-   "last_seen": "2026-12-23T23:00:55.903872+08:00"
+   "last_seen": "2026-12-24T02:01:32.779326+08:00"
   }
  },
- "last_collected": "2026-12-23T23:00:55.903875+08:00",
+ "last_collected": "2026-12-24T02:01:33.279438+08:00",
  "list_counts": {
-  "daily": 20,
-  "weekly": 16,
+  "daily": 19,
+  "weekly": 15,
   "monthly": 17
  }
 }
