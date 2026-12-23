@@ -1667,6 +1667,20 @@
    "tags": [],
    "saved_at": "2026-12-14",
    "source": "feishu"
+  },
+  {
+   "repo": "guigulaoshi/catbox",
+   "url": "https://github.com/guigulaoshi/catbox",
+   "owner": "guigulaoshi",
+   "stars": 36,
+   "category": "Agent 基础设施与框架",
+   "emoji": "🤖",
+   "desc": "CatBox 是一个本地优先的开源 AI 工作台，让你在同一个聊天里随时切换 Claude Code、Codex、Antigravity 等 Agent，新 Agent 能接着上一个的进度继续干活。每个聊天还能拥有自己的界面，比如规划旅行时旁边直接显示路线图和行程页，还能从手机浏览器远程访问，并且可以随时用聊天的方式改造 CatBox 本身。",
+   "site": "无",
+   "note": "",
+   "tags": [],
+   "saved_at": "2026-12-23",
+   "source": "feishu"
   }
  ]
 }
