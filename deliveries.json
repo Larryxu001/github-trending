@@ -37572,7 +37572,7 @@
   ]
  },
  "daily:2026-12-23": {
-  "status": "prepared",
+  "status": "sending",
   "report": {
    "date": "2026-12-23",
    "new_count": 9,
@@ -37712,6 +37712,279 @@
     }
    ],
    "kind": "daily"
-  }
+  },
+  "cards": [
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "indigo",
+       "title": {
+        "tag": "plain_text",
+        "content": "📊 GitHub Trending 日报"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "2026-12-23 ｜ 今日新项目 9 个 ｜ 4 个分类 ｜ 30 天去重跳过 355 个"
+        }
+       },
+       {
+        "tag": "action",
+        "actions": [
+         {
+          "tag": "button",
+          "text": {
+           "tag": "plain_text",
+           "content": "🎨 查看完整精美网页版报告"
+          },
+          "type": "primary",
+          "url": "https://larryxu001.github.io/github-trending/2026/2026-12-23/index.html"
+         }
+        ]
+       },
+       {
+        "tag": "note",
+        "elements": [
+         {
+          "tag": "plain_text",
+          "content": "共 5 张卡片，按分类浏览"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "status": "sending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "violet",
+       "title": {
+        "tag": "plain_text",
+        "content": "🧩 Agent 技能与插件 · 2 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)**　⭐ 7,402\n这个工具能把任意网站逆向成一个带类型定义的 API 客户端，省去手动抓包、分析接口和写请求代码的麻烦。它可与 Claude Code、Codex、Cursor 等 AI 编程助手配合使用，让 Agent 自动理解网站接口并生成可调用的客户端代码。比如你想调用某个没有公开 API 的网站数据，只需给出网址，它就能帮你梳理出接口并生成类型安全的 Python 客户端。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 kalil0321 ｜ 📅 更新 2026-12-22 ｜ 🏷 日榜 ｜ 🔗 [https://reverseapi.dev](https://reverseapi.dev)"
+        }
+       },
+       {
+        "tag": "hr"
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**2. [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)**　⭐ 7,341\n这是一个面向 UI 动效的 Agent 技能与素材库，内置 43 种以上精心设计的过渡动画，可直接接入你的工作流。它解决的是界面动效难设计、难统一的问题：比如产品经理或开发者想让按钮点击、页面切换、弹窗出现更自然，只需调用现成过渡效果，无需从零手写 CSS 动画，也能让 AI 助手按规范生成一致的动效。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 Jakubantalik ｜ 📅 更新 2026-12-20 ｜ 🏷 日榜 ｜ 🔗 [https://transitions.dev/](https://transitions.dev/)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "blue",
+       "title": {
+        "tag": "plain_text",
+        "content": "🤖 Agent 基础设施与框架 · 2 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [earendil-works/pi](https://github.com/earendil-works/pi)**　⭐ 128,432\npi 是一个用 TypeScript 编写的 AI Agent 工具包，把调用大模型、驱动 Agent 循环、终端界面和编码助手 CLI 整合在一起。它解决的是开发者搭建 AI 应用时接口不统一、流程要自己拼的问题：你只需接入它提供的统一 LLM API，就能让 Agent 自动思考、调用工具、在终端里交互，甚至直接当作命令行编码助手使用，适合快速构建和调试自己的 AI 代理。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 earendil-works ｜ 📅 更新 2026-12-22 ｜ 🏷 日榜 ｜ 🔗 无"
+        }
+       },
+       {
+        "tag": "hr"
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**2. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)**　⭐ 8,050\nNOCA 是 NVIDIA 开源的计算机使用智能体（computer-use agent），提供命令行工具，让 AI 像人一样操作桌面、浏览器和终端，在隔离的目标机器上完成工作流。它解决的是如何让智能体安全、可复现地操控真实电脑环境的问题，适合自动化测试、远程运维、网页数据采集等场景，例如让智能体在沙箱机器里自动打开浏览器、填写表单并导出结果。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 NVIDIA ｜ 📅 更新 2026-12-22 ｜ 🏷 日榜 ｜ 🔗 [https://docs.nvidia.com/noca/docs/overview](https://docs.nvidia.com/noca/docs/overview)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "carmine",
+       "title": {
+        "tag": "plain_text",
+        "content": "🧠 AI / 大模型 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)**　⭐ 100,494\n这是一个实时换脸工具，只需一张人脸照片，就能在摄像头画面或视频里把脸替换成目标人物，并支持一键生成深度伪造视频。它解决了传统换脸需要大量素材、处理慢的问题，适合做直播特效、短视频创作或娱乐演示。例如，主播可以用自己的照片实时替换摄像头画面中的脸，无需专业后期软件。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 hacksider ｜ 📅 更新 2026-12-20 ｜ 🏷 日榜 ｜ 🔗 [https://deeplivecam.net/](https://deeplivecam.net/)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "indigo",
+       "title": {
+        "tag": "plain_text",
+        "content": "🛠 开发工具与框架 · 4 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [twbs/bootstrap](https://github.com/twbs/bootstrap)**　⭐ 175,315\nBootstrap 是最流行的前端 UI 框架，提供现成的按钮、导航栏、栅格布局和弹窗等组件，帮开发者快速搭建响应式网站。它解决的是从零写样式和适配各种屏幕的麻烦，让页面在手机和电脑上都能正常显示。比如做一个企业官网，引入 Bootstrap 后几行 HTML 就能排出整齐的卡片和导航菜单，省去大量 CSS 调试时间。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 twbs ｜ 📅 更新 2026-12-22 ｜ 🏷 日榜 ｜ 🔗 [https://getbootstrap.com](https://getbootstrap.com)"
+        }
+       },
+       {
+        "tag": "hr"
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**2. [nodejs/node](https://github.com/nodejs/node)**　⭐ 123,709\nNode.js 是一个让 JavaScript 能在浏览器之外运行的运行时环境，解决了 JavaScript 只能写网页前端脚本的局限。它基于 Chrome 的 V8 引擎，让开发者用同一门语言写服务器、命令行工具和桌面应用。比如你可以用它快速搭建一个网站后端，处理用户请求、读写数据库，还能借助 npm 生态直接复用海量现成代码库，大幅提升开发效率。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 nodejs ｜ 📅 更新 2026-12-08 ｜ 🏷 日榜 ｜ 🔗 [https://nodejs.org](https://nodejs.org)"
+        }
+       },
+       {
+        "tag": "hr"
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**3. [vitejs/vite](https://github.com/vitejs/vite)**　⭐ 84,714\nVite 是新一代前端构建工具和开发服务器，核心是开发时直接利用浏览器原生 ES 模块按需加载，启动和热更新都极快，生产环境再用 Rollup 打包。它解决了传统打包工具启动慢、改一行代码要等很久的问题，比如新建一个 Vue 或 React 项目，几秒就能跑起来，改代码后页面几乎瞬间刷新。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 vitejs ｜ 📅 更新 2026-12-22 ｜ 🏷 日榜 ｜ 🔗 [http://vite.dev](http://vite.dev)"
+        }
+       },
+       {
+        "tag": "hr"
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**4. [anomalyco/rune](https://github.com/anomalyco/rune)**　⭐ 13,656\nRune 是一个用 Rust 编写的原生 UI 框架，目标是让开发者用 Rust 直接构建桌面应用的界面，而不必依赖 Web 技术或笨重的跨平台壳。它把界面组件、状态管理和事件处理整合进一套原生渲染流程，适合追求启动快、内存占用低、交互流畅的桌面工具类应用，例如做一个本地文件管理器或轻量级编辑器。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 anomalyco ｜ 📅 更新 2026-12-22 ｜ 🏷 日榜 ｜ 🔗 无"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   }
+  ]
  }
 }
