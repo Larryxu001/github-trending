@@ -38008,7 +38008,7 @@
   ]
  },
  "daily:2026-12-24": {
-  "status": "prepared",
+  "status": "sending",
   "report": {
    "date": "2026-12-24",
    "new_count": 18,
@@ -38359,7 +38359,7 @@
       ]
      }
     },
-    "status": "pending"
+    "status": "sending"
    },
    {
     "message": {
