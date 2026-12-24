@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-24",
+ "new_count": 18,
+ "skipped": 358,
+ "categories": [
+  {
+   "name": "Agent 技能与插件",
+   "emoji": "🧩",
+   "items": [
+    {
+     "repo": "Nutlope/hallmark",
+     "url": "https://github.com/Nutlope/hallmark",
+     "owner": "Nutlope",
+     "stars": 68191,
+     "updated": "2026-11-11",
+     "lists": [
+      "daily",
+      "monthly",
+      "weekly"
+     ],
+     "desc": "Hallmark 是一个面向 Claude Code、Cursor 和 Codex 等 AI 编程助手的「反 AI 味」设计技能。它解决的是 AI 生成界面千篇一律、模板感重的问题，通过提供一套设计规范与样式约束，让 AI 写出的页面更有审美和辨识度。比如在 Cursor 里让 AI 做落地页时，它能避免默认的紫色渐变、圆角卡片堆砌，产出更接近专业设计师水准的界面。",
+     "site": "https://www.usehallmark.com/"
+    }
+   ]
+  },
+  {
+   "name": "Agent 基础设施与框架",
+   "emoji": "🤖",
+   "items": [
+    {
+     "repo": "yetone/magpie",
+     "url": "https://github.com/yetone/magpie",
+     "owner": "yetone",
+     "stars": 45291,
+     "updated": "2026-12-03",
+     "lists": [
+      "monthly"
+     ],
+     "desc": "Magpie 是一个 macOS 菜单栏小工具，让你把不同 AI 编程助手接到任意大模型上。比如可以让 Codex 跑在 DeepSeek 上、Claude Code 跑在 Kimi 上，统一在一处切换和管理，不用改代码或折腾配置。它解决的是各家 Agent 绑定自家模型、想换模型很麻烦的问题，适合想灵活搭配、控制成本的开发者。",
+     "site": "https://usemagpie.ai"
+    }
+   ]
+  },
+  {
+   "name": "AI / 大模型",
+   "emoji": "🧠",
+   "items": [
+    {
+     "repo": "vllm-project/vllm",
+     "url": "https://github.com/vllm-project/vllm",
+     "owner": "vllm-project",
+     "stars": 99410,
+     "updated": "2026-12-23",
+     "lists": [
+      "daily",
+      "weekly"
+     ],
+     "desc": "vLLM 是一个专为大语言模型设计的高吞吐、省显存的推理与服务引擎。它解决了部署 LLM 时速度慢、显存浪费严重的问题，通过 PagedAttention 等优化技术让同一块 GPU 能同时服务更多请求。开发者可以用它快速搭建类似 ChatGPT 的在线服务，例如把 Llama、DeepSeek 等模型部署成 API，支撑大量用户并发访问而不卡顿。",
+     "site": "https://vllm.ai"
+    },
+    {
+     "repo": "mlflow/mlflow",
+     "url": "https://github.com/mlflow/mlflow",
+     "owner": "mlflow",
+     "stars": 29408,
+     "updated": "2026-12-23",
+     "lists": [
+      "daily"
+     ],
+     "desc": "MLflow 是一个开源的 AI 工程平台，帮助团队管理机器学习模型、大语言模型和智能体的全生命周期。它能追踪实验记录、评估模型效果、监控线上表现并控制成本，比如你可以用它对比多个提示词版本的准确率，或记录每次调用的耗时与费用，从而让 AI 应用从开发到上线更可控、更可复现。",
+     "site": "https://mlflow.org"
+    },
+    {
+     "repo": "dmlc/xgboost",
+     "url": "https://github.com/dmlc/xgboost",
+     "owner": "dmlc",
+     "stars": 29150,
+     "updated": "2026-12-23",
+     "lists": [
+      "daily"
+     ],
+     "desc": "XGBoost 是一个高性能的梯度提升树（GBDT）机器学习库，用来训练预测模型。它把大量弱决策树逐步组合成强模型，既能处理分类也能处理回归任务，并支持分布式训练，可跑在单机、Spark、Flink 等环境。比如预测用户是否会流失、评估贷款违约风险，都可以用它快速建模。",
+     "site": "https://xgboost.readthedocs.io/"
+    }
+   ]
+  },
+  {
+   "name": "开发工具与框架",
+   "emoji": "🛠",
+   "items": [
+    {
+     "repo": "n8n-io/n8n",
+     "url": "https://github.com/n8n-io/n8n",
+     "owner": "n8n-io",
+     "stars": 215110,
+     "updated": "2026-12-23",
+     "lists": [
+      "daily"
+     ],
+     "desc": "n8n 是一个开源的工作流自动化平台，让你用拖拽节点的方式把各种应用和服务串起来，同时还能插入自定义代码。它内置 AI 能力，支持 400 多个集成，可自托管或使用云版。比如你可以设置「收到新邮件时自动提取内容、调用 AI 总结后发到 Slack」，无需从零写代码，适合想快速搭建自动化流程的开发者或团队。",
+     "site": "https://n8n.io"
+    },
+    {
+     "repo": "golang/go",
+     "url": "https://github.com/golang/go",
+     "owner": "golang",
+     "stars": 138384,
+     "updated": "2026-12-23",
+     "lists": [
+      "daily"
+     ],
+     "desc": "Go 是 Google 推出的开源编程语言，主打简洁语法、内置并发和快速编译，编译成单个可执行文件，部署省心。它解决了大型服务开发中编译慢、并发难写、依赖混乱的问题，常用于云原生后端、微服务、命令行工具和网络服务，比如 Docker、Kubernetes 都是用 Go 写的。",
+     "site": "https://go.dev"
+    },
+    {
+     "repo": "electron/electron",
+     "url": "https://github.com/electron/electron",
+     "owner": "electron",
+     "stars": 124498,
+     "updated": "2026-12-23",
+     "lists": [
+      "daily"
+     ],
+     "desc": "Electron 是一个用 JavaScript、HTML 和 CSS 构建跨平台桌面应用的框架。它把 Chromium 浏览器内核和 Node.js 打包进同一个运行时，让前端开发者无需学习 C++ 或各平台原生 API，就能写出在 Windows、macOS、Linux 上运行的桌面软件。VS Code、Slack、Figma 桌面版等知名应用都是用它开发的，适合快速把网页应用变成桌面程序。",
+     "site": "https://electronjs.org"
+    },
+    {
+     "repo": "mrdoob/three.js",
+     "url": "https://github.com/mrdoob/three.js",
+     "owner": "mrdoob",
+     "stars": 122266,
+     "updated": "2026-12-23",
+     "lists": [
+      "daily"
+     ],
+     "desc": "three.js 是一个基于 JavaScript 的 3D 图形库，让开发者不用深入 WebGL 底层就能在网页里创建和渲染三维场景。它封装了相机、灯光、材质、几何体、动画和加载器等常用能力，支持 WebGL2、WebGPU 以及 WebXR，可用于制作产品展示、数据可视化、网页游戏和 VR/AR 体验。比如在电商页面里放一个可旋转查看的 3D 商品模型，用几行代码就能实现。",
+     "site": "https://threejs.org/"
+    },
+    {
+     "repo": "gohugoio/hugo",
+     "url": "https://github.com/gohugoio/hugo",
+     "owner": "gohugoio",
+     "stars": 90847,
+     "updated": "2026-12-23",
+     "lists": [
+      "daily"
+     ],
+     "desc": "Hugo 是一个用 Go 编写的静态网站生成器，号称全球最快的建站框架。你只需写 Markdown 内容并套用主题模板，它就能在几秒内把整站编译成纯静态 HTML，无需数据库和服务器端程序。适合搭建个人博客、产品文档站和企业官网，例如写一篇新文章后运行一条命令即可生成可部署到任意静态托管平台的完整网站。",
+     "site": "https://gohugo.io"
+    },
+    {
+     "repo": "appwrite/appwrite",
+     "url": "https://github.com/appwrite/appwrite",
+     "owner": "appwrite",
+     "stars": 59204,
+     "updated": "2026-12-23",
+     "lists": [
+      "daily"
+     ],
+     "desc": "Appwrite 是一个开源的后端云平台，把用户认证、数据库、文件存储、云函数、消息推送、实时订阅和网站托管等常用后端能力打包好，开发者不用自己搭服务器就能直接调用。它相当于开源的 Firebase 替代品，支持 Web、Flutter、Android、iOS 等多种客户端。比如你想快速做一个带登录、图片上传和实时聊天的 App，接入 Appwrite 后只需写前端代码，后端基础设施它全包了。",
+     "site": "https://appwrite.io"
+    },
+    {
+     "repo": "evanw/esbuild",
+     "url": "https://github.com/evanw/esbuild",
+     "owner": "evanw",
+     "stars": 40302,
+     "updated": "2026-08-09",
+     "lists": [
+      "daily"
+     ],
+     "desc": "esbuild 是一个用 Go 编写的极速网页打包工具，能把 JavaScript、TypeScript、JSX、CSS 等源码打包压缩成浏览器可用的文件。它解决了传统打包器（如 webpack）构建慢、配置复杂的问题，速度通常快 10 到 100 倍。比如一个中型 React 项目，esbuild 能在不到一秒内完成打包，适合开发时的热更新和 CI 构建，也常被 Vite 等工具作为底层引擎使用。",
+     "site": "https://esbuild.github.io/"
+    },
+    {
+     "repo": "solidjs/solid",
+     "url": "https://github.com/solidjs/solid",
+     "owner": "solidjs",
+     "stars": 37174,
+     "updated": "2026-12-23",
+     "lists": [
+      "daily"
+     ],
+     "desc": "Solid 是一个用 TypeScript 编写的声明式 JavaScript 前端框架，专门用来构建用户界面。它最大的特点是采用细粒度响应式更新：通过代理追踪数据依赖，数据一变就只更新对应的那一小块 DOM，而不像 React 那样重新渲染整个组件。因此它性能很高、包体小，同时写法接近 React 的 JSX，上手容易。适合想兼顾开发体验和运行效率的 Web 项目，比如做数据看板或交互复杂的单页应用。",
+     "site": "https://solidjs.com"
+    },
+    {
+     "repo": "pydantic/pydantic",
+     "url": "https://github.com/pydantic/pydantic",
+     "owner": "pydantic",
+     "stars": 30109,
+     "updated": "2026-12-22",
+     "lists": [
+      "daily"
+     ],
+     "desc": "Pydantic 是一个基于 Python 类型注解的数据校验库，能自动检查输入数据是否符合预期格式。比如你定义一个用户模型，包含姓名和年龄字段，Pydantic 会在解析 JSON 时自动验证类型、转换数据并给出清晰的错误提示。它广泛用于 API 请求校验、配置加载和 JSON Schema 生成，是 FastAPI 等框架的核心依赖。",
+     "site": "https://pydantic.dev/docs/validation"
+    },
+    {
+     "repo": "eslint/eslint",
+     "url": "https://github.com/eslint/eslint",
+     "owner": "eslint",
+     "stars": 27770,
+     "updated": "2026-12-23",
+     "lists": [
+      "daily"
+     ],
+     "desc": "ESLint 是一个 JavaScript 代码检查工具，用来在写代码时自动发现并修复潜在问题，比如变量未定义、使用了不推荐的写法、代码风格不统一等。它通过可配置的规则集检查代码，能集成到编辑器、构建流程和 CI 中，帮助团队保持代码质量一致，减少低级错误。",
+     "site": "https://eslint.org"
+    }
+   ]
+  },
+  {
+   "name": "数据 / 数据库",
+   "emoji": "💾",
+   "items": [
+    {
+     "repo": "apache/kafka",
+     "url": "https://github.com/apache/kafka",
+     "owner": "apache",
+     "stars": 34433,
+     "updated": "2026-12-23",
+     "lists": [
+      "daily"
+     ],
+     "desc": "Apache Kafka 是一个分布式事件流平台，用来高吞吐、低延迟地收集、存储和转发海量实时数据。它解决了系统之间数据传递慢、易丢失、难扩展的问题，让不同服务能可靠地“订阅”数据变化。比如电商下单后，订单、库存、物流系统都通过 Kafka 实时收到消息，各自处理而不互相阻塞。",
+     "site": "https://kafka.apache.org/"
+    },
+    {
+     "repo": "mongodb/mongo",
+     "url": "https://github.com/mongodb/mongo",
+     "owner": "mongodb",
+     "stars": 28770,
+     "updated": "2026-12-23",
+     "lists": [
+      "daily"
+     ],
+     "desc": "MongoDB 是一个开源的文档型 NoSQL 数据库，用 C++ 编写。它把数据存成类似 JSON 的文档，不需要预先设计表结构，字段可以灵活增减，适合快速迭代的业务。它支持副本集高可用、分片水平扩展和丰富的查询索引，常用于电商商品、日志、内容管理等场景，比如把一篇带嵌套评论的文章整体存成一条文档，读写都很方便。",
+     "site": "https://www.mongodb.com/"
+    }
+   ]
+  },
+  {
+   "name": "安全",
+   "emoji": "🔐",
+   "items": [
+    {
+     "repo": "keycloak/keycloak",
+     "url": "https://github.com/keycloak/keycloak",
+     "owner": "keycloak",
+     "stars": 38564,
+     "updated": "2026-12-23",
+     "lists": [
+      "daily"
+     ],
+     "desc": "Keycloak 是一个开源的身份与访问管理平台，帮应用统一解决登录、注册、权限和单点登录问题。它支持 OIDC、SAML 等标准协议，可对接企业已有的账号体系，让多个系统共享同一套登录状态。比如公司有十几个内部系统，接入 Keycloak 后员工只需登录一次，就能访问所有系统，管理员也能集中管理用户和角色权限。",
+     "site": "https://www.keycloak.org"
+    }
+   ]
+  }
+ ],
+ "kind": "daily"
+}
