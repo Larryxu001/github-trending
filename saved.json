@@ -1681,6 +1681,20 @@
    "tags": [],
    "saved_at": "2026-12-23",
    "source": "feishu"
+  },
+  {
+   "repo": "joutvhu/muse-assistant",
+   "url": "https://github.com/joutvhu/muse-assistant",
+   "owner": "joutvhu",
+   "stars": 1,
+   "category": "Agent 基础设施与框架",
+   "emoji": "🤖",
+   "desc": "这是一个让终端和 AI 助手（如 Claude Code、Cursor）直接连接 Meta Muse 云 AI 代理的命令行工具与 MCP 服务器。登录一次后无需打开浏览器，就能在命令行发消息、管理多线程对话、浏览信息流与目标、审批权限请求，并自动下载生成的图片视频。它解决了 AI 客户端无法访问个人 Muse 工作区的问题，例如让 Claude Code 直接调用 Muse 云端 VM 执行网页任务。",
+   "site": "https://www.npmjs.com/package/muse-assistant",
+   "note": "",
+   "tags": [],
+   "saved_at": "2026-12-24",
+   "source": "feishu"
   }
  ]
 }
