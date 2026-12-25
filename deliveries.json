@@ -38760,5 +38760,181 @@
     }
    }
   ]
+ },
+ "daily:2026-12-25": {
+  "status": "prepared",
+  "report": {
+   "date": "2026-12-25",
+   "new_count": 11,
+   "skipped": 371,
+   "categories": [
+    {
+     "name": "Agent 技能与插件",
+     "emoji": "🧩",
+     "items": [
+      {
+       "repo": "Ebony-Vinyl/dsh-our-free-model",
+       "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+       "owner": "Ebony-Vinyl",
+       "stars": 93566,
+       "updated": "2026-12-03",
+       "lists": [
+        "monthly"
+       ],
+       "desc": "这是一个 dsh 插件，安装后无需登录、注册或填写 API Key，就能直接调用 DeepSeek V4.1 Flash、Kimi K3 等前沿大模型，而且完全免费、不限用量。它解决的是使用 AI 模型时门槛高、配置繁琐、费用贵的问题，让开发者或普通用户开箱即用。比如你在 dsh 里做 AI 助手开发，装上它就能立刻调用模型测试，省去申请密钥和付费的麻烦。",
+       "site": "无"
+      },
+      {
+       "repo": "AgriciDaniel/claude-seo",
+       "url": "https://github.com/AgriciDaniel/claude-seo",
+       "owner": "AgriciDaniel",
+       "stars": 34438,
+       "updated": "2026-12-01",
+       "lists": [
+        "daily",
+        "monthly",
+        "weekly"
+       ],
+       "desc": "这是一个给 Claude Code 用的 SEO 技能包，内置 26 个子技能和 19 个子代理，覆盖技术 SEO、E-E-A-T、结构化数据、GEO/AEO、外链、本地 SEO、电商和国际 SEO 等场景，还能生成 PDF/Excel 报告。它解决的是营销人员做 SEO 时工具分散、流程繁琐的问题，比如输入网站地址就能自动检查 Lighthouse 代理浏览、llms.txt 等 AI 时代新指标并输出优化建议。",
+       "site": "https://skool.com/ai-marketing-hub-pro"
+      },
+      {
+       "repo": "wondelai/skills",
+       "url": "https://github.com/wondelai/skills",
+       "owner": "wondelai",
+       "stars": 3829,
+       "updated": "2026-12-24",
+       "lists": [
+        "monthly"
+       ],
+       "desc": "这是一个面向 AI 编程助手的技能包合集，把畅销商业、营销、用户体验和代码质量书籍里的方法论整理成 50 个可调用的技能和 12 条引导式流程，供 Claude Code、Codex、Cursor 等支持 agentskills.io 的智能体使用。它解决的是 AI 助手缺乏系统化专业框架的问题，让用户能直接调用成熟方法论来完成市场分析、产品设计或代码审查等任务。",
+       "site": "https://skills.wondel.ai"
+      }
+     ]
+    },
+    {
+     "name": "Agent 基础设施与框架",
+     "emoji": "🤖",
+     "items": [
+      {
+       "repo": "TauricResearch/TradingAgents",
+       "url": "https://github.com/TauricResearch/TradingAgents",
+       "owner": "TauricResearch",
+       "stars": 124934,
+       "updated": "2026-12-01",
+       "lists": [
+        "daily",
+        "weekly"
+       ],
+       "desc": "TradingAgents 是一个基于大语言模型的多智能体金融交易框架，把分析师、研究员、交易员和风控等角色拆成不同 AI 智能体，让它们像真实交易团队一样分工讨论、互相质疑，最终给出交易决策。它解决的是单一模型难以兼顾多角度分析的问题，可用于研究多智能体协作在量化交易中的效果，例如让看多和看空的智能体辩论后再下单。",
+       "site": "https://arxiv.org/pdf/2412.20138"
+      }
+     ]
+    },
+    {
+     "name": "AI / 大模型",
+     "emoji": "🧠",
+     "items": [
+      {
+       "repo": "f/prompts.chat",
+       "url": "https://github.com/f/prompts.chat",
+       "owner": "f",
+       "stars": 180942,
+       "updated": "2026-12-24",
+       "lists": [
+        "daily"
+       ],
+       "desc": "这是一个开源的提示词分享与收集平台，前身是 Awesome ChatGPT Prompts。用户可以浏览、搜索和收藏社区贡献的各类提示词，覆盖写作、编程、学习、办公等场景，比如直接找到“帮我润色英文邮件”或“解释这段代码”的现成模板。它还支持企业自行部署，数据完全私有，适合团队内部沉淀和复用提示词资产。",
+       "site": "https://prompts.chat"
+      },
+      {
+       "repo": "BerriAI/litellm",
+       "url": "https://github.com/BerriAI/litellm",
+       "owner": "BerriAI",
+       "stars": 65737,
+       "updated": "2026-12-24",
+       "lists": [
+        "daily"
+       ],
+       "desc": "LiteLLM 是一个统一调用各家大模型的 AI 网关，让你用 OpenAI 的接口格式去访问 100 多种模型服务，比如 OpenAI、Anthropic、Azure、Bedrock、VertexAI 等。它解决了多平台接口不统一、密钥管理混乱的问题，还自带成本统计、限流、负载均衡和日志记录。例如你只需改一行 base_url，就能把 GPT 请求切换到 Claude 或本地 vLLM 模型。",
+       "site": "https://docs.litellm.ai/docs/"
+      },
+      {
+       "repo": "Thysrael/Horizon",
+       "url": "https://github.com/Thysrael/Horizon",
+       "owner": "Thysrael",
+       "stars": 16780,
+       "updated": "2026-12-24",
+       "lists": [
+        "daily"
+       ],
+       "desc": "Horizon 是一个用 AI 打造的个性化新闻雷达，能自动抓取你关心的资讯源，借助大模型筛选、总结并生成中英文双语每日简报，还能通过飞书机器人或 Webhook 推送到你手上。它解决信息过载、手动筛选费时的问题，比如你只需配置好关键词和来源，每天早上就能收到一份精炼的行业动态摘要，无需自己刷遍各个网站。",
+       "site": "https://www.horizon1123.top"
+      },
+      {
+       "repo": "google-gemini/demolab",
+       "url": "https://github.com/google-gemini/demolab",
+       "owner": "google-gemini",
+       "stars": 9216,
+       "updated": "2026-12-24",
+       "lists": [
+        "daily"
+       ],
+       "desc": "这是 Google Gemini 团队公开的一套技能、提示词和脚本集合，用来搭建并复现 Gemini 模型的演示项目。它把官方演示里用到的提示词模板、调用脚本和操作流程整理出来，方便开发者照着复刻或改造自己的 AI 应用，比如快速搭一个 Gemini 对话或图像理解 demo，省去从零摸索提示词和接口调用的时间。",
+       "site": "无"
+      }
+     ]
+    },
+    {
+     "name": "安全",
+     "emoji": "🔐",
+     "items": [
+      {
+       "repo": "pydantic/monty",
+       "url": "https://github.com/pydantic/monty",
+       "owner": "pydantic",
+       "stars": 9808,
+       "updated": "2026-12-24",
+       "lists": [
+        "daily"
+       ],
+       "desc": "Monty 是一个用 Rust 编写的安全 Python 沙箱，专门用来运行 AI 生成的代码。它把 Python 解释器隔离在受控环境中，限制文件、网络等危险操作，避免模型生成的代码误删数据或执行恶意指令。比如让 AI 代理自动写脚本处理表格时，可先用 Monty 跑一遍验证，安全后再放行。",
+       "site": "https://pydantic.dev/docs/monty/"
+      },
+      {
+       "repo": "anthropics/sandbox-runtime",
+       "url": "https://github.com/anthropics/sandbox-runtime",
+       "owner": "anthropics",
+       "stars": 8273,
+       "updated": "2026-12-23",
+       "lists": [
+        "daily"
+       ],
+       "desc": "这是一个轻量级沙箱工具，能在操作系统层面限制任意进程的文件访问和网络连接，而且不需要 Docker 等容器技术。它解决的是“运行不受信任的代码时怕它乱改文件、乱连网络”的问题。比如让 AI 代理执行脚本时，可以只允许它读写指定目录、禁止联网，从而降低误操作或恶意行为带来的风险。",
+       "site": "无"
+      }
+     ]
+    },
+    {
+     "name": "其他",
+     "emoji": "📦",
+     "items": [
+      {
+       "repo": "x119/OpenIHU",
+       "url": "https://github.com/x119/OpenIHU",
+       "owner": "x119",
+       "stars": 205,
+       "updated": "2026-12-23",
+       "lists": [
+        "daily"
+       ],
+       "desc": "OpenIHU 是一个用 Python 编写的沃尔沃汽车远程控制工具，让你通过命令行或脚本直接操作自己的沃尔沃车辆。它可以查询车辆状态、远程启动或预热、锁车解锁、查看位置和油耗等信息，解决官方 App 功能有限、无法自动化的问题。例如可以写个定时脚本，每天早上自动预热车辆再出发。",
+       "site": "无"
+      }
+     ]
+    }
+   ],
+   "kind": "daily"
+  }
  }
 }
