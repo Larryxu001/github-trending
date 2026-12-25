@@ -78,7 +78,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-10-07T10:00:10.164331+08:00",
-   "last_seen": "2026-12-25T17:00:45.554972+08:00"
+   "last_seen": "2026-12-25T20:00:46.671660+08:00"
   },
   "mattpocock/skills": {
    "repo": "mattpocock/skills",
@@ -210,7 +210,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-10-07T10:00:13.945480+08:00",
-   "last_seen": "2026-12-25T17:00:45.554985+08:00"
+   "last_seen": "2026-12-25T20:00:51.848807+08:00"
   },
   "affaan-m/ECC": {
    "repo": "affaan-m/ECC",
@@ -725,7 +725,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-10-07T10:00:27.897372+08:00",
-   "last_seen": "2026-12-25T17:00:45.554981+08:00"
+   "last_seen": "2026-12-25T20:00:49.275613+08:00"
   },
   "Panniantong/Agent-Reach": {
    "repo": "Panniantong/Agent-Reach",
@@ -1308,7 +1308,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-10-09T19:07:06.596543+08:00",
-   "last_seen": "2026-12-25T17:00:45.554978+08:00"
+   "last_seen": "2026-12-25T20:00:50.130903+08:00"
   },
   "pingdotgg/t3code": {
    "repo": "pingdotgg/t3code",
@@ -1335,7 +1335,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-10-09T19:07:07.458382+08:00",
-   "last_seen": "2026-12-25T17:00:46.417790+08:00"
+   "last_seen": "2026-12-25T20:00:51.848813+08:00"
   },
   "Robbyant/lingbot-map": {
    "repo": "Robbyant/lingbot-map",
@@ -2432,7 +2432,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-10-17T20:00:41.381272+08:00",
-   "last_seen": "2026-12-25T17:00:45.554945+08:00"
+   "last_seen": "2026-12-25T20:00:47.539246+08:00"
   },
   "anomalyco/opencode": {
    "repo": "anomalyco/opencode",
@@ -2682,7 +2682,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-10-20T20:00:46.108910+08:00",
-   "last_seen": "2026-12-25T17:00:45.554974+08:00"
+   "last_seen": "2026-12-25T20:00:48.393835+08:00"
   },
   "vllm-project/vllm": {
    "repo": "vllm-project/vllm",
@@ -4275,7 +4275,7 @@
    "updated": "2026-11-28",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-11-02T20:00:54.939094+08:00",
-   "last_seen": "2026-12-25T17:00:45.554936+08:00"
+   "last_seen": "2026-12-25T20:00:46.671653+08:00"
   },
   "floci-io/floci": {
    "repo": "floci-io/floci",
@@ -4626,7 +4626,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-11-04T23:00:53.971446+08:00",
-   "last_seen": "2026-12-25T17:00:46.417854+08:00"
+   "last_seen": "2026-12-25T20:00:45.768935+08:00"
   },
   "lz4/lz4": {
    "repo": "lz4/lz4",
@@ -5910,7 +5910,7 @@
    "updated": "2026-12-22",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-11-15T23:00:45.013188+08:00",
-   "last_seen": "2026-12-25T17:00:46.417857+08:00"
+   "last_seen": "2026-12-25T20:00:52.719448+08:00"
   },
   "ggml-org/ggml": {
    "repo": "ggml-org/ggml",
@@ -5963,7 +5963,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-11-15T23:00:46.542393+08:00",
-   "last_seen": "2026-12-25T17:00:45.554970+08:00"
+   "last_seen": "2026-12-25T20:00:50.130899+08:00"
   },
   "NVIDIA/SkillEvaluator": {
    "repo": "NVIDIA/SkillEvaluator",
@@ -6092,7 +6092,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-11-16T23:00:45.388370+08:00",
-   "last_seen": "2026-12-25T17:00:45.554958+08:00"
+   "last_seen": "2026-12-25T20:00:50.130887+08:00"
   },
   "google-research/paper-orchestra": {
    "repo": "google-research/paper-orchestra",
@@ -6906,7 +6906,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-04T20:00:46.164137+08:00",
-   "last_seen": "2026-12-25T17:00:46.417833+08:00"
+   "last_seen": "2026-12-25T20:00:50.130893+08:00"
   },
   "andrewyng/openworker": {
    "repo": "andrewyng/openworker",
@@ -7000,7 +7000,7 @@
    "updated": "2026-12-21",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-04T20:00:49.259122+08:00",
-   "last_seen": "2026-12-25T17:00:45.554960+08:00"
+   "last_seen": "2026-12-25T20:00:48.393864+08:00"
   },
   "Infisical/infisical": {
    "repo": "Infisical/infisical",
@@ -7115,9 +7115,10 @@
    "repo": "jundot/omlx",
    "lists": [
     "daily",
+    "monthly",
     "weekly"
    ],
-   "stars": 25644,
+   "stars": 26272,
    "owner": "jundot",
    "homepage": "https://omlx.ai",
    "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
@@ -7130,21 +7131,22 @@
     "mlx",
     "openai-api"
    ],
-   "updated": "2026-12-13",
-   "metadata_date": "2026-12-14",
+   "updated": "2026-12-23",
+   "metadata_date": "2026-12-25",
    "first_seen": "2026-12-05T20:00:42.196733+08:00",
-   "last_seen": "2026-12-14T17:00:43.638720+08:00"
+   "last_seen": "2026-12-25T20:00:53.931495+08:00"
   },
   "unslothai/unsloth": {
    "repo": "unslothai/unsloth",
    "lists": [
     "daily",
+    "monthly",
     "weekly"
    ],
-   "stars": 84169,
+   "stars": 85161,
    "owner": "unslothai",
    "homepage": "https://unsloth.ai",
-   "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
    "language": "Python",
    "topics": [
     "agent",
@@ -7168,10 +7170,10 @@
     "ui",
     "unsloth"
    ],
-   "updated": "2026-12-15",
-   "metadata_date": "2026-12-16",
+   "updated": "2026-12-25",
+   "metadata_date": "2026-12-25",
    "first_seen": "2026-12-05T20:00:43.089738+08:00",
-   "last_seen": "2026-12-16T17:00:48.024232+08:00"
+   "last_seen": "2026-12-25T20:00:53.040200+08:00"
   },
   "Niko1221/Strata": {
    "repo": "Niko1221/Strata",
@@ -7293,9 +7295,10 @@
    "repo": "jesdga95/basalt",
    "lists": [
     "daily",
+    "monthly",
     "weekly"
    ],
-   "stars": 8555,
+   "stars": 9893,
    "owner": "jesdga95",
    "homepage": "https://basaltllm.com",
    "description": "Local inference engine optimized for NVIDIA Blackwell",
@@ -7308,10 +7311,10 @@
     "moe",
     "nvidia"
    ],
-   "updated": "2026-12-19",
-   "metadata_date": "2026-12-20",
+   "updated": "2026-12-25",
+   "metadata_date": "2026-12-25",
    "first_seen": "2026-12-07T08:00:48.063309+08:00",
-   "last_seen": "2026-12-20T20:00:46.089329+08:00"
+   "last_seen": "2026-12-25T20:00:46.171510+08:00"
   },
   "magnitudedev/magnitude": {
    "repo": "magnitudedev/magnitude",
@@ -7480,7 +7483,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-07T20:00:48.363097+08:00",
-   "last_seen": "2026-12-25T17:00:45.554906+08:00"
+   "last_seen": "2026-12-25T20:00:47.539255+08:00"
   },
   "helm/helm": {
    "repo": "helm/helm",
@@ -7777,7 +7780,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-09T20:00:47.537777+08:00",
-   "last_seen": "2026-12-25T17:00:45.554952+08:00"
+   "last_seen": "2026-12-25T20:00:47.539269+08:00"
   },
   "ethanplusai/sellbird": {
    "repo": "ethanplusai/sellbird",
@@ -7906,7 +7909,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-10T20:00:46.430277+08:00",
-   "last_seen": "2026-12-25T17:00:45.554929+08:00"
+   "last_seen": "2026-12-25T20:00:45.768962+08:00"
   },
   "forcedotcom/sf-skills": {
    "repo": "forcedotcom/sf-skills",
@@ -8580,7 +8583,7 @@
    "updated": "2026-12-23",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-15T20:00:58.669505+08:00",
-   "last_seen": "2026-12-25T17:00:45.554941+08:00"
+   "last_seen": "2026-12-25T20:00:46.671670+08:00"
   },
   "shanraisshan/claude-code-best-practice": {
    "repo": "shanraisshan/claude-code-best-practice",
@@ -8618,7 +8621,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-16T20:00:44.074687+08:00",
-   "last_seen": "2026-12-25T17:00:45.554947+08:00"
+   "last_seen": "2026-12-25T20:00:47.539218+08:00"
   },
   "Zaneris/passenger": {
    "repo": "Zaneris/passenger",
@@ -8765,7 +8768,7 @@
    "updated": "2026-12-21",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-16T20:00:57.022664+08:00",
-   "last_seen": "2026-12-25T17:00:45.554976+08:00"
+   "last_seen": "2026-12-25T20:00:47.539282+08:00"
   },
   "google-gemini/gemini-skills": {
    "repo": "google-gemini/gemini-skills",
@@ -8787,7 +8790,7 @@
    "updated": "2026-12-18",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-17T20:00:47.467493+08:00",
-   "last_seen": "2026-12-25T17:00:45.554954+08:00"
+   "last_seen": "2026-12-25T20:00:49.275595+08:00"
   },
   "commaai/openpilot": {
    "repo": "commaai/openpilot",
@@ -8832,7 +8835,7 @@
    "updated": "2026-12-19",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-18T20:00:55.365424+08:00",
-   "last_seen": "2026-12-25T17:00:45.554925+08:00"
+   "last_seen": "2026-12-25T20:00:45.768955+08:00"
   },
   "Ray-lea/Argus": {
    "repo": "Ray-lea/Argus",
@@ -8856,7 +8859,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-18T20:00:57.085924+08:00",
-   "last_seen": "2026-12-25T17:00:45.554964+08:00"
+   "last_seen": "2026-12-25T20:00:49.275565+08:00"
   },
   "unitycatalog/unitycatalog": {
    "repo": "unitycatalog/unitycatalog",
@@ -8910,7 +8913,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-18T20:01:00.706552+08:00",
-   "last_seen": "2026-12-25T17:00:45.554939+08:00"
+   "last_seen": "2026-12-25T20:00:46.671665+08:00"
   },
   "NVIDIA/physicsnemo": {
    "repo": "NVIDIA/physicsnemo",
@@ -9049,7 +9052,7 @@
    "updated": "2026-08-03",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-19T20:00:45.934933+08:00",
-   "last_seen": "2026-12-25T17:00:45.554980+08:00"
+   "last_seen": "2026-12-25T20:00:51.848749+08:00"
   },
   "seemoo-lab/openhaystack": {
    "repo": "seemoo-lab/openhaystack",
@@ -9109,7 +9112,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-19T20:00:47.534738+08:00",
-   "last_seen": "2026-12-25T17:00:46.417828+08:00"
+   "last_seen": "2026-12-25T20:00:49.275609+08:00"
   },
   "HKUDS/Vibe-Trading": {
    "repo": "HKUDS/Vibe-Trading",
@@ -9137,14 +9140,15 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-19T20:00:48.325830+08:00",
-   "last_seen": "2026-12-25T17:00:45.554968+08:00"
+   "last_seen": "2026-12-25T20:00:47.539275+08:00"
   },
   "1jehuang/jcode": {
    "repo": "1jehuang/jcode",
    "lists": [
-    "daily"
+    "daily",
+    "weekly"
    ],
-   "stars": 23914,
+   "stars": 24038,
    "owner": "1jehuang",
    "homepage": "https://jcode.sh",
    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
@@ -9163,10 +9167,10 @@
     "terminal",
     "tui"
    ],
-   "updated": "2026-12-23",
-   "metadata_date": "2026-12-24",
+   "updated": "2026-12-25",
+   "metadata_date": "2026-12-25",
    "first_seen": "2026-12-20T23:00:48.058626+08:00",
-   "last_seen": "2026-12-24T05:00:45.176588+08:00"
+   "last_seen": "2026-12-25T20:00:50.482043+08:00"
   },
   "google-research/harness2": {
    "repo": "google-research/harness2",
@@ -9251,7 +9255,7 @@
    "updated": "2026-12-22",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-21T20:00:56.058599+08:00",
-   "last_seen": "2026-12-25T17:00:46.417842+08:00"
+   "last_seen": "2026-12-25T20:00:47.539262+08:00"
   },
   "deepseek-ai/3FS": {
    "repo": "deepseek-ai/3FS",
@@ -9274,7 +9278,7 @@
    "updated": "2026-12-23",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-21T20:00:56.901723+08:00",
-   "last_seen": "2026-12-25T17:00:45.554933+08:00"
+   "last_seen": "2026-12-25T20:00:45.768970+08:00"
   },
   "HuskerMinion/techo5": {
    "repo": "HuskerMinion/techo5",
@@ -9325,7 +9329,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-22T14:00:46.364453+08:00",
-   "last_seen": "2026-12-25T17:00:45.554983+08:00"
+   "last_seen": "2026-12-25T20:00:50.130858+08:00"
   },
   "NVIDIA/NOCA": {
    "repo": "NVIDIA/NOCA",
@@ -9358,7 +9362,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-22T20:00:47.659662+08:00",
-   "last_seen": "2026-12-25T17:00:45.554951+08:00"
+   "last_seen": "2026-12-25T20:00:46.671644+08:00"
   },
   "twbs/bootstrap": {
    "repo": "twbs/bootstrap",
@@ -9403,12 +9407,13 @@
   "Jakubantalik/transitions.dev": {
    "repo": "Jakubantalik/transitions.dev",
    "lists": [
-    "daily"
+    "daily",
+    "weekly"
    ],
-   "stars": 7825,
+   "stars": 7972,
    "owner": "Jakubantalik",
    "homepage": "https://transitions.dev/",
-   "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+   "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
    "language": "HTML",
    "topics": [
     "design",
@@ -9420,10 +9425,10 @@
     "ux",
     "ux-design"
    ],
-   "updated": "2026-12-23",
-   "metadata_date": "2026-12-24",
+   "updated": "2026-12-24",
+   "metadata_date": "2026-12-25",
    "first_seen": "2026-12-22T20:00:56.946469+08:00",
-   "last_seen": "2026-12-24T05:00:45.176613+08:00"
+   "last_seen": "2026-12-25T20:00:52.219136+08:00"
   },
   "vitejs/vite": {
    "repo": "vitejs/vite",
@@ -9487,7 +9492,7 @@
    "lists": [
     "daily"
    ],
-   "stars": 29408,
+   "stars": 30110,
    "owner": "mlflow",
    "homepage": "https://mlflow.org",
    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
@@ -9514,10 +9519,10 @@
     "self-hosted",
     "tracing"
    ],
-   "updated": "2026-12-23",
-   "metadata_date": "2026-12-24",
+   "updated": "2026-12-25",
+   "metadata_date": "2026-12-25",
    "first_seen": "2026-12-24T08:00:43.775029+08:00",
-   "last_seen": "2026-12-24T17:00:46.921845+08:00"
+   "last_seen": "2026-12-25T20:00:47.039089+08:00"
   },
   "pydantic/pydantic": {
    "repo": "pydantic/pydantic",
@@ -9796,7 +9801,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-24T20:00:46.317425+08:00",
-   "last_seen": "2026-12-25T17:00:45.554931+08:00"
+   "last_seen": "2026-12-25T20:00:46.671614+08:00"
   },
   "f/prompts.chat": {
    "repo": "f/prompts.chat",
@@ -9864,7 +9869,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-24T20:00:51.579178+08:00",
-   "last_seen": "2026-12-25T17:00:46.417847+08:00"
+   "last_seen": "2026-12-25T20:00:52.719392+08:00"
   },
   "anthropics/sandbox-runtime": {
    "repo": "anthropics/sandbox-runtime",
@@ -9901,7 +9906,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-24T20:00:53.292597+08:00",
-   "last_seen": "2026-12-25T17:00:46.417850+08:00"
+   "last_seen": "2026-12-25T20:00:49.275602+08:00"
   },
   "x119/OpenIHU": {
    "repo": "x119/OpenIHU",
@@ -9922,6 +9927,7 @@
   "ccch1mneyyy/dsh-Go": {
    "repo": "ccch1mneyyy/dsh-Go",
    "lists": [
+    "daily",
     "monthly"
    ],
    "stars": 76124,
@@ -9945,13 +9951,114 @@
    "updated": "2026-12-24",
    "metadata_date": "2026-12-25",
    "first_seen": "2026-12-25T17:00:45.917641+08:00",
-   "last_seen": "2026-12-25T17:00:45.917655+08:00"
+   "last_seen": "2026-12-25T20:00:45.768966+08:00"
+  },
+  "Gamer92000/echo-dot-assist": {
+   "repo": "Gamer92000/echo-dot-assist",
+   "lists": [
+    "daily"
+   ],
+   "stars": 3520,
+   "owner": "Gamer92000",
+   "homepage": "",
+   "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+   "language": "C",
+   "topics": [
+    "assist",
+    "echo-dot",
+    "esphome-api",
+    "home-assistant",
+    "music-assistant",
+    "sendspin",
+    "voice-assistant"
+   ],
+   "updated": "2026-12-25",
+   "metadata_date": "2026-12-25",
+   "first_seen": "2026-12-25T20:00:47.893587+08:00",
+   "last_seen": "2026-12-25T20:00:47.893598+08:00"
+  },
+  "ccch1mneyyy/dsh-TUI": {
+   "repo": "ccch1mneyyy/dsh-TUI",
+   "lists": [
+    "daily"
+   ],
+   "stars": 9498,
+   "owner": "ccch1mneyyy",
+   "homepage": "https://tui.chimneys.ai/",
+   "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+   "language": "TypeScript",
+   "topics": [
+    "claude-code",
+    "coding-agent",
+    "deepseek",
+    "deepseek-harness",
+    "dsh-plugin",
+    "ink",
+    "react",
+    "terminal",
+    "tui"
+   ],
+   "updated": "2026-12-25",
+   "metadata_date": "2026-12-25",
+   "first_seen": "2026-12-25T20:00:48.775365+08:00",
+   "last_seen": "2026-12-25T20:00:48.775378+08:00"
+  },
+  "armanlife/arman-vpn-client": {
+   "repo": "armanlife/arman-vpn-client",
+   "lists": [
+    "daily"
+   ],
+   "stars": 2171,
+   "owner": "armanlife",
+   "homepage": "https://t.me/ArmanVPNClient",
+   "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+   "language": "Go",
+   "topics": [
+    "android-vpn",
+    "fastly",
+    "firefox-vpn",
+    "free-to-use",
+    "masque",
+    "unofficial",
+    "vpn",
+    "vpn-client"
+   ],
+   "updated": "2026-12-22",
+   "metadata_date": "2026-12-25",
+   "first_seen": "2026-12-25T20:00:49.630702+08:00",
+   "last_seen": "2026-12-25T20:00:49.630713+08:00"
+  },
+  "0x0funky/agent-sprite-forge": {
+   "repo": "0x0funky/agent-sprite-forge",
+   "lists": [
+    "daily"
+   ],
+   "stars": 7178,
+   "owner": "0x0funky",
+   "homepage": "",
+   "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+   "language": "Python",
+   "topics": [
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "gemini",
+    "grok",
+    "grok-build",
+    "pixel-art",
+    "sprite-generator"
+   ],
+   "updated": "2026-12-24",
+   "metadata_date": "2026-12-25",
+   "first_seen": "2026-12-25T20:00:51.348616+08:00",
+   "last_seen": "2026-12-25T20:00:51.348627+08:00"
   }
  },
- "last_collected": "2026-12-25T17:00:46.417872+08:00",
+ "last_collected": "2026-12-25T20:00:54.431595+08:00",
  "list_counts": {
-  "daily": 18,
+  "daily": 15,
   "weekly": 15,
-  "monthly": 19
+  "monthly": 20
  }
 }
