@@ -2392,5 +2392,35 @@
   "emoji": "📦",
   "desc": "OpenIHU 是一个用 Python 编写的沃尔沃汽车远程控制工具，让你通过命令行或脚本直接操作自己的沃尔沃车辆。它可以查询车辆状态、远程启动或预热、锁车解锁、查看位置和油耗等信息，解决官方 App 功能有限、无法自动化的问题。例如可以写个定时脚本，每天早上自动预热车辆再出发。",
   "site": "无"
+ },
+ "ccch1mneyyy/dsh-Go": {
+  "cat": "移动 / 桌面应用",
+  "emoji": "📱",
+  "desc": "dsh-Go 是一个基于 Flutter 开发的 Android 应用，把 DeepSeek Harness、Claude Code、Codex、Antigravity 等 AI 编程 Agent 装进手机。它既能在手机本机运行这些 Agent，也能远程遥控你的电脑，让你随时随地发起编码任务、查看进度。比如通勤路上用手机让电脑上的 Agent 继续改代码、跑测试，解决离开工位就无法推进开发的问题。",
+  "site": "https://go.chimneys.ai"
+ },
+ "Gamer92000/echo-dot-assist": {
+  "cat": "其他",
+  "emoji": "📦",
+  "desc": "这个项目能把闲置的亚马逊 Echo Dot 2/3 和 Echo 2 改造成本地 Home Assistant 语音卫星。它保留亚马逊的麦克风处理和唤醒词引擎，用一个 C 语言小守护进程替换 Alexa，通过 ESPHome 或 Wyoming 协议接入 Home Assistant，还支持 Music Assistant 多房间音乐、蓝牙音箱和代理，全程不依赖云端。",
+  "site": "无"
+ },
+ "ccch1mneyyy/dsh-TUI": {
+  "cat": "Agent 技能与插件",
+  "emoji": "🧩",
+  "desc": "这是 DeepSeek Harness（DSH）官方首推的终端界面插件，用 TypeScript 和 React/Ink 打造，让 Claude Code、DeepSeek 等编码 Agent 在终端里拥有高性能、低占用的交互界面。它支持流畅的鼠标操作，还带有一只可爱的像素鲸鱼作为视觉点缀，通过 npm 一条命令即可安装。适合经常在终端里跑编码 Agent、希望界面更顺手又不想拖慢机器的开发者。",
+  "site": "https://tui.chimneys.ai/"
+ },
+ "armanlife/arman-vpn-client": {
+  "cat": "安全",
+  "emoji": "🔐",
+  "desc": "这是一个非官方的 Firefox VPN 客户端，用 Go 编写，支持 Android、Windows、macOS 和 Linux。它让你用 Mozilla 账号登录后，在手机或电脑上直接连上 Firefox VPN 服务，省去官方客户端的限制。比如在 Linux 桌面上想用 Firefox VPN 却找不到官方客户端时，就可以用它来建立加密隧道，保护上网流量。",
+  "site": "https://t.me/ArmanVPNClient"
+ },
+ "0x0funky/agent-sprite-forge": {
+  "cat": "Agent 技能与插件",
+  "emoji": "🧩",
+  "desc": "这是一个面向 AI 编程 Agent 的技能包，能把一句文字需求直接变成 2D 游戏美术素材：角色、动作、地图，甚至可在浏览器里玩的完整小游戏。它解决了独立开发者缺美术资源、做原型成本高的问题，例如让 Claude Code 或 Gemini 根据描述生成像素风角色精灵图和行走动画，省去手绘或找素材的时间。",
+  "site": "无"
  }
 }

@@ -39284,5 +39284,133 @@
     }
    }
   ]
+ },
+ "daily:2026-12-26": {
+  "status": "prepared",
+  "report": {
+   "date": "2026-12-26",
+   "new_count": 7,
+   "skipped": 380,
+   "categories": [
+    {
+     "name": "Agent 技能与插件",
+     "emoji": "🧩",
+     "items": [
+      {
+       "repo": "ccch1mneyyy/dsh-TUI",
+       "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+       "owner": "ccch1mneyyy",
+       "stars": 9599,
+       "updated": "2026-12-25",
+       "lists": [
+        "daily"
+       ],
+       "desc": "这是 DeepSeek Harness（DSH）官方首推的终端界面插件，用 TypeScript 和 React/Ink 打造，让 Claude Code、DeepSeek 等编码 Agent 在终端里拥有高性能、低占用的交互界面。它支持流畅的鼠标操作，还带有一只可爱的像素鲸鱼作为视觉点缀，通过 npm 一条命令即可安装。适合经常在终端里跑编码 Agent、希望界面更顺手又不想拖慢机器的开发者。",
+       "site": "https://tui.chimneys.ai/"
+      },
+      {
+       "repo": "0x0funky/agent-sprite-forge",
+       "url": "https://github.com/0x0funky/agent-sprite-forge",
+       "owner": "0x0funky",
+       "stars": 7308,
+       "updated": "2026-12-25",
+       "lists": [
+        "daily"
+       ],
+       "desc": "这是一个面向 AI 编程 Agent 的技能包，能把一句文字需求直接变成 2D 游戏美术素材：角色、动作、地图，甚至可在浏览器里玩的完整小游戏。它解决了独立开发者缺美术资源、做原型成本高的问题，例如让 Claude Code 或 Gemini 根据描述生成像素风角色精灵图和行走动画，省去手绘或找素材的时间。",
+       "site": "无"
+      }
+     ]
+    },
+    {
+     "name": "Agent 基础设施与框架",
+     "emoji": "🤖",
+     "items": [
+      {
+       "repo": "nightly-labs/openbot",
+       "url": "https://github.com/nightly-labs/openbot",
+       "owner": "nightly-labs",
+       "stars": 15654,
+       "updated": "2026-12-09",
+       "lists": [
+        "daily",
+        "monthly",
+        "weekly"
+       ],
+       "desc": "OpenBot 是一个本地优先的桌面工作台，让多个 AI 助手像团队成员一样长期协作。你可以在独立工作区里同时运行 Codex、Claude、Grok，给它们分配任务队列、共享文件、控制浏览器，还能让智能体之间互相沟通。比如让它自动完成调研、写代码、整理资料等连续任务，数据留在本地更安全，适合需要多 AI 协同办公的个人或小团队。",
+       "site": "https://openbot.run/"
+      },
+      {
+       "repo": "n8n-io/nod",
+       "url": "https://github.com/n8n-io/nod",
+       "owner": "n8n-io",
+       "stars": 6479,
+       "updated": "2026-12-03",
+       "lists": [
+        "weekly"
+       ],
+       "desc": "Nod 是 n8n 推出的开源个人 AI 代理，自带一台可操作的电脑。它能在真实网站上替你办事，比如追讨发票、准备通话资料、取消试用订阅，而且动手前会先征求你的同意。它运行在你自己的机器上，模型由你选择，适合想用 AI 自动化日常琐事又注重隐私和可控性的用户。",
+       "site": "https://nod.n8n.io/"
+      }
+     ]
+    },
+    {
+     "name": "移动 / 桌面应用",
+     "emoji": "📱",
+     "items": [
+      {
+       "repo": "ccch1mneyyy/dsh-Go",
+       "url": "https://github.com/ccch1mneyyy/dsh-Go",
+       "owner": "ccch1mneyyy",
+       "stars": 77295,
+       "updated": "2026-12-24",
+       "lists": [
+        "daily",
+        "monthly"
+       ],
+       "desc": "dsh-Go 是一个基于 Flutter 开发的 Android 应用，把 DeepSeek Harness、Claude Code、Codex、Antigravity 等 AI 编程 Agent 装进手机。它既能在手机本机运行这些 Agent，也能远程遥控你的电脑，让你随时随地发起编码任务、查看进度。比如通勤路上用手机让电脑上的 Agent 继续改代码、跑测试，解决离开工位就无法推进开发的问题。",
+       "site": "https://go.chimneys.ai"
+      }
+     ]
+    },
+    {
+     "name": "安全",
+     "emoji": "🔐",
+     "items": [
+      {
+       "repo": "armanlife/arman-vpn-client",
+       "url": "https://github.com/armanlife/arman-vpn-client",
+       "owner": "armanlife",
+       "stars": 2357,
+       "updated": "2026-12-22",
+       "lists": [
+        "daily"
+       ],
+       "desc": "这是一个非官方的 Firefox VPN 客户端，用 Go 编写，支持 Android、Windows、macOS 和 Linux。它让你用 Mozilla 账号登录后，在手机或电脑上直接连上 Firefox VPN 服务，省去官方客户端的限制。比如在 Linux 桌面上想用 Firefox VPN 却找不到官方客户端时，就可以用它来建立加密隧道，保护上网流量。",
+       "site": "https://t.me/ArmanVPNClient"
+      }
+     ]
+    },
+    {
+     "name": "其他",
+     "emoji": "📦",
+     "items": [
+      {
+       "repo": "Gamer92000/echo-dot-assist",
+       "url": "https://github.com/Gamer92000/echo-dot-assist",
+       "owner": "Gamer92000",
+       "stars": 3642,
+       "updated": "2026-12-25",
+       "lists": [
+        "daily"
+       ],
+       "desc": "这个项目能把闲置的亚马逊 Echo Dot 2/3 和 Echo 2 改造成本地 Home Assistant 语音卫星。它保留亚马逊的麦克风处理和唤醒词引擎，用一个 C 语言小守护进程替换 Alexa，通过 ESPHome 或 Wyoming 协议接入 Home Assistant，还支持 Music Assistant 多房间音乐、蓝牙音箱和代理，全程不依赖云端。",
+       "site": "无"
+      }
+     ]
+    }
+   ],
+   "kind": "daily"
+  }
  }
 }
