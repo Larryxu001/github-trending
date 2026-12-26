@@ -154,7 +154,7 @@
  "JetBrains/thinkrail": "2026-11-25",
  "alchaincyf/huashu-design": "2026-10-27",
  "gitroomhq/postiz-app": "2026-11-26",
- "nightly-labs/openbot": "2026-11-26",
+ "nightly-labs/openbot": "2026-12-26",
  "elayadesign/ai-design-skills": "2026-11-27",
  "HKUDS/DeepTutor": "2026-11-27",
  "togg53192-cmd/jailbreaks": "2026-11-27",
@@ -276,7 +276,7 @@
  "zhouxiaoka/autoclip": "2026-12-20",
  "yetone/magpie": "2026-12-24",
  "Ebony-Vinyl/dsh-our-free-model": "2026-12-25",
- "n8n-io/nod": "2026-11-26",
+ "n8n-io/nod": "2026-12-26",
  "obsidianmd/obsidian-skills": "2026-11-27",
  "Jakeschincariol/replica-skill": "2026-12-04",
  "jiwoochris/artex-global": "2026-12-04",
@@ -397,5 +397,10 @@
  "google-gemini/demolab": "2026-12-25",
  "pydantic/monty": "2026-12-25",
  "anthropics/sandbox-runtime": "2026-12-25",
- "x119/OpenIHU": "2026-12-25"
+ "x119/OpenIHU": "2026-12-25",
+ "ccch1mneyyy/dsh-TUI": "2026-12-26",
+ "0x0funky/agent-sprite-forge": "2026-12-26",
+ "ccch1mneyyy/dsh-Go": "2026-12-26",
+ "armanlife/arman-vpn-client": "2026-12-26",
+ "Gamer92000/echo-dot-assist": "2026-12-26"
 }
