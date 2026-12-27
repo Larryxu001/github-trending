@@ -2422,5 +2422,41 @@
   "emoji": "🧩",
   "desc": "这是一个面向 AI 编程 Agent 的技能包，能把一句文字需求直接变成 2D 游戏美术素材：角色、动作、地图，甚至可在浏览器里玩的完整小游戏。它解决了独立开发者缺美术资源、做原型成本高的问题，例如让 Claude Code 或 Gemini 根据描述生成像素风角色精灵图和行走动画，省去手绘或找素材的时间。",
   "site": "无"
+ },
+ "google/or-tools": {
+  "cat": "开发工具与框架",
+  "emoji": "🛠",
+  "desc": "OR-Tools 是 Google 开源的运筹优化工具包，提供线性规划、整数规划、约束求解、路径规划和调度等算法库，支持 C++、Python、Java 等多种语言。它能帮你在海量组合方案中找出最优解，比如为快递车队规划最短配送路线、安排工厂排班或求解资源分配问题，常用于物流、生产调度和决策分析等场景。",
+  "site": "https://developers.google.com/optimization/"
+ },
+ "future-agi/future-agi": {
+  "cat": "AI / 大模型",
+  "emoji": "🧠",
+  "desc": "Future AGI 是一个开源、可自托管的平台，专门用来评估、观测和改进大模型与 AI Agent 应用。它把链路追踪、评测、模拟、数据集管理、AI 网关和护栏整合在一起，帮团队发现模型胡编乱造、回答质量不稳定等问题。比如上线客服机器人前，可以用它批量跑测试集、对比不同模型表现，并持续监控线上对话质量。",
+  "site": "https://futureagi.com"
+ },
+ "sergebulaev/linkedin-skills": {
+  "cat": "Agent 技能与插件",
+  "emoji": "🧩",
+  "desc": "这是一套给 Claude Code 和 Codex 用的 LinkedIn 内容技能包，包含 12 个技能，能在终端里帮你写出像真人写的领英帖子、生成容易被注意到的评论、分析你的信息流，并规划稳定的发布节奏。它解决的是营销人员用 AI 写内容时语气生硬、千篇一律的问题，比如你输入一个主题，它就能产出符合你风格、可直接发布的帖子草稿。",
+  "site": "https://cccrafts.ai"
+ },
+ "RxinnotRstar/Rxinns-video-museum": {
+  "cat": "其他",
+  "emoji": "📦",
+  "desc": "这是一个用 JavaScript 写的视频收藏项目，专门收录 Bilibili 上一些“奇怪”或有趣的视频，相当于一个个人化的视频博物馆。它解决的是好玩的视频散落在各处、难以集中保存和回看的问题。你可以把喜欢的奇葩视频链接整理进来，随时翻看，适合做趣味素材库或和朋友分享。",
+  "site": "无"
+ },
+ "opendatalab/MinerU": {
+  "cat": "AI / 大模型",
+  "emoji": "🧠",
+  "desc": "MinerU 是一个把复杂文档转成大模型可用格式的工具。它能解析 PDF、Word 等文件中的文字、表格、公式和版面结构，输出干净的 Markdown 或 JSON，解决文档内容杂乱、难以直接喂给 AI 的问题。比如把一份带图表的学术论文 PDF 转成结构化文本，方便做知识库问答、RAG 检索或 Agent 工作流。",
+  "site": "https://opendatalab.github.io/MinerU/"
+ },
+ "agegr/pi-web": {
+  "cat": "Agent 基础设施与框架",
+  "emoji": "🤖",
+  "desc": "pi-web 是为 pi 编程智能体打造的网页界面，让你在浏览器里直接与编码 Agent 交互，查看它执行任务的过程和结果。它解决了命令行操作不直观、难以实时观察 Agent 行为的问题，适合开发者调试或演示编码智能体的工作流程，比如在网页中发起一个代码修改任务并跟踪其执行步骤。",
+  "site": "https://agegr.github.io/pi-web/"
  }
 }

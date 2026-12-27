@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub Trending 日报 · 2026-12-27</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink:#2B2419; --sub:#7A7263; --red:#C02B1F;
+    --paper:#FBF7EC; --soft:#F4EEDD; --hair:#E6DDC6;
+    --serif:"Noto Serif SC","Songti SC","STSong",Georgia,"Times New Roman",serif;
+    --sans:-apple-system,"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--paper); color:var(--ink); font-family:var(--serif);
+         font-size:17px; line-height:1.75; -webkit-font-smoothing:antialiased; }
+  a { color:inherit; }
+
+  /* ---------- masthead ---------- */
+  .masthead { max-width:800px; margin:0 auto; padding:28px 24px 0; text-align:center; }
+  .topline { font-family:var(--sans); font-size:11px; letter-spacing:.22em;
+              color:var(--sub); display:flex; justify-content:space-between;
+              padding-bottom:12px; border-bottom:1px solid var(--ink); }
+  h1 { font-weight:900; font-size:clamp(34px,7vw,52px); letter-spacing:.02em;
+        padding:26px 0 10px; }
+  .standfirst { font-style:italic; color:var(--sub); font-size:16px; }
+  .dateline { font-family:var(--sans); font-size:12px; color:var(--sub);
+               letter-spacing:.06em; margin:18px 0 14px; }
+  .dateline b { color:var(--ink); font-weight:600; }
+  .doublerule { border-top:1px solid var(--ink); border-bottom:3px double var(--ink);
+                 height:5px; }
+
+  /* ---------- top nav ---------- */
+  .topnav { max-width:800px; margin:0 auto; padding:14px 24px 0;
+             font-family:var(--sans); font-size:12px; letter-spacing:.04em;
+             display:flex; gap:18px; color:var(--sub); }
+  .topnav a { color:var(--ink); text-decoration:none; }
+  .topnav a:hover { color:var(--red); }
+  .topnav .back { color:var(--sub); }
+  .topnav .back::before { content:"← "; color:var(--red); }
+
+  /* ---------- sections ---------- */
+  .layout { max-width:1180px; margin:0 auto; display:flex; align-items:flex-start; }
+  main { flex:1; min-width:0; max-width:800px; margin:0 auto; }
+  section { padding:44px 24px 8px; scroll-margin-top:20px; }
+
+  /* ---------- table of contents ---------- */
+  .toc { width:260px; flex-shrink:0; position:sticky; top:24px;
+          max-height:calc(100vh - 48px); overflow-y:auto;
+          padding:44px 8px 24px 8px; font-family:var(--sans); scrollbar-width:thin; }
+  .toc-title { font-size:11px; letter-spacing:.2em; color:var(--sub);
+                padding-bottom:10px; border-bottom:1px solid var(--ink); margin-bottom:4px; }
+  .toc a { display:flex; align-items:baseline; gap:10px;
+            color:var(--ink); text-decoration:none; transition:color .15s; }
+  .toc a:hover { color:var(--red); }
+  .toc details { border-bottom:1px solid var(--hair); padding:2px 0; }
+  .toc summary { display:flex; align-items:baseline; gap:10px;
+                  padding:10px 0 8px; font-size:13.5px; font-weight:600;
+                  cursor:pointer; list-style:none; user-select:none; transition:color .15s; }
+  .toc summary::-webkit-details-marker { display:none; }
+  .toc summary::after { content:"▾"; margin-left:auto; font-size:11px; color:var(--sub);
+                         transition:transform .2s; }
+  .toc details:not([open]) > summary::after { transform:rotate(-90deg); }
+  .toc summary:hover { color:var(--red); }
+  .toc summary .toc-n { margin-left:0; }
+  .toc summary::after { margin-left:auto; }
+  .toc-proj { padding:5px 0 5px 26px; font-size:12.5px; color:#6B6355;
+               border-bottom:1px dashed var(--hair); }
+  .toc-proj:hover { color:var(--red); }
+  .toc-no { font-family:var(--serif); font-style:italic; color:#C9BB93; font-weight:700;
+             font-size:12px; min-width:18px; }
+  .toc-n { margin-left:auto; font-size:11px; color:var(--sub); }
+  @media (max-width:1020px) {
+    .layout { display:block; }
+    .toc { position:static; width:auto; max-width:720px; margin:0 auto;
+            max-height:none; overflow:visible; padding:20px 24px 0; }
+  }
+  .sec-kicker { display:flex; align-items:baseline; gap:12px; font-family:var(--sans); }
+  .sec-no { font-size:11px; letter-spacing:.18em; color:var(--red); font-weight:600; }
+  .sec-name { font-family:var(--serif); font-weight:700; font-size:22px; }
+  .sec-count { margin-left:auto; font-size:11px; letter-spacing:.12em; color:var(--sub); }
+  .rule { border:none; border-top:1px solid var(--ink); margin:8px 0 4px; }
+
+  /* ---------- items ---------- */
+  .item { padding:26px 0 22px; border-bottom:1px solid var(--hair); }
+  .item:last-child { border-bottom:none; }
+  .item-head { display:flex; align-items:baseline; gap:14px; }
+  .no { font-family:var(--serif); font-style:italic; color:#D6C9A8;
+         font-size:26px; font-weight:700; min-width:36px; }
+  .title { font-size:20px; font-weight:700; line-height:1.4; }
+  .title a { text-decoration:none; border-bottom:2px solid transparent; transition:border-color .15s; }
+  .title a:hover { border-bottom-color:var(--red); color:var(--red); }
+  .stars { margin-left:auto; font-family:var(--serif); font-weight:700;
+            font-size:16px; white-space:nowrap; padding-left:16px; }
+  .save-btn { margin-left:12px; font-family:var(--sans); font-size:12px; font-weight:600;
+               color:var(--sub); background:transparent; border:1px solid var(--hair);
+               border-radius:4px; padding:3px 10px; cursor:pointer; white-space:nowrap;
+               transition:all .15s; }
+  .save-btn:hover { color:var(--red); border-color:var(--red); }
+  .save-btn.saved { color:var(--red); border-color:var(--red); background:#FBE7E4; }
+  .desc { margin:10px 0 14px 50px; color:#4A4234; text-wrap:pretty; }
+  .byline { margin-left:50px; font-family:var(--sans); font-size:12px;
+             color:var(--sub); display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .byline i { font-style:normal; color:var(--hair); }
+  .byline .hot { color:var(--red); font-weight:600; }
+  .site { color:var(--ink); font-weight:600; text-decoration:none;
+           border-bottom:1px solid var(--ink); }
+  .site:hover { color:var(--red); border-bottom-color:var(--red); }
+
+  /* ---------- footer ---------- */
+  footer { max-width:800px; margin:40px auto 0; padding:20px 24px 44px;
+            border-top:1px solid var(--ink); font-family:var(--sans);
+            font-size:11px; letter-spacing:.08em; color:var(--sub);
+            display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+
+  /* ---------- save toast ---------- */
+  .toast { position:fixed; bottom:28px; left:50%; transform:translateX(-50%) translateY(20px);
+            background:var(--ink); color:var(--paper); padding:10px 20px; border-radius:20px;
+            font-family:var(--sans); font-size:13px; opacity:0; transition:all .25s;
+            z-index:1100; pointer-events:none; }
+  .toast.show { opacity:1; transform:translateX(-50%) translateY(0); }
+
+  /* ---------- save dialog ---------- */
+  .dlg-mask { display:none; position:fixed; inset:0; background:rgba(43,36,25,.45);
+               z-index:1000; justify-content:center; align-items:center; padding:24px; }
+  .dlg-mask.open { display:flex; }
+  .dlg { background:var(--paper); max-width:460px; width:100%; border-radius:10px;
+          padding:26px 24px 22px; box-shadow:0 20px 60px rgba(0,0,0,.28);
+          font-family:var(--sans); position:relative; }
+  .dlg h2 { font-family:var(--serif); font-size:20px; margin:0 0 2px; }
+  .dlg .repo-name { font-size:13px; color:var(--sub); margin-bottom:18px;
+                      font-family:var(--sans); word-break:break-all; }
+  .dlg label { display:block; font-size:12px; color:var(--sub); margin:14px 0 5px; }
+  .dlg textarea { width:100%; min-height:72px; padding:10px 12px; font-size:14px;
+                   border:1px solid var(--hair); border-radius:6px; background:#fff;
+                   color:var(--ink); resize:vertical; font-family:var(--sans); }
+  .dlg input[type=text] { width:100%; padding:9px 12px; font-size:14px;
+                           border:1px solid var(--hair); border-radius:6px; background:#fff;
+                           color:var(--ink); }
+  .dlg textarea:focus, .dlg input:focus { outline:none; border-color:var(--red); }
+  .dlg .tag-chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; }
+  .dlg .tag-chip { font-size:12px; padding:4px 12px; border:1px solid var(--hair);
+                    border-radius:14px; cursor:pointer; user-select:none; color:var(--ink); }
+  .dlg .tag-chip.on { color:var(--red); border-color:var(--red); background:#FBE7E4; }
+  .dlg .btn-row { display:flex; gap:10px; margin-top:20px; }
+  .dlg .btn-row button { flex:1; padding:10px; font-size:14px; font-weight:600;
+                          border-radius:6px; cursor:pointer; border:1px solid var(--hair);
+                          background:transparent; color:var(--ink); }
+  .dlg .btn-row button.primary { background:var(--red); color:#fff; border-color:var(--red); }
+  .dlg .btn-row button.primary:disabled { opacity:.5; cursor:not-allowed; }
+  .dlg .hint { font-size:11px; color:#C9BB93; margin-top:4px; }
+
+  @media (max-width:600px) {
+    .desc,.byline { margin-left:0; }
+    .item-head { flex-wrap:wrap; }
+    .stars { padding-left:0; }
+  }
+</style>
+<style>
+#page-content[hidden],#page-access[hidden]{display:none!important}
+#page-access{min-height:100vh;box-sizing:border-box;display:grid;place-items:center;padding:32px 24px;background:#FBF7EC;color:#2B2419;font-family:-apple-system,"PingFang SC",sans-serif}
+#page-access form{width:100%;max-width:360px;border-top:3px double #2B2419;padding-top:28px}
+#page-access h1{font:700 28px Georgia,"Songti SC",serif;margin:0 0 12px}
+#page-access p{font-size:14px;line-height:1.6;margin:0 0 28px;color:#7A7263}
+#page-access label{display:block;font-size:14px;margin-bottom:10px}
+#page-access input{box-sizing:border-box;width:100%;padding:13px 12px;font:16px inherit;border:1px solid #8A7F66;background:#fff;color:#2B2419;border-radius:3px}
+#page-access button{margin-top:16px;width:100%;padding:13px;font:inherit;border:0;border-radius:3px;background:#2B2419;color:#fff;cursor:pointer}
+#page-access button:disabled{opacity:.6;cursor:wait}
+#page-access input:focus-visible,#page-access button:focus-visible{outline:3px solid #C02B1F;outline-offset:3px}
+#page-access #access-error{min-height:24px;margin:12px 0 0;color:#A92319}
+</style></head>
+<body><section id="page-access" aria-label="页面访问验证">
+<form id="access-form"><h1>GitHub 开源趋势</h1><p>输入访问密码，查看日报与精选项目。</p>
+<label for="access-password">访问密码</label><input id="access-password" type="password" required autocomplete="current-password" autofocus aria-describedby="access-error">
+<button id="access-submit" type="submit">进入页面</button><p id="access-error" role="status" aria-live="polite"></p>
+<noscript>请启用 JavaScript 后输入密码。</noscript></form></section><div id="page-content" hidden inert>
+  <nav class="topnav">
+    <a class="back" href="https://larryxu001.github.io/github-trending/index.html">返回归档</a>
+    <a href="https://larryxu001.github.io/github-trending/saved.html">★ 我的精选</a>
+  </nav>
+  <header class="masthead">
+    <div class="topline"><span>GITHUB TRENDING DAILY</span><span>VOL.086</span></div>
+    <h1>Github开源趋势日报</h1>
+    <div class="standfirst">每 3 小时采集日 / 周 / 月三榜，每天汇总新收录项目</div>
+    <div class="dateline"><b>2026 年 12 月 27 日</b>　·　第 86 期　·　本期共收录 <b>9</b> 个项目　·　30 天去重跳过 385 个</div>
+    <div class="doublerule"></div>
+  </header>
+
+  <div class="layout">
+    <aside class="toc">
+      <div class="toc-title">目录 · CONTENTS</div>
+      <details><summary><span class="toc-no">01</span>Agent 技能与插件<span class="toc-n">2</span></summary><a class="toc-proj" href="#sec-1-1"><span class="toc-no">01</span>obsidian-skills</a><a class="toc-proj" href="#sec-1-2"><span class="toc-no">02</span>linkedin-skills</a></details><details><summary><span class="toc-no">02</span>Agent 基础设施与框架<span class="toc-n">2</span></summary><a class="toc-proj" href="#sec-2-1"><span class="toc-no">01</span>DeepTutor</a><a class="toc-proj" href="#sec-2-2"><span class="toc-no">02</span>pi-web</a></details><details><summary><span class="toc-no">03</span>AI / 大模型<span class="toc-n">2</span></summary><a class="toc-proj" href="#sec-3-1"><span class="toc-no">01</span>MinerU</a><a class="toc-proj" href="#sec-3-2"><span class="toc-no">02</span>future-agi</a></details><details><summary><span class="toc-no">04</span>开发工具与框架<span class="toc-n">2</span></summary><a class="toc-proj" href="#sec-4-1"><span class="toc-no">01</span>or-tools</a><a class="toc-proj" href="#sec-4-2"><span class="toc-no">02</span>claude-code-action</a></details><details><summary><span class="toc-no">05</span>其他<span class="toc-n">1</span></summary><a class="toc-proj" href="#sec-5-1"><span class="toc-no">01</span>Rxinns-video-museum</a></details>
+    </aside>
+    <main>
+    
+      <section id="sec-1">
+        <div class="sec-kicker"><span class="sec-no">SECTION 01</span><span class="sec-name">Agent 技能与插件</span><span class="sec-count">2 个项目</span></div>
+        <hr class="rule">
+        
+        <article class="item" id="sec-1-1">
+          <div class="item-head">
+            <span class="no">01</span>
+            <h3 class="title"><a href="https://github.com/obsidianmd/obsidian-skills" target="_blank">obsidianmd/obsidian-skills</a></h3>
+            <span class="stars">★ 58,540</span>
+            <button class="save-btn" data-meta="{&quot;repo&quot;: &quot;obsidianmd/obsidian-skills&quot;, &quot;url&quot;: &quot;https://github.com/obsidianmd/obsidian-skills&quot;, &quot;owner&quot;: &quot;obsidianmd&quot;, &quot;stars&quot;: 58540, &quot;desc&quot;: &quot;\u8fd9\u662f\u4e00\u4e2a\u6559 AI \u4ee3\u7406\u4f7f\u7528 Obsidian \u53ca\u5f00\u653e\u683c\u5f0f\u7684\u6280\u80fd\u5305\uff0c\u8ba9 Claude\u3001ChatGPT \u7b49\u52a9\u624b\u80fd\u76f4\u63a5\u8bfb\u5199 Markdown \u7b14\u8bb0\u3001Bases \u6570\u636e\u5e93\u548c JSON Canvas \u753b\u5e03\u3002\u5b83\u89e3\u51b3\u4e86\u4ee3\u7406\u4e0d\u61c2 Obsidian \u6587\u4ef6\u7ed3\u6784\u3001\u65e0\u6cd5\u64cd\u4f5c\u77e5\u8bc6\u5e93\u7684\u95ee\u9898\u3002\u4f8b\u5982\u4f60\u53ef\u4ee5\u8ba9 Claude Code \u81ea\u52a8\u6574\u7406\u7b14\u8bb0\u3001\u751f\u6210\u753b\u5e03\u6216\u6279\u91cf\u4fee\u6539 Bases \u8868\u683c\uff0c\u65e0\u9700\u624b\u52a8\u8f6c\u6362\u683c\u5f0f\u3002&quot;, &quot;site&quot;: &quot;\u65e0&quot;, &quot;category&quot;: &quot;Agent \u6280\u80fd\u4e0e\u63d2\u4ef6&quot;, &quot;emoji&quot;: &quot;\ud83e\udde9&quot;}" aria-label="收藏项目">☆ 收藏</button>
+          </div>
+          <p class="desc">这是一个教 AI 代理使用 Obsidian 及开放格式的技能包，让 Claude、ChatGPT 等助手能直接读写 Markdown 笔记、Bases 数据库和 JSON Canvas 画布。它解决了代理不懂 Obsidian 文件结构、无法操作知识库的问题。例如你可以让 Claude Code 自动整理笔记、生成画布或批量修改 Bases 表格，无需手动转换格式。</p>
+          
+          <div class="byline">
+            <span>obsidianmd</span><i>·</i>
+            <span>更新于 2026-11-26</span><i>·</i>
+            <span class="">月榜 · 周榜</span><i>·</i>
+            无官网<i>·</i>
+            <a class="site source-download" href="https://github.51vipai.com/download/obsidianmd/obsidian-skills.zip" title="默认分支最新源码，不含安装依赖">下载源码 ZIP</a><i>·</i>
+            <a class="site release-download" href="https://github.51vipai.com/release/obsidianmd/obsidian-skills">最新 Release 下载</a>
+          </div>
+        </article>
+        <article class="item" id="sec-1-2">
+          <div class="item-head">
+            <span class="no">02</span>
+            <h3 class="title"><a href="https://github.com/sergebulaev/linkedin-skills" target="_blank">sergebulaev/linkedin-skills</a></h3>
+            <span class="stars">★ 7,103</span>
+            <button class="save-btn" data-meta="{&quot;repo&quot;: &quot;sergebulaev/linkedin-skills&quot;, &quot;url&quot;: &quot;https://github.com/sergebulaev/linkedin-skills&quot;, &quot;owner&quot;: &quot;sergebulaev&quot;, &quot;stars&quot;: 7103, &quot;desc&quot;: &quot;\u8fd9\u662f\u4e00\u5957\u7ed9 Claude Code \u548c Codex \u7528\u7684 LinkedIn \u5185\u5bb9\u6280\u80fd\u5305\uff0c\u5305\u542b 12 \u4e2a\u6280\u80fd\uff0c\u80fd\u5728\u7ec8\u7aef\u91cc\u5e2e\u4f60\u5199\u51fa\u50cf\u771f\u4eba\u5199\u7684\u9886\u82f1\u5e16\u5b50\u3001\u751f\u6210\u5bb9\u6613\u88ab\u6ce8\u610f\u5230\u7684\u8bc4\u8bba\u3001\u5206\u6790\u4f60\u7684\u4fe1\u606f\u6d41\uff0c\u5e76\u89c4\u5212\u7a33\u5b9a\u7684\u53d1\u5e03\u8282\u594f\u3002\u5b83\u89e3\u51b3\u7684\u662f\u8425\u9500\u4eba\u5458\u7528 AI \u5199\u5185\u5bb9\u65f6\u8bed\u6c14\u751f\u786c\u3001\u5343\u7bc7\u4e00\u5f8b\u7684\u95ee\u9898\uff0c\u6bd4\u5982\u4f60\u8f93\u5165\u4e00\u4e2a\u4e3b\u9898\uff0c\u5b83\u5c31\u80fd\u4ea7\u51fa\u7b26\u5408\u4f60\u98ce\u683c\u3001\u53ef\u76f4\u63a5\u53d1\u5e03\u7684\u5e16\u5b50\u8349\u7a3f\u3002&quot;, &quot;site&quot;: &quot;https://cccrafts.ai&quot;, &quot;category&quot;: &quot;Agent \u6280\u80fd\u4e0e\u63d2\u4ef6&quot;, &quot;emoji&quot;: &quot;\ud83e\udde9&quot;}" aria-label="收藏项目">☆ 收藏</button>
+          </div>
+          <p class="desc">这是一套给 Claude Code 和 Codex 用的 LinkedIn 内容技能包，包含 12 个技能，能在终端里帮你写出像真人写的领英帖子、生成容易被注意到的评论、分析你的信息流，并规划稳定的发布节奏。它解决的是营销人员用 AI 写内容时语气生硬、千篇一律的问题，比如你输入一个主题，它就能产出符合你风格、可直接发布的帖子草稿。</p>
+          
+          <div class="byline">
+            <span>sergebulaev</span><i>·</i>
+            <span>更新于 2026-12-23</span><i>·</i>
+            <span class="hot">日榜</span><i>·</i>
+            <a class="site" href="https://cccrafts.ai" target="_blank">https://cccrafts.ai</a><i>·</i>
+            <a class="site source-download" href="https://github.51vipai.com/download/sergebulaev/linkedin-skills.zip" title="默认分支最新源码，不含安装依赖">下载源码 ZIP</a><i>·</i>
+            <a class="site release-download" href="https://github.51vipai.com/release/sergebulaev/linkedin-skills">最新 Release 下载</a>
+          </div>
+        </article>
+      </section>
+      <section id="sec-2">
+        <div class="sec-kicker"><span class="sec-no">SECTION 02</span><span class="sec-name">Agent 基础设施与框架</span><span class="sec-count">2 个项目</span></div>
+        <hr class="rule">
+        
+        <article class="item" id="sec-2-1">
+          <div class="item-head">
+            <span class="no">01</span>
+            <h3 class="title"><a href="https://github.com/HKUDS/DeepTutor" target="_blank">HKUDS/DeepTutor</a></h3>
+            <span class="stars">★ 65,384</span>
+            <button class="save-btn" data-meta="{&quot;repo&quot;: &quot;HKUDS/DeepTutor&quot;, &quot;url&quot;: &quot;https://github.com/HKUDS/DeepTutor&quot;, &quot;owner&quot;: &quot;HKUDS&quot;, &quot;stars&quot;: 65384, &quot;desc&quot;: &quot;DeepTutor \u662f\u4e00\u4e2a\u57fa\u4e8e\u591a\u667a\u80fd\u4f53\u4e0e RAG \u7684\u4e2a\u6027\u5316\u7ec8\u8eab\u5b66\u4e60\u8f85\u5bfc\u7cfb\u7edf\u3002\u5b83\u628a\u590d\u6742\u5b66\u4e60\u95ee\u9898\u62c6\u7ed9\u591a\u4e2a AI \u667a\u80fd\u4f53\u534f\u4f5c\u5904\u7406\uff0c\u7ed3\u5408\u68c0\u7d22\u589e\u5f3a\u751f\u6210\u4ece\u8d44\u6599\u4e2d\u627e\u4f9d\u636e\uff0c\u518d\u7ed9\u51fa\u8bb2\u89e3\u3001\u8ffd\u95ee\u548c\u7ec3\u4e60\uff0c\u89e3\u51b3\u666e\u901a\u804a\u5929\u673a\u5668\u4eba\u8f85\u5bfc\u4e0d\u7cfb\u7edf\u3001\u4e0d\u8fde\u8d2f\u3001\u7f3a\u4e4f\u4e2a\u6027\u5316\u7684\u95ee\u9898\u3002\u6bd4\u5982\u4f60\u60f3\u7cfb\u7edf\u5b66\u61c2\u4e00\u4e2a\u77e5\u8bc6\u70b9\uff0c\u5b83\u80fd\u50cf\u79c1\u4eba\u5bfc\u5e08\u4e00\u6837\u6301\u7eed\u8ddf\u8e2a\u8fdb\u5ea6\u3001\u6309\u4f60\u7684\u6c34\u5e73\u8c03\u6574\u8bb2\u89e3\u5e76\u51fa\u9898\u68c0\u9a8c\u3002&quot;, &quot;site&quot;: &quot;https://deeptutor.info/&quot;, &quot;category&quot;: &quot;Agent \u57fa\u7840\u8bbe\u65bd\u4e0e\u6846\u67b6&quot;, &quot;emoji&quot;: &quot;\ud83e\udd16&quot;}" aria-label="收藏项目">☆ 收藏</button>
+          </div>
+          <p class="desc">DeepTutor 是一个基于多智能体与 RAG 的个性化终身学习辅导系统。它把复杂学习问题拆给多个 AI 智能体协作处理，结合检索增强生成从资料中找依据，再给出讲解、追问和练习，解决普通聊天机器人辅导不系统、不连贯、缺乏个性化的问题。比如你想系统学懂一个知识点，它能像私人导师一样持续跟踪进度、按你的水平调整讲解并出题检验。</p>
+          
+          <div class="byline">
+            <span>HKUDS</span><i>·</i>
+            <span>更新于 2026-12-03</span><i>·</i>
+            <span class="hot">日榜 · 月榜 · 周榜</span><i>·</i>
+            <a class="site" href="https://deeptutor.info/" target="_blank">https://deeptutor.info/</a><i>·</i>
+            <a class="site source-download" href="https://github.51vipai.com/download/HKUDS/DeepTutor.zip" title="默认分支最新源码，不含安装依赖">下载源码 ZIP</a><i>·</i>
+            <a class="site release-download" href="https://github.51vipai.com/release/HKUDS/DeepTutor">最新 Release 下载</a>
+          </div>
+        </article>
+        <article class="item" id="sec-2-2">
+          <div class="item-head">
+            <span class="no">02</span>
+            <h3 class="title"><a href="https://github.com/agegr/pi-web" target="_blank">agegr/pi-web</a></h3>
+            <span class="stars">★ 9,269</span>
+            <button class="save-btn" data-meta="{&quot;repo&quot;: &quot;agegr/pi-web&quot;, &quot;url&quot;: &quot;https://github.com/agegr/pi-web&quot;, &quot;owner&quot;: &quot;agegr&quot;, &quot;stars&quot;: 9269, &quot;desc&quot;: &quot;pi-web \u662f\u4e3a pi \u7f16\u7a0b\u667a\u80fd\u4f53\u6253\u9020\u7684\u7f51\u9875\u754c\u9762\uff0c\u8ba9\u4f60\u5728\u6d4f\u89c8\u5668\u91cc\u76f4\u63a5\u4e0e\u7f16\u7801 Agent \u4ea4\u4e92\uff0c\u67e5\u770b\u5b83\u6267\u884c\u4efb\u52a1\u7684\u8fc7\u7a0b\u548c\u7ed3\u679c\u3002\u5b83\u89e3\u51b3\u4e86\u547d\u4ee4\u884c\u64cd\u4f5c\u4e0d\u76f4\u89c2\u3001\u96be\u4ee5\u5b9e\u65f6\u89c2\u5bdf Agent \u884c\u4e3a\u7684\u95ee\u9898\uff0c\u9002\u5408\u5f00\u53d1\u8005\u8c03\u8bd5\u6216\u6f14\u793a\u7f16\u7801\u667a\u80fd\u4f53\u7684\u5de5\u4f5c\u6d41\u7a0b\uff0c\u6bd4\u5982\u5728\u7f51\u9875\u4e2d\u53d1\u8d77\u4e00\u4e2a\u4ee3\u7801\u4fee\u6539\u4efb\u52a1\u5e76\u8ddf\u8e2a\u5176\u6267\u884c\u6b65\u9aa4\u3002&quot;, &quot;site&quot;: &quot;https://agegr.github.io/pi-web/&quot;, &quot;category&quot;: &quot;Agent \u57fa\u7840\u8bbe\u65bd\u4e0e\u6846\u67b6&quot;, &quot;emoji&quot;: &quot;\ud83e\udd16&quot;}" aria-label="收藏项目">☆ 收藏</button>
+          </div>
+          <p class="desc">pi-web 是为 pi 编程智能体打造的网页界面，让你在浏览器里直接与编码 Agent 交互，查看它执行任务的过程和结果。它解决了命令行操作不直观、难以实时观察 Agent 行为的问题，适合开发者调试或演示编码智能体的工作流程，比如在网页中发起一个代码修改任务并跟踪其执行步骤。</p>
+          
+          <div class="byline">
+            <span>agegr</span><i>·</i>
+            <span>更新于 2026-12-26</span><i>·</i>
+            <span class="hot">日榜</span><i>·</i>
+            <a class="site" href="https://agegr.github.io/pi-web/" target="_blank">https://agegr.github.io/pi-web/</a><i>·</i>
+            <a class="site source-download" href="https://github.51vipai.com/download/agegr/pi-web.zip" title="默认分支最新源码，不含安装依赖">下载源码 ZIP</a><i>·</i>
+            <a class="site release-download" href="https://github.51vipai.com/release/agegr/pi-web">最新 Release 下载</a>
+          </div>
+        </article>
+      </section>
+      <section id="sec-3">
+        <div class="sec-kicker"><span class="sec-no">SECTION 03</span><span class="sec-name">AI / 大模型</span><span class="sec-count">2 个项目</span></div>
+        <hr class="rule">
+        
+        <article class="item" id="sec-3-1">
+          <div class="item-head">
+            <span class="no">01</span>
+            <h3 class="title"><a href="https://github.com/opendatalab/MinerU" target="_blank">opendatalab/MinerU</a></h3>
+            <span class="stars">★ 86,081</span>
+            <button class="save-btn" data-meta="{&quot;repo&quot;: &quot;opendatalab/MinerU&quot;, &quot;url&quot;: &quot;https://github.com/opendatalab/MinerU&quot;, &quot;owner&quot;: &quot;opendatalab&quot;, &quot;stars&quot;: 86081, &quot;desc&quot;: &quot;MinerU \u662f\u4e00\u4e2a\u628a\u590d\u6742\u6587\u6863\u8f6c\u6210\u5927\u6a21\u578b\u53ef\u7528\u683c\u5f0f\u7684\u5de5\u5177\u3002\u5b83\u80fd\u89e3\u6790 PDF\u3001Word \u7b49\u6587\u4ef6\u4e2d\u7684\u6587\u5b57\u3001\u8868\u683c\u3001\u516c\u5f0f\u548c\u7248\u9762\u7ed3\u6784\uff0c\u8f93\u51fa\u5e72\u51c0\u7684 Markdown \u6216 JSON\uff0c\u89e3\u51b3\u6587\u6863\u5185\u5bb9\u6742\u4e71\u3001\u96be\u4ee5\u76f4\u63a5\u5582\u7ed9 AI \u7684\u95ee\u9898\u3002\u6bd4\u5982\u628a\u4e00\u4efd\u5e26\u56fe\u8868\u7684\u5b66\u672f\u8bba\u6587 PDF \u8f6c\u6210\u7ed3\u6784\u5316\u6587\u672c\uff0c\u65b9\u4fbf\u505a\u77e5\u8bc6\u5e93\u95ee\u7b54\u3001RAG \u68c0\u7d22\u6216 Agent \u5de5\u4f5c\u6d41\u3002&quot;, &quot;site&quot;: &quot;https://opendatalab.github.io/MinerU/&quot;, &quot;category&quot;: &quot;AI / \u5927\u6a21\u578b&quot;, &quot;emoji&quot;: &quot;\ud83e\udde0&quot;}" aria-label="收藏项目">☆ 收藏</button>
+          </div>
+          <p class="desc">MinerU 是一个把复杂文档转成大模型可用格式的工具。它能解析 PDF、Word 等文件中的文字、表格、公式和版面结构，输出干净的 Markdown 或 JSON，解决文档内容杂乱、难以直接喂给 AI 的问题。比如把一份带图表的学术论文 PDF 转成结构化文本，方便做知识库问答、RAG 检索或 Agent 工作流。</p>
+          
+          <div class="byline">
+            <span>opendatalab</span><i>·</i>
+            <span>更新于 2026-12-26</span><i>·</i>
+            <span class="hot">日榜</span><i>·</i>
+            <a class="site" href="https://opendatalab.github.io/MinerU/" target="_blank">https://opendatalab.github.io/MinerU/</a><i>·</i>
+            <a class="site source-download" href="https://github.51vipai.com/download/opendatalab/MinerU.zip" title="默认分支最新源码，不含安装依赖">下载源码 ZIP</a><i>·</i>
+            <a class="site release-download" href="https://github.51vipai.com/release/opendatalab/MinerU">最新 Release 下载</a>
+          </div>
+        </article>
+        <article class="item" id="sec-3-2">
+          <div class="item-head">
+            <span class="no">02</span>
+            <h3 class="title"><a href="https://github.com/future-agi/future-agi" target="_blank">future-agi/future-agi</a></h3>
+            <span class="stars">★ 6,332</span>
+            <button class="save-btn" data-meta="{&quot;repo&quot;: &quot;future-agi/future-agi&quot;, &quot;url&quot;: &quot;https://github.com/future-agi/future-agi&quot;, &quot;owner&quot;: &quot;future-agi&quot;, &quot;stars&quot;: 6332, &quot;desc&quot;: &quot;Future AGI \u662f\u4e00\u4e2a\u5f00\u6e90\u3001\u53ef\u81ea\u6258\u7ba1\u7684\u5e73\u53f0\uff0c\u4e13\u95e8\u7528\u6765\u8bc4\u4f30\u3001\u89c2\u6d4b\u548c\u6539\u8fdb\u5927\u6a21\u578b\u4e0e AI Agent \u5e94\u7528\u3002\u5b83\u628a\u94fe\u8def\u8ffd\u8e2a\u3001\u8bc4\u6d4b\u3001\u6a21\u62df\u3001\u6570\u636e\u96c6\u7ba1\u7406\u3001AI \u7f51\u5173\u548c\u62a4\u680f\u6574\u5408\u5728\u4e00\u8d77\uff0c\u5e2e\u56e2\u961f\u53d1\u73b0\u6a21\u578b\u80e1\u7f16\u4e71\u9020\u3001\u56de\u7b54\u8d28\u91cf\u4e0d\u7a33\u5b9a\u7b49\u95ee\u9898\u3002\u6bd4\u5982\u4e0a\u7ebf\u5ba2\u670d\u673a\u5668\u4eba\u524d\uff0c\u53ef\u4ee5\u7528\u5b83\u6279\u91cf\u8dd1\u6d4b\u8bd5\u96c6\u3001\u5bf9\u6bd4\u4e0d\u540c\u6a21\u578b\u8868\u73b0\uff0c\u5e76\u6301\u7eed\u76d1\u63a7\u7ebf\u4e0a\u5bf9\u8bdd\u8d28\u91cf\u3002&quot;, &quot;site&quot;: &quot;https://futureagi.com&quot;, &quot;category&quot;: &quot;AI / \u5927\u6a21\u578b&quot;, &quot;emoji&quot;: &quot;\ud83e\udde0&quot;}" aria-label="收藏项目">☆ 收藏</button>
+          </div>
+          <p class="desc">Future AGI 是一个开源、可自托管的平台，专门用来评估、观测和改进大模型与 AI Agent 应用。它把链路追踪、评测、模拟、数据集管理、AI 网关和护栏整合在一起，帮团队发现模型胡编乱造、回答质量不稳定等问题。比如上线客服机器人前，可以用它批量跑测试集、对比不同模型表现，并持续监控线上对话质量。</p>
+          
+          <div class="byline">
+            <span>future-agi</span><i>·</i>
+            <span>更新于 2026-12-26</span><i>·</i>
+            <span class="hot">日榜</span><i>·</i>
+            <a class="site" href="https://futureagi.com" target="_blank">https://futureagi.com</a><i>·</i>
+            <a class="site source-download" href="https://github.51vipai.com/download/future-agi/future-agi.zip" title="默认分支最新源码，不含安装依赖">下载源码 ZIP</a><i>·</i>
+            <a class="site release-download" href="https://github.51vipai.com/release/future-agi/future-agi">最新 Release 下载</a>
+          </div>
+        </article>
+      </section>
+      <section id="sec-4">
+        <div class="sec-kicker"><span class="sec-no">SECTION 04</span><span class="sec-name">开发工具与框架</span><span class="sec-count">2 个项目</span></div>
+        <hr class="rule">
+        
+        <article class="item" id="sec-4-1">
+          <div class="item-head">
+            <span class="no">01</span>
+            <h3 class="title"><a href="https://github.com/google/or-tools" target="_blank">google/or-tools</a></h3>
+            <span class="stars">★ 15,144</span>
+            <button class="save-btn" data-meta="{&quot;repo&quot;: &quot;google/or-tools&quot;, &quot;url&quot;: &quot;https://github.com/google/or-tools&quot;, &quot;owner&quot;: &quot;google&quot;, &quot;stars&quot;: 15144, &quot;desc&quot;: &quot;OR-Tools \u662f Google \u5f00\u6e90\u7684\u8fd0\u7b79\u4f18\u5316\u5de5\u5177\u5305\uff0c\u63d0\u4f9b\u7ebf\u6027\u89c4\u5212\u3001\u6574\u6570\u89c4\u5212\u3001\u7ea6\u675f\u6c42\u89e3\u3001\u8def\u5f84\u89c4\u5212\u548c\u8c03\u5ea6\u7b49\u7b97\u6cd5\u5e93\uff0c\u652f\u6301 C++\u3001Python\u3001Java \u7b49\u591a\u79cd\u8bed\u8a00\u3002\u5b83\u80fd\u5e2e\u4f60\u5728\u6d77\u91cf\u7ec4\u5408\u65b9\u6848\u4e2d\u627e\u51fa\u6700\u4f18\u89e3\uff0c\u6bd4\u5982\u4e3a\u5feb\u9012\u8f66\u961f\u89c4\u5212\u6700\u77ed\u914d\u9001\u8def\u7ebf\u3001\u5b89\u6392\u5de5\u5382\u6392\u73ed\u6216\u6c42\u89e3\u8d44\u6e90\u5206\u914d\u95ee\u9898\uff0c\u5e38\u7528\u4e8e\u7269\u6d41\u3001\u751f\u4ea7\u8c03\u5ea6\u548c\u51b3\u7b56\u5206\u6790\u7b49\u573a\u666f\u3002&quot;, &quot;site&quot;: &quot;https://developers.google.com/optimization/&quot;, &quot;category&quot;: &quot;\u5f00\u53d1\u5de5\u5177\u4e0e\u6846\u67b6&quot;, &quot;emoji&quot;: &quot;\ud83d\udee0&quot;}" aria-label="收藏项目">☆ 收藏</button>
+          </div>
+          <p class="desc">OR-Tools 是 Google 开源的运筹优化工具包，提供线性规划、整数规划、约束求解、路径规划和调度等算法库，支持 C++、Python、Java 等多种语言。它能帮你在海量组合方案中找出最优解，比如为快递车队规划最短配送路线、安排工厂排班或求解资源分配问题，常用于物流、生产调度和决策分析等场景。</p>
+          
+          <div class="byline">
+            <span>google</span><i>·</i>
+            <span>更新于 2026-12-24</span><i>·</i>
+            <span class="hot">日榜</span><i>·</i>
+            <a class="site" href="https://developers.google.com/optimization/" target="_blank">https://developers.google.com/optimization/</a><i>·</i>
+            <a class="site source-download" href="https://github.51vipai.com/download/google/or-tools.zip" title="默认分支最新源码，不含安装依赖">下载源码 ZIP</a><i>·</i>
+            <a class="site release-download" href="https://github.51vipai.com/release/google/or-tools">最新 Release 下载</a>
+          </div>
+        </article>
+        <article class="item" id="sec-4-2">
+          <div class="item-head">
+            <span class="no">02</span>
+            <h3 class="title"><a href="https://github.com/anthropics/claude-code-action" target="_blank">anthropics/claude-code-action</a></h3>
+            <span class="stars">★ 10,938</span>
+            <button class="save-btn" data-meta="{&quot;repo&quot;: &quot;anthropics/claude-code-action&quot;, &quot;url&quot;: &quot;https://github.com/anthropics/claude-code-action&quot;, &quot;owner&quot;: &quot;anthropics&quot;, &quot;stars&quot;: 10938, &quot;desc&quot;: &quot;\u628a Claude Code \u63a5\u8fdb GitHub \u5de5\u4f5c\u6d41\uff1a\u5728 issue \u91cc @ \u5b83\u4e00\u4e0b\uff0c\u5c31\u80fd\u81ea\u52a8\u5206\u6790\u95ee\u9898\u3001\u4fee\u6539\u4ee3\u7801\u3001\u63d0\u4ea4 PR\u3002\u76f8\u5f53\u4e8e\u4ed3\u5e93\u91cc\u5e38\u9a7b\u4e86\u4e00\u4f4d 7x24 \u5f85\u547d\u7684 AI \u5de5\u7a0b\u5e08\u3002&quot;, &quot;site&quot;: &quot;\u65e0&quot;, &quot;category&quot;: &quot;\u5f00\u53d1\u5de5\u5177\u4e0e\u6846\u67b6&quot;, &quot;emoji&quot;: &quot;\ud83d\udee0&quot;}" aria-label="收藏项目">☆ 收藏</button>
+          </div>
+          <p class="desc">把 Claude Code 接进 GitHub 工作流：在 issue 里 @ 它一下，就能自动分析问题、修改代码、提交 PR。相当于仓库里常驻了一位 7x24 待命的 AI 工程师。</p>
+          
+          <div class="byline">
+            <span>anthropics</span><i>·</i>
+            <span>更新于 2026-12-24</span><i>·</i>
+            <span class="hot">日榜</span><i>·</i>
+            无官网<i>·</i>
+            <a class="site source-download" href="https://github.51vipai.com/download/anthropics/claude-code-action.zip" title="默认分支最新源码，不含安装依赖">下载源码 ZIP</a><i>·</i>
+            <a class="site release-download" href="https://github.51vipai.com/release/anthropics/claude-code-action">最新 Release 下载</a>
+          </div>
+        </article>
+      </section>
+      <section id="sec-5">
+        <div class="sec-kicker"><span class="sec-no">SECTION 05</span><span class="sec-name">其他</span><span class="sec-count">1 个项目</span></div>
+        <hr class="rule">
+        
+        <article class="item" id="sec-5-1">
+          <div class="item-head">
+            <span class="no">01</span>
+            <h3 class="title"><a href="https://github.com/RxinnotRstar/Rxinns-video-museum" target="_blank">RxinnotRstar/Rxinns-video-museum</a></h3>
+            <span class="stars">★ 6,262</span>
+            <button class="save-btn" data-meta="{&quot;repo&quot;: &quot;RxinnotRstar/Rxinns-video-museum&quot;, &quot;url&quot;: &quot;https://github.com/RxinnotRstar/Rxinns-video-museum&quot;, &quot;owner&quot;: &quot;RxinnotRstar&quot;, &quot;stars&quot;: 6262, &quot;desc&quot;: &quot;\u8fd9\u662f\u4e00\u4e2a\u7528 JavaScript \u5199\u7684\u89c6\u9891\u6536\u85cf\u9879\u76ee\uff0c\u4e13\u95e8\u6536\u5f55 Bilibili \u4e0a\u4e00\u4e9b\u201c\u5947\u602a\u201d\u6216\u6709\u8da3\u7684\u89c6\u9891\uff0c\u76f8\u5f53\u4e8e\u4e00\u4e2a\u4e2a\u4eba\u5316\u7684\u89c6\u9891\u535a\u7269\u9986\u3002\u5b83\u89e3\u51b3\u7684\u662f\u597d\u73a9\u7684\u89c6\u9891\u6563\u843d\u5728\u5404\u5904\u3001\u96be\u4ee5\u96c6\u4e2d\u4fdd\u5b58\u548c\u56de\u770b\u7684\u95ee\u9898\u3002\u4f60\u53ef\u4ee5\u628a\u559c\u6b22\u7684\u5947\u8469\u89c6\u9891\u94fe\u63a5\u6574\u7406\u8fdb\u6765\uff0c\u968f\u65f6\u7ffb\u770b\uff0c\u9002\u5408\u505a\u8da3\u5473\u7d20\u6750\u5e93\u6216\u548c\u670b\u53cb\u5206\u4eab\u3002&quot;, &quot;site&quot;: &quot;\u65e0&quot;, &quot;category&quot;: &quot;\u5176\u4ed6&quot;, &quot;emoji&quot;: &quot;\ud83d\udce6&quot;}" aria-label="收藏项目">☆ 收藏</button>
+          </div>
+          <p class="desc">这是一个用 JavaScript 写的视频收藏项目，专门收录 Bilibili 上一些“奇怪”或有趣的视频，相当于一个个人化的视频博物馆。它解决的是好玩的视频散落在各处、难以集中保存和回看的问题。你可以把喜欢的奇葩视频链接整理进来，随时翻看，适合做趣味素材库或和朋友分享。</p>
+          
+          <div class="byline">
+            <span>RxinnotRstar</span><i>·</i>
+            <span>更新于 2026-12-26</span><i>·</i>
+            <span class="hot">日榜</span><i>·</i>
+            无官网<i>·</i>
+            <a class="site source-download" href="https://github.51vipai.com/download/RxinnotRstar/Rxinns-video-museum.zip" title="默认分支最新源码，不含安装依赖">下载源码 ZIP</a><i>·</i>
+            <a class="site release-download" href="https://github.51vipai.com/release/RxinnotRstar/Rxinns-video-museum">最新 Release 下载</a>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <span>GITHUB TRENDING DAILY · 自动生成</span>
+    <span><a href="https://larryxu001.github.io/github-trending/saved.html" style="color:var(--red);text-decoration:none;">★ 我的精选</a> · <a href="https://larryxu001.github.io/github-trending/index.html" style="color:var(--ink);text-decoration:none;">往期归档</a> · 数据来源 github.com/trending</span>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <div class="dlg-mask" id="dlgMask">
+    <div class="dlg" id="dlg">
+      <h2>收藏到「我的精选」</h2>
+      <div class="repo-name" id="dlgRepo"></div>
+      <label>为什么觉得有用？（备注，可选）</label>
+      <textarea id="dlgNote" placeholder="例如：用来做视频剪辑、学习 RAG 落地、给团队搭 Agent…"></textarea>
+      <label>打标签（可选，可多选或自定义）</label>
+      <div class="tag-chips" id="dlgTags"></div>
+      <input type="text" id="dlgNewTag" placeholder="输入新标签后回车添加" style="margin-top:8px;">
+      <div class="hint">标签会自动沉淀，之后可在「我的精选」里筛选</div>
+      <div class="btn-row">
+        <button onclick="closeDlg()">取消</button>
+        <button class="primary" id="dlgOk" onclick="confirmSave()">确认收藏</button>
+      </div>
+    </div>
+  </div>
+
+<script>
+(function(){
+  const saveApi = "https://github-trending-save.larryxu-4e5.workers.dev";
+  const rawSavedUrl = 'https://raw.githubusercontent.com/Larryxu001/github-trending/main/saved.json';
+  const PRESET_TAGS = ['学习','做视频','做 Agent','做工具','RAG','前端','后端','效率','安全','有趣'];
+
+
+function saveHeaders() {
+  const key = sessionStorage.getItem('trending-save-key');
+  if (!key) { location.reload(); return null; }
+  return {'Content-Type':'application/json', 'Authorization':'Bearer ' + key.trim()};
+}
+function safeUrl(value) {
+  try { const u = new URL(value); return ['https:','http:'].includes(u.protocol) ? u.href : ''; }
+  catch(_) { return ''; }
+}
+
+  let pendingMeta = null;      // 待收藏的项目 meta
+  let knownTags = [];          // 已存在的所有标签（来自 saved.json，用于联想）
+  let savedSet = new Set();    // 已收藏 repo 集合
+
+  function toast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg; t.classList.add('show');
+    clearTimeout(t._t); t._t = setTimeout(() => t.classList.remove('show'), 2200);
+  }
+
+  // 读 saved.json：优先走 Worker GET（GitHub API，无 CDN 缓存）；失败才降级 raw
+  async function loadSavedData() {
+    let items = null;
+    if (saveApi) {
+      try {
+        const r = await fetch(saveApi, { cache: 'no-store' });
+        if (r.ok) {
+          const d = await r.json();
+          if (d.ok && Array.isArray(d.items)) items = d.items;
+        }
+      } catch(_) {}
+    }
+    // 关键：只有 Worker 完全失败（items 仍为 null）才降级 raw。
+    // 不能用 items.length===0 判断，否则「取消最后一个收藏」后 Worker 正确返回 []，
+    // 会被误判为失败而读 raw 的缓存旧数据，导致按钮错误显示「已收藏」。
+    if (items === null) {
+      try {
+        const sep = rawSavedUrl.indexOf('?') >= 0 ? '&' : '?';
+        const r = await fetch(rawSavedUrl + sep + 'cb=' + Date.now(), { cache: 'no-store' });
+        if (r.ok) {
+          const d = await r.json();
+          items = (d.items || []);
+        }
+      } catch(_) {}
+    }
+    if (items === null) items = [];
+    savedSet = new Set(items.map(x => x.repo));
+    const allTags = new Set(PRESET_TAGS);
+    items.forEach(x => (x.tags || []).forEach(t => allTags.add(t)));
+    knownTags = [...allTags];
+  }
+
+  async function refreshSavedStates() {
+    document.querySelectorAll('.save-btn').forEach(btn => {
+      let meta; try { meta = JSON.parse(btn.dataset.meta); } catch(_) { return; }
+      const saved = savedSet.has(meta.repo);
+      btn.classList.toggle('saved', saved);
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    });
+  }
+
+  function renderTagChips() {
+    const box = document.getElementById('dlgTags');
+    const chips = knownTags.map(t => {
+      const on = pendingMeta && (pendingMeta.tags || []).includes(t);
+      return '<span class="tag-chip' + (on ? ' on' : '') + '" data-tag="' + escAttr(t) + '" onclick="toggleTag(this)">' + escHtml(t) + '</span>';
+    });
+    box.innerHTML = chips.join('');
+  }
+
+  function escHtml(s) { return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+  function escAttr(s) { return String(s).replace(/["&<>]/g, c => ({'"':'&quot;','&':'&amp;','<':'&lt;','>':'&gt;'}[c])); }
+
+  window.toggleTag = function(chip) {
+    const t = chip.dataset.tag;
+    if (!pendingMeta.tags) pendingMeta.tags = [];
+    const i = pendingMeta.tags.indexOf(t);
+    if (i >= 0) pendingMeta.tags.splice(i, 1); else pendingMeta.tags.push(t);
+    chip.classList.toggle('on');
+  };
+
+  window.closeDlg = function() {
+    document.getElementById('dlgMask').classList.remove('open');
+    pendingMeta = null;
+  };
+
+  window.openSaveDlg = function(meta) {
+    pendingMeta = { ...meta, tags: [], note: '' };
+    document.getElementById('dlgRepo').textContent = meta.repo;
+    document.getElementById('dlgNote').value = '';
+    document.getElementById('dlgNewTag').value = '';
+    renderTagChips();
+    document.getElementById('dlgMask').classList.add('open');
+  };
+
+  window.confirmSave = async function() {
+    if (!pendingMeta) return;
+    if (!saveApi) { toast('收藏服务未配置，请联系维护者'); return; }
+    const authHeaders = saveHeaders();
+    if (!authHeaders) return;
+    pendingMeta.note = document.getElementById('dlgNote').value.trim();
+    const btn = document.getElementById('dlgOk');
+    if (btn.disabled) return;
+    const meta = {...pendingMeta};
+    btn.disabled = true;
+    btn.textContent = '保存中…';
+    btn.setAttribute('aria-busy', 'true');
+    try {
+      const resp = await fetch(saveApi, {
+        method: 'POST',
+        headers: authHeaders,
+        body: JSON.stringify(meta),
+        signal: AbortSignal.timeout(60000),
+      });
+      const result = await resp.json();
+      if (resp.status === 401) sessionStorage.removeItem('trending-save-key');
+      if (!resp.ok || result.error) {
+        toast(result.error || '收藏失败，请重试');
+        return;
+      }
+      // 关键：closeDlg() 会把 pendingMeta 置 null，必须先把 repo / removed 取出来，
+      // 否则下面读 pendingMeta.repo 会抛 TypeError（之前误报为「网络错误」的根因）
+      const repo = meta.repo;
+      const removed = !!result.removed;
+      toast(removed ? '已取消收藏' : '已收藏到「我的精选」');
+      closeDlg();
+      // 乐观更新：成功后立刻本地标记，按钮立即变红，不依赖 raw 回读（避免缓存延迟）
+      if (removed) savedSet.delete(repo); else savedSet.add(repo);
+      refreshSavedStates();
+    } catch(err) {
+      // 区分真实网络错误和前端程序错误，避免误导排查方向
+      const msg = (err && err.message) ? err.message : '请检查网络';
+      const isNet = /fetch|network/i.test(msg);
+      toast((isNet ? '网络错误' : '程序错误') + '，收藏失败：' + msg);
+    } finally {
+      btn.disabled = false;
+      btn.textContent = '确认收藏';
+      btn.removeAttribute('aria-busy');
+    }
+  };
+
+  // 新标签输入：回车添加
+  document.getElementById('dlgNewTag').addEventListener('keydown', function(e) {
+    if (e.key !== 'Enter') return;
+    e.preventDefault();
+    const v = this.value.trim();
+    if (!v) return;
+    if (!pendingMeta.tags) pendingMeta.tags = [];
+    if (!pendingMeta.tags.includes(v)) pendingMeta.tags.push(v);
+    if (!knownTags.includes(v)) knownTags.push(v);
+    this.value = '';
+    renderTagChips();
+  });
+
+  // 已收藏时直接取消（走 Worker toggle）
+  async function removeSave(meta) {
+    if (!saveApi) { toast('收藏服务未配置'); return; }
+    const authHeaders = saveHeaders();
+    if (!authHeaders) return;
+    try {
+      const resp = await fetch(saveApi, {
+        method: 'POST',
+        headers: authHeaders,
+        body: JSON.stringify({ repo: meta.repo, _remove: true }),
+      });
+      const result = await resp.json();
+      if (resp.status === 401) sessionStorage.removeItem('trending-save-key');
+      if (!resp.ok || result.error) { toast(result.error || '取消失败'); return; }
+      toast('已取消收藏');
+      // 乐观更新：立刻本地移除，按钮立即还原
+      savedSet.delete(meta.repo);
+      refreshSavedStates();
+    } catch(err) {
+      const msg = (err && err.message) ? err.message : '请检查网络';
+      const isNet = /fetch|network/i.test(msg);
+      toast((isNet ? '网络错误' : '程序错误') + '，取消失败：' + msg);
+    }
+  }
+
+  // 绑定收藏按钮：点击弹出对话框
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.save-btn');
+    if (!btn) return;
+    let meta; try { meta = JSON.parse(btn.dataset.meta); } catch(_) { return; }
+    if (savedSet.has(meta.repo)) {
+      if (confirm('已收藏「' + meta.repo + '」，确定取消收藏？')) removeSave(meta);
+      return;
+    }
+    openSaveDlg(meta);
+  });
+
+  // 点击遮罩关闭
+  document.getElementById('dlgMask').addEventListener('click', function(e) {
+    if (e.target === this) closeDlg();
+  });
+
+  window.addEventListener('trending-unlocked', async function() {
+    await loadSavedData();
+    refreshSavedStates();
+  });
+})();
+</script>
+</div><script>
+(() => {
+const api = "https://github-trending-save.larryxu-4e5.workers.dev";
+const storageKey = 'trending-save-key';
+const gate = document.getElementById('page-access');
+const content = document.getElementById('page-content');
+const form = document.getElementById('access-form');
+const password = document.getElementById('access-password');
+const button = document.getElementById('access-submit');
+const error = document.getElementById('access-error');
+async function unlock(key) {
+  button.disabled = true;
+  button.textContent = '验证中…';
+  error.textContent = '';
+  try {
+    if (!api) throw new Error('访问验证尚未配置，请联系维护者。');
+    const response = await fetch(api.replace(/\/$/, '') + '/auth', {
+      headers: {Authorization: 'Bearer ' + key}, cache: 'no-store', signal: AbortSignal.timeout(15000)
+    });
+    if (response.status === 401) {
+      sessionStorage.removeItem(storageKey);
+      throw new Error('密码不正确，请重新输入。');
+    }
+    const result = await response.json();
+    if (!response.ok || result.ok !== true) throw new Error('验证服务暂时不可用，请稍后重试。');
+    sessionStorage.setItem(storageKey, key);
+    password.value = '';
+    content.hidden = false;
+    content.inert = false;
+    gate.hidden = true;
+    window.dispatchEvent(new Event('trending-unlocked'));
+  } catch (failure) {
+    error.textContent = failure.message === 'Failed to fetch' || failure.name === 'TimeoutError'
+      ? '网络连接失败，请检查网络后重试。' : failure.message;
+    password.focus();
+  } finally {
+    button.disabled = false;
+    button.textContent = '进入页面';
+  }
+}
+form.addEventListener('submit', event => {event.preventDefault(); unlock(password.value.trim());});
+const saved = sessionStorage.getItem(storageKey);
+if (saved) unlock(saved);
+})();
+</script></body>
+</html>

@@ -39692,5 +39692,157 @@
     }
    }
   ]
+ },
+ "daily:2026-12-27": {
+  "status": "prepared",
+  "report": {
+   "date": "2026-12-27",
+   "new_count": 9,
+   "skipped": 385,
+   "categories": [
+    {
+     "name": "Agent 技能与插件",
+     "emoji": "🧩",
+     "items": [
+      {
+       "repo": "obsidianmd/obsidian-skills",
+       "url": "https://github.com/obsidianmd/obsidian-skills",
+       "owner": "obsidianmd",
+       "stars": 58540,
+       "updated": "2026-11-26",
+       "lists": [
+        "monthly",
+        "weekly"
+       ],
+       "desc": "这是一个教 AI 代理使用 Obsidian 及开放格式的技能包，让 Claude、ChatGPT 等助手能直接读写 Markdown 笔记、Bases 数据库和 JSON Canvas 画布。它解决了代理不懂 Obsidian 文件结构、无法操作知识库的问题。例如你可以让 Claude Code 自动整理笔记、生成画布或批量修改 Bases 表格，无需手动转换格式。",
+       "site": "无"
+      },
+      {
+       "repo": "sergebulaev/linkedin-skills",
+       "url": "https://github.com/sergebulaev/linkedin-skills",
+       "owner": "sergebulaev",
+       "stars": 7103,
+       "updated": "2026-12-23",
+       "lists": [
+        "daily"
+       ],
+       "desc": "这是一套给 Claude Code 和 Codex 用的 LinkedIn 内容技能包，包含 12 个技能，能在终端里帮你写出像真人写的领英帖子、生成容易被注意到的评论、分析你的信息流，并规划稳定的发布节奏。它解决的是营销人员用 AI 写内容时语气生硬、千篇一律的问题，比如你输入一个主题，它就能产出符合你风格、可直接发布的帖子草稿。",
+       "site": "https://cccrafts.ai"
+      }
+     ]
+    },
+    {
+     "name": "Agent 基础设施与框架",
+     "emoji": "🤖",
+     "items": [
+      {
+       "repo": "HKUDS/DeepTutor",
+       "url": "https://github.com/HKUDS/DeepTutor",
+       "owner": "HKUDS",
+       "stars": 65384,
+       "updated": "2026-12-03",
+       "lists": [
+        "daily",
+        "monthly",
+        "weekly"
+       ],
+       "desc": "DeepTutor 是一个基于多智能体与 RAG 的个性化终身学习辅导系统。它把复杂学习问题拆给多个 AI 智能体协作处理，结合检索增强生成从资料中找依据，再给出讲解、追问和练习，解决普通聊天机器人辅导不系统、不连贯、缺乏个性化的问题。比如你想系统学懂一个知识点，它能像私人导师一样持续跟踪进度、按你的水平调整讲解并出题检验。",
+       "site": "https://deeptutor.info/"
+      },
+      {
+       "repo": "agegr/pi-web",
+       "url": "https://github.com/agegr/pi-web",
+       "owner": "agegr",
+       "stars": 9269,
+       "updated": "2026-12-26",
+       "lists": [
+        "daily"
+       ],
+       "desc": "pi-web 是为 pi 编程智能体打造的网页界面，让你在浏览器里直接与编码 Agent 交互，查看它执行任务的过程和结果。它解决了命令行操作不直观、难以实时观察 Agent 行为的问题，适合开发者调试或演示编码智能体的工作流程，比如在网页中发起一个代码修改任务并跟踪其执行步骤。",
+       "site": "https://agegr.github.io/pi-web/"
+      }
+     ]
+    },
+    {
+     "name": "AI / 大模型",
+     "emoji": "🧠",
+     "items": [
+      {
+       "repo": "opendatalab/MinerU",
+       "url": "https://github.com/opendatalab/MinerU",
+       "owner": "opendatalab",
+       "stars": 86081,
+       "updated": "2026-12-26",
+       "lists": [
+        "daily"
+       ],
+       "desc": "MinerU 是一个把复杂文档转成大模型可用格式的工具。它能解析 PDF、Word 等文件中的文字、表格、公式和版面结构，输出干净的 Markdown 或 JSON，解决文档内容杂乱、难以直接喂给 AI 的问题。比如把一份带图表的学术论文 PDF 转成结构化文本，方便做知识库问答、RAG 检索或 Agent 工作流。",
+       "site": "https://opendatalab.github.io/MinerU/"
+      },
+      {
+       "repo": "future-agi/future-agi",
+       "url": "https://github.com/future-agi/future-agi",
+       "owner": "future-agi",
+       "stars": 6332,
+       "updated": "2026-12-26",
+       "lists": [
+        "daily"
+       ],
+       "desc": "Future AGI 是一个开源、可自托管的平台，专门用来评估、观测和改进大模型与 AI Agent 应用。它把链路追踪、评测、模拟、数据集管理、AI 网关和护栏整合在一起，帮团队发现模型胡编乱造、回答质量不稳定等问题。比如上线客服机器人前，可以用它批量跑测试集、对比不同模型表现，并持续监控线上对话质量。",
+       "site": "https://futureagi.com"
+      }
+     ]
+    },
+    {
+     "name": "开发工具与框架",
+     "emoji": "🛠",
+     "items": [
+      {
+       "repo": "google/or-tools",
+       "url": "https://github.com/google/or-tools",
+       "owner": "google",
+       "stars": 15144,
+       "updated": "2026-12-24",
+       "lists": [
+        "daily"
+       ],
+       "desc": "OR-Tools 是 Google 开源的运筹优化工具包，提供线性规划、整数规划、约束求解、路径规划和调度等算法库，支持 C++、Python、Java 等多种语言。它能帮你在海量组合方案中找出最优解，比如为快递车队规划最短配送路线、安排工厂排班或求解资源分配问题，常用于物流、生产调度和决策分析等场景。",
+       "site": "https://developers.google.com/optimization/"
+      },
+      {
+       "repo": "anthropics/claude-code-action",
+       "url": "https://github.com/anthropics/claude-code-action",
+       "owner": "anthropics",
+       "stars": 10938,
+       "updated": "2026-12-24",
+       "lists": [
+        "daily"
+       ],
+       "desc": "把 Claude Code 接进 GitHub 工作流：在 issue 里 @ 它一下，就能自动分析问题、修改代码、提交 PR。相当于仓库里常驻了一位 7x24 待命的 AI 工程师。",
+       "site": "无"
+      }
+     ]
+    },
+    {
+     "name": "其他",
+     "emoji": "📦",
+     "items": [
+      {
+       "repo": "RxinnotRstar/Rxinns-video-museum",
+       "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+       "owner": "RxinnotRstar",
+       "stars": 6262,
+       "updated": "2026-12-26",
+       "lists": [
+        "daily"
+       ],
+       "desc": "这是一个用 JavaScript 写的视频收藏项目，专门收录 Bilibili 上一些“奇怪”或有趣的视频，相当于一个个人化的视频博物馆。它解决的是好玩的视频散落在各处、难以集中保存和回看的问题。你可以把喜欢的奇葩视频链接整理进来，随时翻看，适合做趣味素材库或和朋友分享。",
+       "site": "无"
+      }
+     ]
+    }
+   ],
+   "kind": "daily"
+  }
  }
 }
