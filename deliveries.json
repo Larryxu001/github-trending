@@ -40569,7 +40569,7 @@
   ]
  },
  "weekly:2026-12-28": {
-  "status": "prepared",
+  "status": "sending",
   "report": {
    "date": "2026-12-28",
    "new_count": 2,
@@ -40714,7 +40714,7 @@
       ]
      }
     },
-    "status": "pending"
+    "status": "sending"
    }
   ]
  }
