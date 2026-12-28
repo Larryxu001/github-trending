@@ -40569,7 +40569,7 @@
   ]
  },
  "weekly:2026-12-28": {
-  "status": "sending",
+  "status": "prepared",
   "report": {
    "date": "2026-12-28",
    "new_count": 2,
@@ -40714,7 +40714,11 @@
       ]
      }
     },
-    "status": "sending"
+    "status": "sent",
+    "receipt": {
+     "code": 0,
+     "confirmed_at": "2026-12-28T08:03:16.452848+08:00"
+    }
    }
   ]
  }
