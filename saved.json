@@ -1695,6 +1695,20 @@
    "tags": [],
    "saved_at": "2026-12-24",
    "source": "feishu"
+  },
+  {
+   "repo": "yushu-ing/MacOverseas",
+   "url": "https://github.com/yushu-ing/MacOverseas",
+   "owner": "yushu-ing",
+   "stars": 1971,
+   "category": "移动 / 桌面应用",
+   "emoji": "📱",
+   "desc": "这是一款原生 macOS 工具，能一键解锁国行 Mac 被限制的 Apple 生态功能，比如 Apple News、国际版地图、iCloud 私密代理和 Apple 智能，还能让 Siri 接入 Claude、GPT、DeepSeek 等大模型。它免去手动关闭 SIP 的麻烦，并内置只读体检、网络纯净度评分与安全回退，适合想体验完整海外 Apple 服务的用户。",
+   "site": "https://yushu-ing.github.io/MacOverseas/",
+   "note": "",
+   "tags": [],
+   "saved_at": "2026-12-28",
+   "source": "feishu"
   }
  ]
 }
