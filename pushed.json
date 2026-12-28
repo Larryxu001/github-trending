@@ -11,7 +11,7 @@
  "google/skills": "2026-12-06",
  "cursor/plugins": "2026-12-02",
  "paperclipai/paperclip": "2026-12-02",
- "Panniantong/Agent-Reach": "2026-11-02",
+ "Panniantong/Agent-Reach": "2026-12-28",
  "vectorize-io/hindsight": "2026-11-02",
  "THU-MAIC/OpenMAIC": "2026-11-02",
  "trycua/cua": "2026-11-02",
@@ -163,7 +163,7 @@
  "expo/skills": "2026-11-28",
  "macro-inc/macro": "2026-11-28",
  "xiaolai/the-craft-of-selfteaching": "2026-10-29",
- "ruvnet/RuView": "2026-11-28",
+ "ruvnet/RuView": "2026-12-28",
  "Donchitos/Claude-Code-Game-Studios": "2026-11-29",
  "CopilotKit/OpenBot": "2026-11-29",
  "milind-soni/OpenMausBot": "2026-11-29",
@@ -408,5 +408,11 @@
  "opendatalab/MinerU": "2026-12-27",
  "future-agi/future-agi": "2026-12-27",
  "google/or-tools": "2026-12-27",
- "RxinnotRstar/Rxinns-video-museum": "2026-12-27"
+ "RxinnotRstar/Rxinns-video-museum": "2026-12-27",
+ "lusor-ai/lusor": "2026-12-28",
+ "yushui2022/Moltskin-Browser": "2026-12-28",
+ "openai/whisper": "2026-12-28",
+ "Wan-Video/Wan2.2": "2026-12-28",
+ "NVIDIA/warp": "2026-12-28",
+ "HeyPuter/everything": "2026-12-28"
 }
