@@ -40158,5 +40158,138 @@
     }
    }
   ]
+ },
+ "daily:2026-12-28": {
+  "status": "prepared",
+  "report": {
+   "date": "2026-12-28",
+   "new_count": 8,
+   "skipped": 392,
+   "categories": [
+    {
+     "name": "Agent 基础设施与框架",
+     "emoji": "🤖",
+     "items": [
+      {
+       "repo": "Panniantong/Agent-Reach",
+       "url": "https://github.com/Panniantong/Agent-Reach",
+       "owner": "Panniantong",
+       "stars": 126327,
+       "updated": "2026-12-24",
+       "lists": [
+        "daily",
+        "monthly",
+        "weekly"
+       ],
+       "desc": "AI 助手自己不会刷网页？这个工具一条命令行就让它能读 Twitter、Reddit、YouTube、B站、小红书的内容，而且不用花钱买各家的 API。比如跟 AI 说「总结一下今天 Reddit 上关于某话题的讨论」，它就能自己去抓、自己读、自己写摘要。",
+       "site": "无"
+      },
+      {
+       "repo": "lusor-ai/lusor",
+       "url": "https://github.com/lusor-ai/lusor",
+       "owner": "lusor-ai",
+       "stars": 1541,
+       "updated": "2026-12-27",
+       "lists": [
+        "daily"
+       ],
+       "desc": "Lusor 让 AI 智能体真正“上手”手机：它把大量真实的 iPhone 和 Android 设备部署在云端，供智能体远程操控，从而完成点击、输入、滑动等移动端操作。它解决的是自动化测试、App 巡检、移动端任务代办等场景中“没有真机可用、难以规模化”的痛点。比如可让一批智能体在云端真机上批量验证 App 注册流程或执行日常任务。",
+       "site": "https://lusor.ai"
+      },
+      {
+       "repo": "yushui2022/Moltskin-Browser",
+       "url": "https://github.com/yushui2022/Moltskin-Browser",
+       "owner": "yushui2022",
+       "stars": 1012,
+       "updated": "2026-12-27",
+       "lists": [
+        "daily"
+       ],
+       "desc": "这是一个基于改造版 Chromium 的开源反检测指纹浏览器，提供相互隔离的浏览器配置文件、代理和本地运行时，专门面向 AI Agent 使用。它解决的是自动化脚本容易被网站识别、多个账号环境互相污染的问题：每个配置文件都有独立的指纹和网络出口，Agent 可以像真人一样稳定操作网页。例如让 Claude 或 MCP 工具同时管理多个电商账号时，各账号互不干扰、不易被封。",
+       "site": "https://moltskin.org/zh/"
+      }
+     ]
+    },
+    {
+     "name": "AI / 大模型",
+     "emoji": "🧠",
+     "items": [
+      {
+       "repo": "openai/whisper",
+       "url": "https://github.com/openai/whisper",
+       "owner": "openai",
+       "stars": 116125,
+       "updated": "2026-08-31",
+       "lists": [
+        "daily"
+       ],
+       "desc": "Whisper 是 OpenAI 开源的语音识别模型，能把音频自动转成文字，支持多语言、带时间戳，还能做翻译。它用大规模弱监督数据训练，在嘈杂环境、口音和不同语速下都比较稳。比如你录一段会议或播客，用它就能批量生成字幕或文字稿，适合做转录工具、字幕生成和语音助手。",
+       "site": "无"
+      },
+      {
+       "repo": "Wan-Video/Wan2.2",
+       "url": "https://github.com/Wan-Video/Wan2.2",
+       "owner": "Wan-Video",
+       "stars": 21028,
+       "updated": "2026-09-21",
+       "lists": [
+        "monthly"
+       ],
+       "desc": "Wan2.2 是开源的大规模视频生成模型，输入一段文字或一张图片，就能生成几秒钟的连贯视频。它解决的是高质量视频生成门槛高、闭源模型难定制的问题，让开发者和创作者可以本地部署、二次开发。比如输入“海边日落下的冲浪者”，即可产出带镜头运动的短视频，用于广告素材、短视频创作或影视预演。",
+       "site": "https://wan.video"
+      }
+     ]
+    },
+    {
+     "name": "开发工具与框架",
+     "emoji": "🛠",
+     "items": [
+      {
+       "repo": "NVIDIA/warp",
+       "url": "https://github.com/NVIDIA/warp",
+       "owner": "NVIDIA",
+       "stars": 7942,
+       "updated": "2026-12-22",
+       "lists": [
+        "daily"
+       ],
+       "desc": "NVIDIA Warp 是英伟达推出的 Python 框架，让开发者用 Python 写代码就能在 GPU 上高速运行物理仿真、机器人控制和机器学习任务。它把 Python 函数编译成 GPU 内核，支持自动微分，解决了传统 GPU 编程门槛高、仿真与 AI 难以打通的问题。例如机器人工程师可用它模拟机械臂抓取并直接训练控制策略。",
+       "site": "https://nvidia.github.io/warp/stable/"
+      }
+     ]
+    },
+    {
+     "name": "其他",
+     "emoji": "📦",
+     "items": [
+      {
+       "repo": "ruvnet/RuView",
+       "url": "https://github.com/ruvnet/RuView",
+       "owner": "ruvnet",
+       "stars": 110030,
+       "updated": "2026-12-23",
+       "lists": [
+        "daily"
+       ],
+       "desc": "RuView 是一个用 Rust 编写的开源项目，它把普通 WiFi 信号变成实时空间感知能力，无需任何摄像头画面就能检测人体存在、监测呼吸心跳等生命体征，甚至做姿态估计。它解决了隐私敏感场景下传统视频监控的痛点，比如在卧室或浴室安装后，既能感知老人是否跌倒或长时间未动，又完全不采集图像。项目还提供 ESP32 固件和 Home Assistant 集成，方便智能家居用户直接接入使用。",
+       "site": "https://Cognitum.One/RuView"
+      },
+      {
+       "repo": "HeyPuter/everything",
+       "url": "https://github.com/HeyPuter/everything",
+       "owner": "HeyPuter",
+       "stars": 13876,
+       "updated": "2026-12-18",
+       "lists": [
+        "daily"
+       ],
+       "desc": "这个项目试图从零开始重新实现并开源世界上各种常见软件，目标是让办公、设计、表格等工具不再依赖昂贵的商业订阅。比如它想做出开源的 Photoshop、Office、CAD 等替代品，让个人和小团队免费使用、自由修改，降低软件成本并避免被单一厂商锁定。",
+       "site": "无"
+      }
+     ]
+    }
+   ],
+   "kind": "daily"
+  }
  }
 }
