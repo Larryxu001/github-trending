@@ -40569,7 +40569,7 @@
   ]
  },
  "weekly:2026-12-28": {
-  "status": "prepared",
+  "status": "sending",
   "report": {
    "date": "2026-12-28",
    "new_count": 2,
@@ -40609,6 +40609,109 @@
    "kind": "weekly",
    "period_start": "2026-12-21",
    "period_end": "2026-12-28"
-  }
+  },
+  "cards": [
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "indigo",
+       "title": {
+        "tag": "plain_text",
+        "content": "📊 GitHub Trending 精选周报"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "2026-12-28 ｜ 精选 2 个项目 ｜ 收藏范围 2026-12-21 至 2026-12-28（不含结束日）"
+        }
+       },
+       {
+        "tag": "action",
+        "actions": [
+         {
+          "tag": "button",
+          "text": {
+           "tag": "plain_text",
+           "content": "🎨 查看完整精美网页版报告"
+          },
+          "type": "primary",
+          "url": "https://larryxu001.github.io/github-trending/2026/2026-12-28-weekly/index.html"
+         }
+        ]
+       },
+       {
+        "tag": "note",
+        "elements": [
+         {
+          "tag": "plain_text",
+          "content": "共 2 张卡片，按分类浏览"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "status": "sending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "blue",
+       "title": {
+        "tag": "plain_text",
+        "content": "🤖 Agent 基础设施与框架 · 2 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [guigulaoshi/catbox](https://github.com/guigulaoshi/catbox)**　⭐ 36\nCatBox 是一个本地优先的开源 AI 工作台，让你在同一个聊天里随时切换 Claude Code、Codex、Antigravity 等 Agent，新 Agent 能接着上一个的进度继续干活。每个聊天还能拥有自己的界面，比如规划旅行时旁边直接显示路线图和行程页，还能从手机浏览器远程访问，并且可以随时用聊天的方式改造 CatBox 本身。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 guigulaoshi ｜ 📅 更新 2026-12-23 ｜ 🏷 榜 ｜ 🔗 无"
+        }
+       },
+       {
+        "tag": "hr"
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**2. [joutvhu/muse-assistant](https://github.com/joutvhu/muse-assistant)**　⭐ 1\n这是一个让终端和 AI 助手（如 Claude Code、Cursor）直接连接 Meta Muse 云 AI 代理的命令行工具与 MCP 服务器。登录一次后无需打开浏览器，就能在命令行发消息、管理多线程对话、浏览信息流与目标、审批权限请求，并自动下载生成的图片视频。它解决了 AI 客户端无法访问个人 Muse 工作区的问题，例如让 Claude Code 直接调用 Muse 云端 VM 执行网页任务。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 joutvhu ｜ 📅 更新 2026-12-24 ｜ 🏷 榜 ｜ 🔗 [https://www.npmjs.com/package/muse-assistant](https://www.npmjs.com/package/muse-assistant)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   }
+  ]
  }
 }
