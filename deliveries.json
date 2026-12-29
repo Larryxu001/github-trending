@@ -40721,5 +40721,66 @@
     }
    }
   ]
+ },
+ "daily:2026-12-29": {
+  "status": "prepared",
+  "report": {
+   "date": "2026-12-29",
+   "new_count": 3,
+   "skipped": 398,
+   "categories": [
+    {
+     "name": "Agent 基础设施与框架",
+     "emoji": "🤖",
+     "items": [
+      {
+       "repo": "milind-soni/OpenMausBot",
+       "url": "https://github.com/milind-soni/OpenMausBot",
+       "owner": "milind-soni",
+       "stars": 31180,
+       "updated": "2026-12-07",
+       "lists": [
+        "daily",
+        "monthly",
+        "weekly"
+       ],
+       "desc": "OpenMausBot 是一个开源的 AI 智能体运行平台，可以理解为 Grok Bot 的免费替代品。它给 AI 智能体配了一台虚拟机，让智能体能在隔离环境中自由操作浏览器、运行命令、处理文件，而不会影响你的真实电脑。比如你可以让它自动登录网站抓取数据、批量处理文档，或完成需要多步骤操作的复杂任务。项目用 TypeScript 编写，支持自托管，适合想搭建私有 AI 助手又注重安全隔离的用户。",
+       "site": "https://www.openmausbot.com/"
+      },
+      {
+       "repo": "CopilotKit/OpenBot",
+       "url": "https://github.com/CopilotKit/OpenBot",
+       "owner": "CopilotKit",
+       "stars": 15426,
+       "updated": "2026-12-12",
+       "lists": [
+        "daily"
+       ],
+       "desc": "OpenBot 是 CopilotKit 推出的开源 AI 同事框架，每个智能体都拥有一台自己的「电脑」——浏览器、文件和工具，可以自主操作网页、读写文件、调用工具完成任务。它的特点是「先决策后执行」：每个动作在执行前先确定方案，执行后完整记录，便于审计和治理。例如你可以让它自动登录后台、抓取数据并整理成报表，全程可追溯。它兼容任意 AG-UI 智能体，适合构建可控、可审计的浏览器自动化与 AI 协作应用。",
+       "site": "https://www.copilotkit.ai/openbot"
+      }
+     ]
+    },
+    {
+     "name": "移动 / 桌面应用",
+     "emoji": "📱",
+     "items": [
+      {
+       "repo": "thisnick/agent-wechat",
+       "url": "https://github.com/thisnick/agent-wechat",
+       "owner": "thisnick",
+       "stars": 3320,
+       "updated": "2026-12-28",
+       "lists": [
+        "daily"
+       ],
+       "desc": "这是一个用 Rust 编写的开源微信桌面客户端替代方案，同时提供命令行、API 和 AI Agent 接口。它解决的是官方微信桌面端封闭、难以自动化的问题，让开发者可以脚本化地收发消息、管理会话。例如你可以让 AI 助手通过它的 API 自动读取群消息并回复，或写脚本定时发送通知。",
+       "site": "https://thisnick.github.io/agent-wechat/"
+      }
+     ]
+    }
+   ],
+   "kind": "daily"
+  }
  }
 }
