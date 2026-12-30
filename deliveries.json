@@ -40933,7 +40933,7 @@
   ]
  },
  "daily:2026-12-30": {
-  "status": "prepared",
+  "status": "sending",
   "report": {
    "date": "2026-12-30",
    "new_count": 3,
@@ -40997,6 +40997,160 @@
     }
    ],
    "kind": "daily"
-  }
+  },
+  "cards": [
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "indigo",
+       "title": {
+        "tag": "plain_text",
+        "content": "📊 GitHub Trending 日报"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "2026-12-30 ｜ 今日新项目 3 个 ｜ 3 个分类 ｜ 30 天去重跳过 400 个"
+        }
+       },
+       {
+        "tag": "action",
+        "actions": [
+         {
+          "tag": "button",
+          "text": {
+           "tag": "plain_text",
+           "content": "🎨 查看完整精美网页版报告"
+          },
+          "type": "primary",
+          "url": "https://larryxu001.github.io/github-trending/2026/2026-12-30/index.html"
+         }
+        ]
+       },
+       {
+        "tag": "note",
+        "elements": [
+         {
+          "tag": "plain_text",
+          "content": "共 4 张卡片，按分类浏览"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "status": "sending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "violet",
+       "title": {
+        "tag": "plain_text",
+        "content": "🧩 Agent 技能与插件 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [anthropics/skills](https://github.com/anthropics/skills)**　⭐ 211,720\n这是 Anthropic 官方公开的 Agent Skills 仓库，用 Python 提供一套可复用的技能模块，让 AI 智能体学会执行具体任务，而不是每次从零编写提示词。它解决智能体能力零散、难以复用的问题，开发者可直接调用或参考这些技能来扩展自己的 Agent。例如让智能体自动处理文档、调用工具或完成多步流程时，可复用现成技能，减少重复开发。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 anthropics ｜ 📅 更新 2026-12-22 ｜ 🏷 日/月/周榜 ｜ 🔗 无"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "blue",
+       "title": {
+        "tag": "plain_text",
+        "content": "🤖 Agent 基础设施与框架 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [infiniflow/ragflow](https://github.com/infiniflow/ragflow)**　⭐ 96,532\nRAGFlow 是一个面向智能体的检索增强生成引擎，并已演进为上下文基础设施。它把文档解析、向量检索、知识编译和上下文管理整合在一起，让 AI 智能体能够可靠地调用企业私有知识。例如，你可以把公司产品手册、合同和工单导入其中，智能体回答客户问题时就能自动检索相关段落并给出有依据的答案，减少胡编乱造。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 infiniflow ｜ 📅 更新 2026-12-29 ｜ 🏷 日榜 ｜ 🔗 [https://ragflow.io](https://ragflow.io)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "indigo",
+       "title": {
+        "tag": "plain_text",
+        "content": "🛠 开发工具与框架 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [shinyobjectz/raea](https://github.com/shinyobjectz/raea)**　⭐ 7,439\n这是一个用 React 和 TypeScript 写视频、动态图形、3D 和游戏的渲染引擎，底层基于 Rust 和 Bevy，直接跑在你自己的 GPU 上。你只需用自然语言告诉 AI 想做什么，它就能生成可运行的代码并实时渲染，比如让 AI 做一段带 3D 文字的产品宣传动画，省去手动搭建渲染管线的麻烦。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 shinyobjectz ｜ 📅 更新 2026-12-29 ｜ 🏷 日榜 ｜ 🔗 [https://raea.io](https://raea.io)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   }
+  ]
  }
 }
