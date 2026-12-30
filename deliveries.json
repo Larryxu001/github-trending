@@ -40931,5 +40931,72 @@
     }
    }
   ]
+ },
+ "daily:2026-12-30": {
+  "status": "prepared",
+  "report": {
+   "date": "2026-12-30",
+   "new_count": 3,
+   "skipped": 400,
+   "categories": [
+    {
+     "name": "Agent 技能与插件",
+     "emoji": "🧩",
+     "items": [
+      {
+       "repo": "anthropics/skills",
+       "url": "https://github.com/anthropics/skills",
+       "owner": "anthropics",
+       "stars": 211720,
+       "updated": "2026-12-22",
+       "lists": [
+        "daily",
+        "monthly",
+        "weekly"
+       ],
+       "desc": "这是 Anthropic 官方公开的 Agent Skills 仓库，用 Python 提供一套可复用的技能模块，让 AI 智能体学会执行具体任务，而不是每次从零编写提示词。它解决智能体能力零散、难以复用的问题，开发者可直接调用或参考这些技能来扩展自己的 Agent。例如让智能体自动处理文档、调用工具或完成多步流程时，可复用现成技能，减少重复开发。",
+       "site": "无"
+      }
+     ]
+    },
+    {
+     "name": "Agent 基础设施与框架",
+     "emoji": "🤖",
+     "items": [
+      {
+       "repo": "infiniflow/ragflow",
+       "url": "https://github.com/infiniflow/ragflow",
+       "owner": "infiniflow",
+       "stars": 96532,
+       "updated": "2026-12-29",
+       "lists": [
+        "daily"
+       ],
+       "desc": "RAGFlow 是一个面向智能体的检索增强生成引擎，并已演进为上下文基础设施。它把文档解析、向量检索、知识编译和上下文管理整合在一起，让 AI 智能体能够可靠地调用企业私有知识。例如，你可以把公司产品手册、合同和工单导入其中，智能体回答客户问题时就能自动检索相关段落并给出有依据的答案，减少胡编乱造。",
+       "site": "https://ragflow.io"
+      }
+     ]
+    },
+    {
+     "name": "开发工具与框架",
+     "emoji": "🛠",
+     "items": [
+      {
+       "repo": "shinyobjectz/raea",
+       "url": "https://github.com/shinyobjectz/raea",
+       "owner": "shinyobjectz",
+       "stars": 7439,
+       "updated": "2026-12-29",
+       "lists": [
+        "daily"
+       ],
+       "desc": "这是一个用 React 和 TypeScript 写视频、动态图形、3D 和游戏的渲染引擎，底层基于 Rust 和 Bevy，直接跑在你自己的 GPU 上。你只需用自然语言告诉 AI 想做什么，它就能生成可运行的代码并实时渲染，比如让 AI 做一段带 3D 文字的产品宣传动画，省去手动搭建渲染管线的麻烦。",
+       "site": "https://raea.io"
+      }
+     ]
+    }
+   ],
+   "kind": "daily"
+  }
  }
 }
