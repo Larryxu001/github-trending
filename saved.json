@@ -1723,6 +1723,20 @@
    "tags": [],
    "saved_at": "2026-12-30",
    "source": "pages"
+  },
+  {
+   "repo": "tkodcumpeg4/zorven",
+   "url": "https://github.com/tkodcumpeg4/zorven",
+   "owner": "tkodcumpeg4",
+   "stars": 12,
+   "category": "开发工具与框架",
+   "emoji": "🛠",
+   "desc": "Zorven 是一个可自托管的开源内网穿透工具，类似 ngrok 或 Cloudflare Tunnel。它让本机或内网服务通过一条主动外连的加密隧道暴露为公网 HTTPS 地址，无需端口转发或公网 IP，适合在 CGNAT、家庭路由器或企业防火墙后使用。内置 Web 控制台、访客登录、WAF、TCP/UDP 隧道和基于 WireGuard 的私有网络，可用于演示预览、Webhook 调试、远程访问和团队内网共享。",
+   "site": "https://zorven.app/",
+   "note": "",
+   "tags": [],
+   "saved_at": "2026-12-30",
+   "source": "pages"
   }
  ]
 }
