@@ -1709,6 +1709,20 @@
    "tags": [],
    "saved_at": "2026-12-28",
    "source": "feishu"
+  },
+  {
+   "repo": "fatedier/frp",
+   "url": "https://github.com/fatedier/frp",
+   "owner": "fatedier",
+   "stars": 111345,
+   "category": "开发工具与框架",
+   "emoji": "🛠",
+   "desc": "frp 是一个用 Go 编写的快速反向代理工具，能把位于 NAT 或防火墙后面的本地服务暴露到公网。它支持 TCP、UDP、HTTP、HTTPS 等协议，还提供 P2P 连接模式。典型用法是：在公网服务器上运行 frps，在内网机器上运行 frpc，就能通过公网端口访问内网的 SSH、Web 服务或文件服务器，常用于内网穿透、远程运维和本地开发调试。",
+   "site": "无",
+   "note": "",
+   "tags": [],
+   "saved_at": "2026-12-30",
+   "source": "pages"
   }
  ]
 }
