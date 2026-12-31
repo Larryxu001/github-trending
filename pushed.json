@@ -4,7 +4,7 @@
  "tt-a1i/archify": "2026-12-08",
  "pbakaus/impeccable": "2026-12-02",
  "ayghri/i-have-adhd": "2026-11-02",
- "coreyhaines31/marketingskills": "2026-10-03",
+ "coreyhaines31/marketingskills": "2026-12-31",
  "anthropics/financial-services": "2026-11-02",
  "alirezarezvani/claude-skills": "2026-10-03",
  "anthropics/knowledge-work-plugins": "2026-12-02",
@@ -137,7 +137,7 @@
  "php/php-src": "2026-12-22",
  "Meloong-Git/PCL": "2026-10-23",
  "luongnv89/claude-howto": "2026-11-22",
- "OpenBMB/VoxCPM": "2026-10-24",
+ "OpenBMB/VoxCPM": "2026-12-31",
  "elie222/rakazo": "2026-10-24",
  "nodejs/node": "2026-12-23",
  "SnailSploit/Claude-Red": "2026-12-21",
@@ -157,7 +157,7 @@
  "nightly-labs/openbot": "2026-12-26",
  "elayadesign/ai-design-skills": "2026-11-27",
  "HKUDS/DeepTutor": "2026-12-27",
- "togg53192-cmd/jailbreaks": "2026-11-27",
+ "togg53192-cmd/jailbreaks": "2026-12-31",
  "Leonxlnx/taste-skill": "2026-11-28",
  "jakubkrehel/skills": "2026-11-28",
  "expo/skills": "2026-11-28",
@@ -417,5 +417,7 @@
  "HeyPuter/everything": "2026-12-28",
  "thisnick/agent-wechat": "2026-12-29",
  "infiniflow/ragflow": "2026-12-30",
- "shinyobjectz/raea": "2026-12-30"
+ "shinyobjectz/raea": "2026-12-30",
+ "anhao/ai-pose-gallery-zh": "2026-12-31",
+ "physicsdolphin/nv-uefi-unlocker": "2026-12-31"
 }
