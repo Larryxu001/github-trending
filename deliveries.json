@@ -41170,7 +41170,7 @@
   ]
  },
  "daily:2026-12-31": {
-  "status": "sending",
+  "status": "prepared",
   "report": {
    "date": "2026-12-31",
    "new_count": 5,
@@ -41350,7 +41350,11 @@
       ]
      }
     },
-    "status": "sending"
+    "status": "sent",
+    "receipt": {
+     "code": 0,
+     "confirmed_at": "2026-12-31T08:01:34.447003+08:00"
+    }
    },
    {
     "message": {
