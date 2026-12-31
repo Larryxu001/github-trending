@@ -41490,7 +41490,7 @@
   ]
  },
  "monthly:2026-12": {
-  "status": "sending",
+  "status": "prepared",
   "report": {
    "new_count": 5,
    "skipped": 0,
@@ -41687,7 +41687,11 @@
       ]
      }
     },
-    "status": "sending"
+    "status": "sent",
+    "receipt": {
+     "code": 0,
+     "confirmed_at": "2026-12-31T08:02:50.899943+08:00"
+    }
    },
    {
     "message": {
