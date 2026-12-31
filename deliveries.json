@@ -41490,7 +41490,7 @@
   ]
  },
  "monthly:2026-12": {
-  "status": "prepared",
+  "status": "sending",
   "report": {
    "new_count": 5,
    "skipped": 0,
@@ -41582,6 +41582,194 @@
     "2026-12-21",
     "2026-12-28"
    ]
-  }
+  },
+  "cards": [
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "indigo",
+       "title": {
+        "tag": "plain_text",
+        "content": "📊 GitHub Trending 精选月报"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "2026-12 ｜ 精选 5 个项目 ｜ 最近 4 期周报：2026-12-07、2026-12-14、2026-12-21、2026-12-28"
+        }
+       },
+       {
+        "tag": "action",
+        "actions": [
+         {
+          "tag": "button",
+          "text": {
+           "tag": "plain_text",
+           "content": "🎨 查看完整精美网页版报告"
+          },
+          "type": "primary",
+          "url": "https://larryxu001.github.io/github-trending/2026/2026-12/index.html"
+         }
+        ]
+       },
+       {
+        "tag": "note",
+        "elements": [
+         {
+          "tag": "plain_text",
+          "content": "共 4 张卡片，按分类浏览"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "status": "sending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "indigo",
+       "title": {
+        "tag": "plain_text",
+        "content": "🛠 开发工具与框架 · 2 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [jgraph/drawio](https://github.com/jgraph/drawio)**　⭐ 9,671\ndraw.io 是一款开源的在线图表和白板工具，用 JavaScript 编写，直接在浏览器里运行，无需安装。它能帮用户快速画流程图、架构图、思维导图、UML 图等，支持拖拽操作和导出图片，适合团队梳理业务逻辑或技术人员设计系统架构。例如产品经理可以用它画出用户下单流程，再导出 PNG 放进需求文档。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 jgraph ｜ 📅 更新 2026-12-01 ｜ 🏷 榜 ｜ 🔗 [https://www.drawio.com](https://www.drawio.com)"
+        }
+       },
+       {
+        "tag": "hr"
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**2. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)**　⭐ 102,468\nHyperFrames 是 HeyGen 开源的 AI 视频编辑器与渲染框架：用 HTML、CSS、JavaScript 和可定位动画描述画面，再确定性地渲染成 MP4，无需 React。它既能让 Claude Code、Codex 等编码智能体或 CLI 直接生成和修改视频，也提供 Studio 网页/桌面应用，支持剪辑自有素材、加字幕、重制任意视频，适合做产品发布片、解说视频和动态图形。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 heygen-com ｜ 📅 更新 2026-12-14 ｜ 🏷 榜 ｜ 🔗 [https://hyperframes.studio](https://hyperframes.studio)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "violet",
+       "title": {
+        "tag": "plain_text",
+        "content": "🧩 Agent 技能与插件 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [ffroliva/gflow-cli](https://github.com/ffroliva/gflow-cli)**　⭐ 2,023\ngflow-cli 是一个开源的 MCP 服务器兼命令行工具，把 Google Flow 的视频和图片生成能力接进 Claude Code、Cursor、Codex 等 AI 编程助手或终端。它解决的是让 AI 代理能直接调用 Veo 3.1、Omni 生成视频，用 Nano Banana、Imagen 生成图片，并按用户自己的 Google 账号额度计费。比如在 Claude Code 里说一句就能生成一段竖屏视频，无需手动打开网页操作。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 ffroliva ｜ 📅 更新 2026-12-11 ｜ 🏷 榜 ｜ 🔗 [https://ffroliva.github.io/gflow-cli/](https://ffroliva.github.io/gflow-cli/)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "blue",
+       "title": {
+        "tag": "plain_text",
+        "content": "🤖 Agent 基础设施与框架 · 2 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [guigulaoshi/catbox](https://github.com/guigulaoshi/catbox)**　⭐ 36\nCatBox 是一个本地优先的开源 AI 工作台，让你在同一个聊天里随时切换 Claude Code、Codex、Antigravity 等 Agent，新 Agent 能接着上一个的进度继续干活。每个聊天还能拥有自己的界面，比如规划旅行时旁边直接显示路线图和行程页，还能从手机浏览器远程访问，并且可以随时用聊天的方式改造 CatBox 本身。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 guigulaoshi ｜ 📅 更新 2026-12-23 ｜ 🏷 榜 ｜ 🔗 无"
+        }
+       },
+       {
+        "tag": "hr"
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**2. [joutvhu/muse-assistant](https://github.com/joutvhu/muse-assistant)**　⭐ 1\n这是一个让终端和 AI 助手（如 Claude Code、Cursor）直接连接 Meta Muse 云 AI 代理的命令行工具与 MCP 服务器。登录一次后无需打开浏览器，就能在命令行发消息、管理多线程对话、浏览信息流与目标、审批权限请求，并自动下载生成的图片视频。它解决了 AI 客户端无法访问个人 Muse 工作区的问题，例如让 Claude Code 直接调用 Muse 云端 VM 执行网页任务。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 joutvhu ｜ 📅 更新 2026-12-24 ｜ 🏷 榜 ｜ 🔗 [https://www.npmjs.com/package/muse-assistant](https://www.npmjs.com/package/muse-assistant)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   }
+  ]
  }
 }
