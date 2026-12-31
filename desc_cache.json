@@ -2512,5 +2512,17 @@
   "emoji": "🤖",
   "desc": "RAGFlow 是一个面向智能体的检索增强生成引擎，并已演进为上下文基础设施。它把文档解析、向量检索、知识编译和上下文管理整合在一起，让 AI 智能体能够可靠地调用企业私有知识。例如，你可以把公司产品手册、合同和工单导入其中，智能体回答客户问题时就能自动检索相关段落并给出有依据的答案，减少胡编乱造。",
   "site": "https://ragflow.io"
+ },
+ "anhao/ai-pose-gallery-zh": {
+  "cat": "AI / 大模型",
+  "emoji": "🧠",
+  "desc": "这是一个开源的 AI 角色参考图工作台，内置 1000 张原创角色设定图（三视图加服装拆解），并整合了姿态深度图、服装和肖像生成功能。它支持 GPT Image、Gemini、Qwen、豆包、PixAI 等模型，还提供 ComfyUI 插件。画师或游戏开发者想给角色做多角度设定时，可以直接在这里生成参考图，省去反复调参和找素材的麻烦。",
+  "site": "https://ai-pose-gallery.anhao.app"
+ },
+ "physicsdolphin/nv-uefi-unlocker": {
+  "cat": "开发工具与框架",
+  "emoji": "🛠",
+  "desc": "这是一个用 Rust 编写的 UEFI 预驱动工具，能在系统启动前对 NVIDIA 显卡进行解锁，开启 Resizable BAR、TPC 等被限制的功能。它通过修改固件和签名启动流程实现，适用于 Windows、Linux、黑苹果等所有 EFI 启动系统，已在多数 RTX 20/30/40 和 GTX 16 系列显卡上验证。比如想让老主板上的 RTX 30 显卡开启 ReBAR 提升游戏帧率，就可以用它。",
+  "site": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html"
  }
 }
