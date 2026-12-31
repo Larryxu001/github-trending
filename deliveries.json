@@ -41170,7 +41170,7 @@
   ]
  },
  "daily:2026-12-31": {
-  "status": "prepared",
+  "status": "sending",
   "report": {
    "date": "2026-12-31",
    "new_count": 5,
@@ -41481,7 +41481,7 @@
       ]
      }
     },
-    "status": "pending"
+    "status": "sending"
    }
   ]
  }
