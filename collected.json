@@ -95,7 +95,7 @@
    "updated": "2026-12-28",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-10-07T10:00:10.890893+08:00",
-   "last_seen": "2027-01-01T17:00:40.847276+08:00"
+   "last_seen": "2027-01-01T20:00:55.761966+08:00"
   },
   "heygen-com/hyperframes": {
    "repo": "heygen-com/hyperframes",
@@ -210,7 +210,7 @@
    "updated": "2026-12-31",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-10-07T10:00:13.945480+08:00",
-   "last_seen": "2027-01-01T17:00:40.847354+08:00"
+   "last_seen": "2027-01-01T20:01:04.507860+08:00"
   },
   "affaan-m/ECC": {
    "repo": "affaan-m/ECC",
@@ -725,7 +725,7 @@
    "updated": "2026-12-31",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-10-07T10:00:27.897372+08:00",
-   "last_seen": "2027-01-01T17:00:40.847351+08:00"
+   "last_seen": "2027-01-01T20:01:04.507874+08:00"
   },
   "Panniantong/Agent-Reach": {
    "repo": "Panniantong/Agent-Reach",
@@ -761,7 +761,7 @@
    "updated": "2026-12-28",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-10-07T10:00:28.633812+08:00",
-   "last_seen": "2027-01-01T17:00:40.847295+08:00"
+   "last_seen": "2027-01-01T20:00:57.450541+08:00"
   },
   "cathrynlavery/diagram-design": {
    "repo": "cathrynlavery/diagram-design",
@@ -2432,7 +2432,7 @@
    "updated": "2026-12-31",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-10-17T20:00:41.381272+08:00",
-   "last_seen": "2027-01-01T17:00:40.847319+08:00"
+   "last_seen": "2027-01-01T20:00:57.450546+08:00"
   },
   "anomalyco/opencode": {
    "repo": "anomalyco/opencode",
@@ -2683,7 +2683,7 @@
    "updated": "2026-12-31",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-10-20T20:00:46.108910+08:00",
-   "last_seen": "2027-01-01T17:00:40.847371+08:00"
+   "last_seen": "2027-01-01T20:01:04.507894+08:00"
   },
   "vllm-project/vllm": {
    "repo": "vllm-project/vllm",
@@ -3019,9 +3019,10 @@
   "OpenBMB/VoxCPM": {
    "repo": "OpenBMB/VoxCPM",
    "lists": [
-    "daily"
+    "daily",
+    "weekly"
    ],
-   "stars": 46528,
+   "stars": 47177,
    "owner": "OpenBMB",
    "homepage": "https://voxcpm.com",
    "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
@@ -3043,9 +3044,9 @@
     "voxcpm"
    ],
    "updated": "2026-11-09",
-   "metadata_date": "2026-12-31",
+   "metadata_date": "2027-01-01",
    "first_seen": "2026-10-23T19:15:33.727698+08:00",
-   "last_seen": "2026-12-31T17:00:46.049005+08:00"
+   "last_seen": "2027-01-01T20:00:59.586714+08:00"
   },
   "nodejs/node": {
    "repo": "nodejs/node",
@@ -4629,7 +4630,7 @@
    "updated": "2026-12-31",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-11-04T23:00:53.971446+08:00",
-   "last_seen": "2027-01-01T17:00:40.847267+08:00"
+   "last_seen": "2027-01-01T20:00:55.761968+08:00"
   },
   "lz4/lz4": {
    "repo": "lz4/lz4",
@@ -5973,10 +5974,10 @@
    "lists": [
     "daily"
    ],
-   "stars": 3592,
+   "stars": 5418,
    "owner": "NVIDIA",
    "homepage": "https://docs.nvidia.com/skills/skillevaluator/",
-   "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.",
+   "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
    "language": "Python",
    "topics": [
     "agent-evaluation",
@@ -5984,24 +5985,26 @@
     "agent-security",
     "agent-skills",
     "agentic-ai",
+    "ai-agents",
     "benchmark",
+    "ci-templates",
     "claude-code",
     "codex",
-    "evaluate",
     "evaluation",
+    "github-actions",
+    "harbor-framework",
+    "harness",
     "plugin",
     "plugin-evaluation",
     "security-scanner",
-    "skill-eval",
-    "skill-evals",
     "skill-evaluation",
     "skill-evaluator",
     "skills"
    ],
-   "updated": "2026-11-18",
-   "metadata_date": "2026-11-19",
+   "updated": "2027-01-01",
+   "metadata_date": "2027-01-01",
    "first_seen": "2026-11-15T23:00:47.325204+08:00",
-   "last_seen": "2026-11-19T19:18:36.292876+08:00"
+   "last_seen": "2027-01-01T20:01:01.254003+08:00"
   },
   "getarcaneapp/arcane": {
    "repo": "getarcaneapp/arcane",
@@ -6422,7 +6425,7 @@
    "updated": "2026-12-31",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-11-19T20:00:42.501326+08:00",
-   "last_seen": "2027-01-01T17:00:40.847300+08:00"
+   "last_seen": "2027-01-01T20:00:55.761973+08:00"
   },
   "nginx/nginx": {
    "repo": "nginx/nginx",
@@ -6910,7 +6913,7 @@
    "updated": "2026-12-28",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-04T20:00:46.164137+08:00",
-   "last_seen": "2027-01-01T17:00:40.847361+08:00"
+   "last_seen": "2027-01-01T20:01:04.507886+08:00"
   },
   "andrewyng/openworker": {
    "repo": "andrewyng/openworker",
@@ -7004,7 +7007,7 @@
    "updated": "2026-12-21",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-04T20:00:49.259122+08:00",
-   "last_seen": "2027-01-01T17:00:40.847348+08:00"
+   "last_seen": "2027-01-01T20:01:04.507865+08:00"
   },
   "Infisical/infisical": {
    "repo": "Infisical/infisical",
@@ -7068,9 +7071,10 @@
   "LadybirdBrowser/ladybird": {
    "repo": "LadybirdBrowser/ladybird",
    "lists": [
+    "daily",
     "monthly"
    ],
-   "stars": 72566,
+   "stars": 73405,
    "owner": "LadybirdBrowser",
    "homepage": "https://ladybird.org",
    "description": "Truly independent web browser",
@@ -7079,10 +7083,10 @@
     "browser",
     "browser-engine"
    ],
-   "updated": "2026-12-21",
-   "metadata_date": "2026-12-22",
+   "updated": "2027-01-01",
+   "metadata_date": "2027-01-01",
    "first_seen": "2026-12-04T20:00:55.615820+08:00",
-   "last_seen": "2026-12-22T17:00:46.334098+08:00"
+   "last_seen": "2027-01-01T20:00:58.763141+08:00"
   },
   "BitterSecurity/Decepticon": {
    "repo": "BitterSecurity/Decepticon",
@@ -7114,7 +7118,7 @@
    "updated": "2026-12-31",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-05T11:00:39.859317+08:00",
-   "last_seen": "2027-01-01T17:00:40.847272+08:00"
+   "last_seen": "2027-01-01T20:00:55.761964+08:00"
   },
   "jundot/omlx": {
    "repo": "jundot/omlx",
@@ -7178,7 +7182,7 @@
    "updated": "2026-12-31",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-05T20:00:43.089738+08:00",
-   "last_seen": "2027-01-01T17:00:40.847366+08:00"
+   "last_seen": "2027-01-01T20:00:59.263417+08:00"
   },
   "Niko1221/Strata": {
    "repo": "Niko1221/Strata",
@@ -7319,7 +7323,7 @@
    "updated": "2026-12-31",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-07T08:00:48.063309+08:00",
-   "last_seen": "2027-01-01T17:00:40.847279+08:00"
+   "last_seen": "2027-01-01T20:00:55.761977+08:00"
   },
   "magnitudedev/magnitude": {
    "repo": "magnitudedev/magnitude",
@@ -7489,7 +7493,7 @@
    "updated": "2026-12-29",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-07T20:00:48.363097+08:00",
-   "last_seen": "2027-01-01T17:00:40.847308+08:00"
+   "last_seen": "2027-01-01T20:00:57.450565+08:00"
   },
   "helm/helm": {
    "repo": "helm/helm",
@@ -7786,7 +7790,7 @@
    "updated": "2026-12-31",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-09T20:00:47.537777+08:00",
-   "last_seen": "2027-01-01T17:00:40.847298+08:00"
+   "last_seen": "2027-01-01T20:00:57.450501+08:00"
   },
   "ethanplusai/sellbird": {
    "repo": "ethanplusai/sellbird",
@@ -7915,7 +7919,7 @@
    "updated": "2026-12-31",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-10T20:00:46.430277+08:00",
-   "last_seen": "2027-01-01T17:00:40.847311+08:00"
+   "last_seen": "2027-01-01T20:00:57.450559+08:00"
   },
   "forcedotcom/sf-skills": {
    "repo": "forcedotcom/sf-skills",
@@ -8319,14 +8323,14 @@
    "updated": "2026-12-30",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-13T20:00:41.342800+08:00",
-   "last_seen": "2027-01-01T17:00:40.847282+08:00"
+   "last_seen": "2027-01-01T20:00:57.450551+08:00"
   },
   "AlexsJones/llmfit": {
    "repo": "AlexsJones/llmfit",
    "lists": [
     "daily"
    ],
-   "stars": 40653,
+   "stars": 42276,
    "owner": "AlexsJones",
    "homepage": "",
    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
@@ -8339,10 +8343,10 @@
     "skill",
     "unsloth"
    ],
-   "updated": "2026-12-14",
-   "metadata_date": "2026-12-15",
+   "updated": "2027-01-01",
+   "metadata_date": "2027-01-01",
    "first_seen": "2026-12-13T20:00:42.170143+08:00",
-   "last_seen": "2026-12-15T17:00:41.849133+08:00"
+   "last_seen": "2027-01-01T20:00:56.950351+08:00"
   },
   "antoniaci/blackbird": {
    "repo": "antoniaci/blackbird",
@@ -8589,7 +8593,7 @@
    "updated": "2026-12-23",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-15T20:00:58.669505+08:00",
-   "last_seen": "2027-01-01T17:00:40.847329+08:00"
+   "last_seen": "2027-01-01T20:00:59.263411+08:00"
   },
   "shanraisshan/claude-code-best-practice": {
    "repo": "shanraisshan/claude-code-best-practice",
@@ -8628,7 +8632,7 @@
    "updated": "2026-12-31",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-16T20:00:44.074687+08:00",
-   "last_seen": "2027-01-01T17:00:40.847364+08:00"
+   "last_seen": "2027-01-01T20:01:04.507883+08:00"
   },
   "Zaneris/passenger": {
    "repo": "Zaneris/passenger",
@@ -8775,7 +8779,7 @@
    "updated": "2026-12-21",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-16T20:00:57.022664+08:00",
-   "last_seen": "2027-01-01T17:00:40.847359+08:00"
+   "last_seen": "2027-01-01T20:01:04.507878+08:00"
   },
   "google-gemini/gemini-skills": {
    "repo": "google-gemini/gemini-skills",
@@ -8797,7 +8801,7 @@
    "updated": "2026-12-18",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-17T20:00:47.467493+08:00",
-   "last_seen": "2027-01-01T17:00:40.847346+08:00"
+   "last_seen": "2027-01-01T20:01:00.919547+08:00"
   },
   "commaai/openpilot": {
    "repo": "commaai/openpilot",
@@ -8843,7 +8847,7 @@
    "updated": "2026-12-26",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-18T20:00:55.365424+08:00",
-   "last_seen": "2027-01-01T17:00:40.847287+08:00"
+   "last_seen": "2027-01-01T20:00:55.761971+08:00"
   },
   "Ray-lea/Argus": {
    "repo": "Ray-lea/Argus",
@@ -8896,9 +8900,10 @@
    "repo": "fastrepl/anarlog",
    "lists": [
     "daily",
+    "monthly",
     "weekly"
    ],
-   "stars": 15312,
+   "stars": 15521,
    "owner": "fastrepl",
    "homepage": "https://anarlog.so",
    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
@@ -8918,10 +8923,10 @@
     "typescript",
     "whisper"
    ],
-   "updated": "2026-12-29",
-   "metadata_date": "2026-12-30",
+   "updated": "2027-01-01",
+   "metadata_date": "2027-01-01",
    "first_seen": "2026-12-18T20:01:00.706552+08:00",
-   "last_seen": "2026-12-30T17:00:44.508585+08:00"
+   "last_seen": "2027-01-01T20:01:03.145383+08:00"
   },
   "NVIDIA/physicsnemo": {
    "repo": "NVIDIA/physicsnemo",
@@ -9374,7 +9379,7 @@
    "updated": "2026-12-28",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-22T20:00:47.659662+08:00",
-   "last_seen": "2027-01-01T17:00:40.847284+08:00"
+   "last_seen": "2027-01-01T20:00:56.634691+08:00"
   },
   "twbs/bootstrap": {
    "repo": "twbs/bootstrap",
@@ -9817,7 +9822,7 @@
    "updated": "2026-12-24",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-24T20:00:46.317425+08:00",
-   "last_seen": "2027-01-01T17:00:40.847303+08:00"
+   "last_seen": "2027-01-01T20:00:58.333353+08:00"
   },
   "f/prompts.chat": {
    "repo": "f/prompts.chat",
@@ -9888,7 +9893,7 @@
    "updated": "2026-12-31",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-24T20:00:51.579178+08:00",
-   "last_seen": "2027-01-01T17:00:40.847356+08:00"
+   "last_seen": "2027-01-01T20:01:04.507870+08:00"
   },
   "anthropics/sandbox-runtime": {
    "repo": "anthropics/sandbox-runtime",
@@ -9972,7 +9977,7 @@
    "updated": "2026-12-31",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-25T17:00:45.917641+08:00",
-   "last_seen": "2027-01-01T17:00:40.847343+08:00"
+   "last_seen": "2027-01-01T20:01:04.507825+08:00"
   },
   "Gamer92000/echo-dot-assist": {
    "repo": "Gamer92000/echo-dot-assist",
@@ -9997,7 +10002,7 @@
    "updated": "2026-12-31",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-25T20:00:47.893587+08:00",
-   "last_seen": "2027-01-01T17:00:40.847335+08:00"
+   "last_seen": "2027-01-01T20:01:00.919543+08:00"
   },
   "ccch1mneyyy/dsh-TUI": {
    "repo": "ccch1mneyyy/dsh-TUI",
@@ -10076,7 +10081,7 @@
    "updated": "2026-12-29",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-25T20:00:51.348616+08:00",
-   "last_seen": "2027-01-01T17:00:40.847243+08:00"
+   "last_seen": "2027-01-01T20:00:55.761960+08:00"
   },
   "google/or-tools": {
    "repo": "google/or-tools",
@@ -10190,7 +10195,7 @@
    "updated": "2026-12-29",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-26T20:00:51.091030+08:00",
-   "last_seen": "2027-01-01T17:00:40.847324+08:00"
+   "last_seen": "2027-01-01T20:00:59.263374+08:00"
   },
   "RxinnotRstar/Rxinns-video-museum": {
    "repo": "RxinnotRstar/Rxinns-video-museum",
@@ -10246,7 +10251,7 @@
    "updated": "2026-12-31",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-26T20:00:54.731593+08:00",
-   "last_seen": "2027-01-01T17:00:40.847290+08:00"
+   "last_seen": "2027-01-01T20:00:55.761975+08:00"
   },
   "agegr/pi-web": {
    "repo": "agegr/pi-web",
@@ -10334,9 +10339,10 @@
   "NVIDIA/warp": {
    "repo": "NVIDIA/warp",
    "lists": [
-    "daily"
+    "daily",
+    "weekly"
    ],
-   "stars": 8558,
+   "stars": 9030,
    "owner": "NVIDIA",
    "homepage": "https://nvidia.github.io/warp/stable/",
    "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
@@ -10350,10 +10356,10 @@
     "nvidia-warp",
     "python"
    ],
-   "updated": "2026-12-22",
-   "metadata_date": "2026-12-29",
+   "updated": "2027-01-01",
+   "metadata_date": "2027-01-01",
    "first_seen": "2026-12-27T20:00:51.985498+08:00",
-   "last_seen": "2026-12-29T17:00:45.153117+08:00"
+   "last_seen": "2027-01-01T20:01:02.229579+08:00"
   },
   "Wan-Video/Wan2.2": {
    "repo": "Wan-Video/Wan2.2",
@@ -10372,7 +10378,7 @@
    "updated": "2026-09-21",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-27T20:00:52.851192+08:00",
-   "last_seen": "2027-01-01T17:00:40.847368+08:00"
+   "last_seen": "2027-01-01T20:01:04.507890+08:00"
   },
   "yushui2022/Moltskin-Browser": {
    "repo": "yushui2022/Moltskin-Browser",
@@ -10450,7 +10456,7 @@
    "updated": "2026-12-31",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-29T20:00:50.107403+08:00",
-   "last_seen": "2027-01-01T17:00:40.847306+08:00"
+   "last_seen": "2027-01-01T20:00:58.333318+08:00"
   },
   "infiniflow/ragflow": {
    "repo": "infiniflow/ragflow",
@@ -10555,7 +10561,7 @@
    "updated": "2026-12-29",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-30T20:01:05.936172+08:00",
-   "last_seen": "2027-01-01T17:00:40.847316+08:00"
+   "last_seen": "2027-01-01T20:00:57.450555+08:00"
   },
   "physicsdolphin/nv-uefi-unlocker": {
    "repo": "physicsdolphin/nv-uefi-unlocker",
@@ -10590,7 +10596,7 @@
    "updated": "2026-12-31",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-30T20:01:08.640062+08:00",
-   "last_seen": "2027-01-01T17:00:40.847327+08:00"
+   "last_seen": "2027-01-01T20:00:55.761938+08:00"
   },
   "soxoj/maigret": {
    "repo": "soxoj/maigret",
@@ -10627,7 +10633,7 @@
    "updated": "2026-12-31",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-31T20:01:06.045589+08:00",
-   "last_seen": "2027-01-01T17:00:40.847293+08:00"
+   "last_seen": "2027-01-01T20:00:57.450562+08:00"
   },
   "hatchet-dev/hatchet": {
    "repo": "hatchet-dev/hatchet",
@@ -10657,12 +10663,13 @@
    "updated": "2026-12-31",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-31T20:01:07.801784+08:00",
-   "last_seen": "2027-01-01T17:00:40.847314+08:00"
+   "last_seen": "2027-01-01T20:01:00.919538+08:00"
   },
   "bytedance/deer-flow": {
    "repo": "bytedance/deer-flow",
    "lists": [
-    "daily"
+    "daily",
+    "weekly"
    ],
    "stars": 88150,
    "owner": "bytedance",
@@ -10692,7 +10699,7 @@
    "updated": "2026-12-31",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-31T20:01:08.680872+08:00",
-   "last_seen": "2027-01-01T17:00:40.847322+08:00"
+   "last_seen": "2027-01-01T20:01:00.919504+08:00"
   },
   "OpenBMB/MiniCPM-o": {
    "repo": "OpenBMB/MiniCPM-o",
@@ -10713,7 +10720,7 @@
    "updated": "2026-12-31",
    "metadata_date": "2027-01-01",
    "first_seen": "2026-12-31T20:01:09.568317+08:00",
-   "last_seen": "2027-01-01T17:00:40.847332+08:00"
+   "last_seen": "2027-01-01T20:00:57.450536+08:00"
   },
   "artemnovitckii/claude-animation-skills": {
    "repo": "artemnovitckii/claude-animation-skills",
@@ -10739,13 +10746,129 @@
    "updated": "2026-12-14",
    "metadata_date": "2027-01-01",
    "first_seen": "2027-01-01T11:00:52.791849+08:00",
-   "last_seen": "2027-01-01T17:00:40.847338+08:00"
+   "last_seen": "2027-01-01T20:01:00.086855+08:00"
+  },
+  "t8y2/motty": {
+   "repo": "t8y2/motty",
+   "lists": [
+    "daily"
+   ],
+   "stars": 6578,
+   "owner": "t8y2",
+   "homepage": "https://motty.page",
+   "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+   "language": "Go",
+   "topics": [
+    "ai-assistant",
+    "docker",
+    "golang",
+    "homelab",
+    "nas",
+    "native",
+    "port-forwarding",
+    "rdp",
+    "self-hosted",
+    "sftp",
+    "ssh",
+    "ssh-client",
+    "terminal",
+    "viva",
+    "vnc",
+    "web-terminal"
+   ],
+   "updated": "2027-01-01",
+   "metadata_date": "2027-01-01",
+   "first_seen": "2027-01-01T20:00:56.134540+08:00",
+   "last_seen": "2027-01-01T20:00:56.134552+08:00"
+  },
+  "google/osv-scanner": {
+   "repo": "google/osv-scanner",
+   "lists": [
+    "daily"
+   ],
+   "stars": 12389,
+   "owner": "google",
+   "homepage": "https://google.github.io/osv-scanner/",
+   "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+   "language": "Go",
+   "topics": [
+    "osv",
+    "osv-scanner",
+    "osv-schema",
+    "scanner",
+    "security-audit",
+    "security-tools",
+    "vulnerability-scanner"
+   ],
+   "updated": "2026-12-31",
+   "metadata_date": "2027-01-01",
+   "first_seen": "2027-01-01T20:00:57.833119+08:00",
+   "last_seen": "2027-01-01T20:00:57.833131+08:00"
+  },
+  "huggingface/speech-to-speech": {
+   "repo": "huggingface/speech-to-speech",
+   "lists": [
+    "daily"
+   ],
+   "stars": 14452,
+   "owner": "huggingface",
+   "homepage": "",
+   "description": "Build voice agents with open-source models",
+   "language": "Python",
+   "topics": [
+    "ai",
+    "assistant",
+    "language-model",
+    "machine-learning",
+    "python",
+    "speech",
+    "speech-synthesis",
+    "speech-to-text",
+    "speech-translation"
+   ],
+   "updated": "2026-12-26",
+   "metadata_date": "2027-01-01",
+   "first_seen": "2027-01-01T20:01:00.419299+08:00",
+   "last_seen": "2027-01-01T20:01:00.419311+08:00"
+  },
+  "DavidHDev/react-bits": {
+   "repo": "DavidHDev/react-bits",
+   "lists": [
+    "daily"
+   ],
+   "stars": 56130,
+   "owner": "DavidHDev",
+   "homepage": "https://reactbits.dev",
+   "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+   "language": "JavaScript",
+   "topics": [
+    "3d",
+    "animations",
+    "component-library",
+    "components",
+    "components-library",
+    "components-react",
+    "css-animations",
+    "javascript",
+    "react",
+    "react-components",
+    "reactjs",
+    "tailwind",
+    "tailwindcss",
+    "ui-components",
+    "ui-library",
+    "web"
+   ],
+   "updated": "2027-01-01",
+   "metadata_date": "2027-01-01",
+   "first_seen": "2027-01-01T20:01:04.007664+08:00",
+   "last_seen": "2027-01-01T20:01:04.007676+08:00"
   }
  },
- "last_collected": "2027-01-01T17:00:40.847374+08:00",
+ "last_collected": "2027-01-01T20:01:04.507900+08:00",
  "list_counts": {
-  "daily": 11,
+  "daily": 15,
   "weekly": 14,
-  "monthly": 24
+  "monthly": 25
  }
 }
