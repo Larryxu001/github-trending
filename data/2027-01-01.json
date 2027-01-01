@@ -1,0 +1,223 @@
+{
+ "date": "2027-01-01",
+ "new_count": 13,
+ "skipped": 397,
+ "categories": [
+  {
+   "name": "Agent 技能与插件",
+   "emoji": "🧩",
+   "items": [
+    {
+     "repo": "mattpocock/skills",
+     "url": "https://github.com/mattpocock/skills",
+     "owner": "mattpocock",
+     "stars": 363401,
+     "updated": "2026-12-28",
+     "lists": [
+      "daily",
+      "weekly"
+     ],
+     "desc": "TypeScript 教育圈顶流作者 Matt Pocock 公开的自己每天在用的 AI 技能库。相当于把一位顶级工程师调教 AI 助手的私房配置全盘托出，你拷到自己项目里就能用，省去几个月摸索提示词的时间。",
+     "site": "https://aihero.dev/skills"
+    },
+    {
+     "repo": "obra/superpowers",
+     "url": "https://github.com/obra/superpowers",
+     "owner": "obra",
+     "stars": 345983,
+     "updated": "2026-12-25",
+     "lists": [
+      "daily",
+      "monthly",
+      "weekly"
+     ],
+     "desc": "一套给 AI 编程助手用的「技能框架+开发方法论」。它把资深工程师的工作习惯（先想清楚再动手、小步提交、写测试）固化成可安装的技能包，让 Claude Code 这类工具不再上来就乱写代码。比如你说「做个登录功能」，它会先出方案、拆任务，再逐步实现并自测——像正规军，不像游击队。",
+     "site": "无"
+    },
+    {
+     "repo": "pbakaus/impeccable",
+     "url": "https://github.com/pbakaus/impeccable",
+     "owner": "pbakaus",
+     "stars": 133783,
+     "updated": "2026-12-29",
+     "lists": [
+      "daily",
+      "monthly",
+      "weekly"
+     ],
+     "desc": "专治「AI 生成的网页丑」。它是一套喂给 AI 的设计语言规范，教 AI 什么是好的间距、字体层级和配色。装上之后 AI 做的界面明显更像专业设计师出品，而不是千篇一律的模板风。",
+     "site": "https://impeccable.style"
+    },
+    {
+     "repo": "cursor/plugins",
+     "url": "https://github.com/cursor/plugins",
+     "owner": "cursor",
+     "stars": 33845,
+     "updated": "2026-12-31",
+     "lists": [
+      "daily",
+      "monthly",
+      "weekly"
+     ],
+     "desc": "Cursor 编辑器的官方插件规范与官方插件集。想知道 Cursor 插件怎么写、官方都提供了哪些能力，看这一个仓库就够了——Cursor 插件开发的「官方说明书」。",
+     "site": "无"
+    }
+   ]
+  },
+  {
+   "name": "Agent 基础设施与框架",
+   "emoji": "🤖",
+   "items": [
+    {
+     "repo": "bytedance/deer-flow",
+     "url": "https://github.com/bytedance/deer-flow",
+     "owner": "bytedance",
+     "stars": 88150,
+     "updated": "2026-12-31",
+     "lists": [
+      "daily"
+     ],
+     "desc": "DeerFlow 是字节开源的长程超级智能体框架，专门处理需要几分钟到几小时才能完成的复杂任务。它把沙箱、记忆、工具、技能、子智能体和消息网关组合起来，让 AI 能自主完成调研、写代码和内容创作。比如你想让它做一份行业研究报告，它会自己搜索资料、分析数据、生成图表并写出完整文档，而不是只回答一句话。",
+     "site": "https://deerflow.tech"
+    }
+   ]
+  },
+  {
+   "name": "Agent 效率优化",
+   "emoji": "⚡",
+   "items": [
+    {
+     "repo": "affaan-m/ECC",
+     "url": "https://github.com/affaan-m/ECC",
+     "owner": "affaan-m",
+     "stars": 326158,
+     "updated": "2026-12-21",
+     "lists": [
+      "daily",
+      "monthly",
+      "weekly"
+     ],
+     "desc": "一套给编程 Agent 做「性能调优」的系统：技能管理、记忆、安全检查、先调研再动手的工作流，适配 Claude Code/Codex/Cursor 等主流工具。目标是让 AI 写代码更快、更稳、更少返工。",
+     "site": "https://ecc.tools"
+    },
+    {
+     "repo": "mksglu/context-mode",
+     "url": "https://github.com/mksglu/context-mode",
+     "owner": "mksglu",
+     "stars": 45442,
+     "updated": "2026-12-31",
+     "lists": [
+      "daily",
+      "monthly",
+      "weekly"
+     ],
+     "desc": "AI 编程助手的「上下文瘦身师」：把工具输出里的废话砍掉 98%，只留精华进上下文窗口，还能跨 17 个平台持久保存会话记忆。上下文窗口就那么大，省出来的都是钱和智商。",
+     "site": "https://context-mode.com"
+    }
+   ]
+  },
+  {
+   "name": "AI / 大模型",
+   "emoji": "🧠",
+   "items": [
+    {
+     "repo": "OpenBMB/MiniCPM-o",
+     "url": "https://github.com/OpenBMB/MiniCPM-o",
+     "owner": "OpenBMB",
+     "stars": 27958,
+     "updated": "2026-12-31",
+     "lists": [
+      "daily"
+     ],
+     "desc": "MiniCPM-o 是面壁智能开源的多模态大模型系列，能同时看图、听声音并开口说话，还支持在思考中行动。它把视觉、语音和文本能力集成到一个轻量模型里，让手机、机器人等设备也能本地运行多模态交互。比如你可以对着摄像头问它画面里有什么，它边看边用语音回答，还能根据指令继续操作。",
+     "site": "无"
+    }
+   ]
+  },
+  {
+   "name": "AI 应用与内容生成",
+   "emoji": "🎨",
+   "items": [
+    {
+     "repo": "debpalash/VoiceStudio",
+     "url": "https://github.com/debpalash/VoiceStudio",
+     "owner": "debpalash",
+     "stars": 132812,
+     "updated": "2026-12-21",
+     "lists": [
+      "daily",
+      "monthly",
+      "weekly"
+     ],
+     "desc": "开源、完全本地运行的 ElevenLabs 平替：声音克隆、视频配音、听写转写、制作有声书，支持 646 种语言。不想付订阅费、又要求语音数据不出本机的首选方案。",
+     "site": "https://voicestudio.sh"
+    },
+    {
+     "repo": "heygen-com/hyperframes",
+     "url": "https://github.com/heygen-com/hyperframes",
+     "owner": "heygen-com",
+     "stars": 112738,
+     "updated": "2026-12-23",
+     "lists": [
+      "daily",
+      "monthly",
+      "weekly"
+     ],
+     "desc": "HeyGen 出的「用 HTML 做视频」框架：写网页代码，渲染出来就是视频。对 AI 特别友好——AI 本来就会写 HTML，现在等于直接会做视频了。批量生成营销视频、动态数据视频都很合适。",
+     "site": "无"
+    }
+   ]
+  },
+  {
+   "name": "开发工具与框架",
+   "emoji": "🛠",
+   "items": [
+    {
+     "repo": "alibaba/open-code-review",
+     "url": "https://github.com/alibaba/open-code-review",
+     "owner": "alibaba",
+     "stars": 61752,
+     "updated": "2026-12-25",
+     "lists": [
+      "daily",
+      "monthly",
+      "weekly"
+     ],
+     "desc": "阿里开源的 AI 代码评审工具：规则引擎+大模型双保险，能精确到行级指出空指针、线程安全、SQL 注入等问题，经过阿里海量代码的实战检验。相当于给团队请了一位不知疲倦的 reviewer。",
+     "site": "https://open-codereview.ai"
+    },
+    {
+     "repo": "hatchet-dev/hatchet",
+     "url": "https://github.com/hatchet-dev/hatchet",
+     "owner": "hatchet-dev",
+     "stars": 8681,
+     "updated": "2026-12-31",
+     "lists": [
+      "daily"
+     ],
+     "desc": "Hatchet 是一个用 Go 编写的分布式任务编排引擎，专门处理后台任务、AI 智能体和需要持久化执行的工作流。它把任务放进队列，支持并发控制、DAG 依赖和失败重试，保证任务在服务重启后仍能继续跑完。比如你可以用它调度每日数据清洗、调用大模型生成报告，或编排多步骤的智能体流程，而不用自己搭建复杂的队列和状态管理。",
+     "site": "https://hatchet.run"
+    }
+   ]
+  },
+  {
+   "name": "安全",
+   "emoji": "🔐",
+   "items": [
+    {
+     "repo": "soxoj/maigret",
+     "url": "https://github.com/soxoj/maigret",
+     "owner": "soxoj",
+     "stars": 42775,
+     "updated": "2026-12-31",
+     "lists": [
+      "daily"
+     ],
+     "desc": "Maigret 是一个开源 OSINT 工具，只需输入一个用户名，就能在约 3 万个网站中自动检索该账号是否存在，并汇总成一份人物档案。它解决了人工逐个平台排查账号耗时费力的问题，常用于网络安全调查、渗透测试、身份溯源和背景核查。例如输入某网名后，可快速发现其在社交、论坛、代码托管等平台的注册痕迹。",
+     "site": "https://maigret.app/gh"
+    }
+   ]
+  }
+ ],
+ "kind": "daily"
+}
