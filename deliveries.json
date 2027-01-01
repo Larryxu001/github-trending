@@ -41789,7 +41789,7 @@
   ]
  },
  "daily:2027-01-01": {
-  "status": "prepared",
+  "status": "sending",
   "report": {
    "date": "2027-01-01",
    "new_count": 13,
@@ -42282,7 +42282,7 @@
       ]
      }
     },
-    "status": "pending"
+    "status": "sending"
    },
    {
     "message": {
