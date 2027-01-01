@@ -41789,7 +41789,7 @@
   ]
  },
  "daily:2027-01-01": {
-  "status": "prepared",
+  "status": "sending",
   "report": {
    "date": "2027-01-01",
    "new_count": 13,
@@ -42012,6 +42012,398 @@
     }
    ],
    "kind": "daily"
-  }
+  },
+  "cards": [
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "indigo",
+       "title": {
+        "tag": "plain_text",
+        "content": "📊 GitHub Trending 日报"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "2027-01-01 ｜ 今日新项目 13 个 ｜ 7 个分类 ｜ 30 天去重跳过 397 个"
+        }
+       },
+       {
+        "tag": "action",
+        "actions": [
+         {
+          "tag": "button",
+          "text": {
+           "tag": "plain_text",
+           "content": "🎨 查看完整精美网页版报告"
+          },
+          "type": "primary",
+          "url": "https://larryxu001.github.io/github-trending/2027/2027-01-01/index.html"
+         }
+        ]
+       },
+       {
+        "tag": "note",
+        "elements": [
+         {
+          "tag": "plain_text",
+          "content": "共 8 张卡片，按分类浏览"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    "status": "sending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "violet",
+       "title": {
+        "tag": "plain_text",
+        "content": "🧩 Agent 技能与插件 · 4 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [mattpocock/skills](https://github.com/mattpocock/skills)**　⭐ 363,401\nTypeScript 教育圈顶流作者 Matt Pocock 公开的自己每天在用的 AI 技能库。相当于把一位顶级工程师调教 AI 助手的私房配置全盘托出，你拷到自己项目里就能用，省去几个月摸索提示词的时间。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 mattpocock ｜ 📅 更新 2026-12-28 ｜ 🏷 日/周榜 ｜ 🔗 [https://aihero.dev/skills](https://aihero.dev/skills)"
+        }
+       },
+       {
+        "tag": "hr"
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**2. [obra/superpowers](https://github.com/obra/superpowers)**　⭐ 345,983\n一套给 AI 编程助手用的「技能框架+开发方法论」。它把资深工程师的工作习惯（先想清楚再动手、小步提交、写测试）固化成可安装的技能包，让 Claude Code 这类工具不再上来就乱写代码。比如你说「做个登录功能」，它会先出方案、拆任务，再逐步实现并自测——像正规军，不像游击队。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 obra ｜ 📅 更新 2026-12-25 ｜ 🏷 日/月/周榜 ｜ 🔗 无"
+        }
+       },
+       {
+        "tag": "hr"
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**3. [pbakaus/impeccable](https://github.com/pbakaus/impeccable)**　⭐ 133,783\n专治「AI 生成的网页丑」。它是一套喂给 AI 的设计语言规范，教 AI 什么是好的间距、字体层级和配色。装上之后 AI 做的界面明显更像专业设计师出品，而不是千篇一律的模板风。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 pbakaus ｜ 📅 更新 2026-12-29 ｜ 🏷 日/月/周榜 ｜ 🔗 [https://impeccable.style](https://impeccable.style)"
+        }
+       },
+       {
+        "tag": "hr"
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**4. [cursor/plugins](https://github.com/cursor/plugins)**　⭐ 33,845\nCursor 编辑器的官方插件规范与官方插件集。想知道 Cursor 插件怎么写、官方都提供了哪些能力，看这一个仓库就够了——Cursor 插件开发的「官方说明书」。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 cursor ｜ 📅 更新 2026-12-31 ｜ 🏷 日/月/周榜 ｜ 🔗 无"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "blue",
+       "title": {
+        "tag": "plain_text",
+        "content": "🤖 Agent 基础设施与框架 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [bytedance/deer-flow](https://github.com/bytedance/deer-flow)**　⭐ 88,150\nDeerFlow 是字节开源的长程超级智能体框架，专门处理需要几分钟到几小时才能完成的复杂任务。它把沙箱、记忆、工具、技能、子智能体和消息网关组合起来，让 AI 能自主完成调研、写代码和内容创作。比如你想让它做一份行业研究报告，它会自己搜索资料、分析数据、生成图表并写出完整文档，而不是只回答一句话。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 bytedance ｜ 📅 更新 2026-12-31 ｜ 🏷 日榜 ｜ 🔗 [https://deerflow.tech](https://deerflow.tech)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "yellow",
+       "title": {
+        "tag": "plain_text",
+        "content": "⚡ Agent 效率优化 · 2 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [affaan-m/ECC](https://github.com/affaan-m/ECC)**　⭐ 326,158\n一套给编程 Agent 做「性能调优」的系统：技能管理、记忆、安全检查、先调研再动手的工作流，适配 Claude Code/Codex/Cursor 等主流工具。目标是让 AI 写代码更快、更稳、更少返工。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 affaan-m ｜ 📅 更新 2026-12-21 ｜ 🏷 日/月/周榜 ｜ 🔗 [https://ecc.tools](https://ecc.tools)"
+        }
+       },
+       {
+        "tag": "hr"
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**2. [mksglu/context-mode](https://github.com/mksglu/context-mode)**　⭐ 45,442\nAI 编程助手的「上下文瘦身师」：把工具输出里的废话砍掉 98%，只留精华进上下文窗口，还能跨 17 个平台持久保存会话记忆。上下文窗口就那么大，省出来的都是钱和智商。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 mksglu ｜ 📅 更新 2026-12-31 ｜ 🏷 日/月/周榜 ｜ 🔗 [https://context-mode.com](https://context-mode.com)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "carmine",
+       "title": {
+        "tag": "plain_text",
+        "content": "🧠 AI / 大模型 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o)**　⭐ 27,958\nMiniCPM-o 是面壁智能开源的多模态大模型系列，能同时看图、听声音并开口说话，还支持在思考中行动。它把视觉、语音和文本能力集成到一个轻量模型里，让手机、机器人等设备也能本地运行多模态交互。比如你可以对着摄像头问它画面里有什么，它边看边用语音回答，还能根据指令继续操作。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 OpenBMB ｜ 📅 更新 2026-12-31 ｜ 🏷 日榜 ｜ 🔗 无"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "green",
+       "title": {
+        "tag": "plain_text",
+        "content": "🎨 AI 应用与内容生成 · 2 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)**　⭐ 132,812\n开源、完全本地运行的 ElevenLabs 平替：声音克隆、视频配音、听写转写、制作有声书，支持 646 种语言。不想付订阅费、又要求语音数据不出本机的首选方案。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 debpalash ｜ 📅 更新 2026-12-21 ｜ 🏷 日/月/周榜 ｜ 🔗 [https://voicestudio.sh](https://voicestudio.sh)"
+        }
+       },
+       {
+        "tag": "hr"
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**2. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)**　⭐ 112,738\nHeyGen 出的「用 HTML 做视频」框架：写网页代码，渲染出来就是视频。对 AI 特别友好——AI 本来就会写 HTML，现在等于直接会做视频了。批量生成营销视频、动态数据视频都很合适。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 heygen-com ｜ 📅 更新 2026-12-23 ｜ 🏷 日/月/周榜 ｜ 🔗 无"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "indigo",
+       "title": {
+        "tag": "plain_text",
+        "content": "🛠 开发工具与框架 · 2 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)**　⭐ 61,752\n阿里开源的 AI 代码评审工具：规则引擎+大模型双保险，能精确到行级指出空指针、线程安全、SQL 注入等问题，经过阿里海量代码的实战检验。相当于给团队请了一位不知疲倦的 reviewer。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 alibaba ｜ 📅 更新 2026-12-25 ｜ 🏷 日/月/周榜 ｜ 🔗 [https://open-codereview.ai](https://open-codereview.ai)"
+        }
+       },
+       {
+        "tag": "hr"
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**2. [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)**　⭐ 8,681\nHatchet 是一个用 Go 编写的分布式任务编排引擎，专门处理后台任务、AI 智能体和需要持久化执行的工作流。它把任务放进队列，支持并发控制、DAG 依赖和失败重试，保证任务在服务重启后仍能继续跑完。比如你可以用它调度每日数据清洗、调用大模型生成报告，或编排多步骤的智能体流程，而不用自己搭建复杂的队列和状态管理。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 hatchet-dev ｜ 📅 更新 2026-12-31 ｜ 🏷 日榜 ｜ 🔗 [https://hatchet.run](https://hatchet.run)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   },
+   {
+    "message": {
+     "msg_type": "interactive",
+     "card": {
+      "config": {
+       "wide_screen_mode": true
+      },
+      "header": {
+       "template": "red",
+       "title": {
+        "tag": "plain_text",
+        "content": "🔐 安全 · 1 个项目"
+       }
+      },
+      "elements": [
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "**1. [soxoj/maigret](https://github.com/soxoj/maigret)**　⭐ 42,775\nMaigret 是一个开源 OSINT 工具，只需输入一个用户名，就能在约 3 万个网站中自动检索该账号是否存在，并汇总成一份人物档案。它解决了人工逐个平台排查账号耗时费力的问题，常用于网络安全调查、渗透测试、身份溯源和背景核查。例如输入某网名后，可快速发现其在社交、论坛、代码托管等平台的注册痕迹。"
+        }
+       },
+       {
+        "tag": "div",
+        "text": {
+         "tag": "lark_md",
+         "content": "👤 soxoj ｜ 📅 更新 2026-12-31 ｜ 🏷 日榜 ｜ 🔗 [https://maigret.app/gh](https://maigret.app/gh)"
+        }
+       }
+      ]
+     }
+    },
+    "status": "pending"
+   }
+  ]
  }
 }
