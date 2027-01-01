@@ -41789,7 +41789,7 @@
   ]
  },
  "daily:2027-01-01": {
-  "status": "prepared",
+  "status": "sent",
   "report": {
    "date": "2027-01-01",
    "new_count": 13,
