@@ -42439,7 +42439,7 @@
   ]
  },
  "daily:2027-01-02": {
-  "status": "sending",
+  "status": "prepared",
   "report": {
    "date": "2027-01-02",
    "new_count": 8,
@@ -42629,7 +42629,11 @@
       ]
      }
     },
-    "status": "sending"
+    "status": "sent",
+    "receipt": {
+     "code": 0,
+     "confirmed_at": "2027-01-02T08:01:32.109838+08:00"
+    }
    },
    {
     "message": {
